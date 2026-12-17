@@ -39,7 +39,7 @@
         'nav.svc.all': { el: 'Όλες οι υπηρεσίες →', en: 'All services →' },
         'nav.close': { el: 'Κλείσιμο μενού', en: 'Close menu' },
         'gallery.aria': { el: 'Φωτογραφίες έργου', en: 'Project photos' },
-        'credit.rights': { el: '© 2026 · Με επιφύλαξη παντός δικαιώματος', en: '© 2026 · All Rights Reserved' },
+        'credit.rights': { el: 'Με επιφύλαξη παντός δικαιώματος', en: 'All rights reserved' },
         'marquee.aria': { el: 'Υπηρεσίες με μια ματιά', en: 'Services at a glance' },
         'nav.menu': { el: 'Μενού', en: 'Menu' },
         'meta.epiv.title': { el: 'Επίβλεψη Οικοδομής και Κατασκευών Αθήνα & Αττική | Β. Λιάπης', en: 'Construction Supervision in Athens & Attica | V. Liapis' },

@@ -746,6 +746,7 @@
 
         /* ===== FOOTER ===== */
         footer {
+            --xsig-color: #e9e4d8;
             background: #080806;
             padding: 64px 6% 40px;
         }
@@ -1579,8 +1580,6 @@
     .feature-row span { grid-column: 2; }
     .contact-grid { grid-template-columns: minmax(0, 1fr); }
     #services, #projects { overflow-x: clip; }  /* οι κάρτες μπαίνουν από τα πλάγια (translateX) */
-    .expertease-credit .ec-copy, .expertease-credit .ec-label { font-size: 12px; }
-    .expertease-credit .ec-brand { min-height: 44px; }
 }
 
 /* ── Ενότητα «Σχετικά» (νέα διάταξη): κείμενο αριστερά, τομή κτιρίου δεξιά ── */
@@ -2048,10 +2047,7 @@ html.motion-paused .hero-anim-done .hero-name .line2,
 html.motion-paused .onestop-inner.visible .os-fill,
 html.motion-paused .onestop-inner.visible .os-runner,
 html.motion-paused .onestop-inner.visible .onestop-path li .os-node,
-html.motion-paused .ec-layer--credit,
-html.motion-paused .ec-layer--ad,
-html.motion-paused .ec-ad-ring::after,
-html.motion-paused .expertease-credit::before { animation: none !important; }
+html.motion-paused .xsig-m i { animation: none !important; }
 html.motion-paused .marquee-track,
 html.motion-paused .news-track { animation-play-state: paused !important; }
 html.motion-paused .onestop-inner.visible .os-fill { transform: none !important; }
