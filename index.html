@@ -757,29 +757,49 @@
         (function () {
           function go() {
             var hero = document.querySelector('.hero');
-            if (!hero) return;
+            if (!hero || hero.classList.contains('hero-anim')) return;
             var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             if (reduce) { hero.classList.add('hero-still'); return; }
-            var lines = hero.querySelectorAll('.hero-name .line1, .hero-name .line2'), k = 0, total = 0;
+            var lines = hero.querySelectorAll('.hero-name .line1, .hero-name .line2'), k = 0, total = 0, meta = [];
             lines.forEach(function (ln) {
-                var txt = ln.textContent; ln.textContent = ''; ln.setAttribute('data-txt', txt);
+                /* θέση κάθε γράμματος στο ενιαίο κείμενο: σε χωριστά span χάνεται το kerning και το όνομα πηδούσε στο τέλος */
+                var txt = ln.textContent, x = [], sp = [], r = document.createRange(), b = ln.getBoundingClientRect();
+                for (var i = 0; i < txt.length; i++) { r.setStart(ln.firstChild, i); r.setEnd(ln.firstChild, i + 1); x.push(r.getBoundingClientRect().left - b.left); }
+                meta.push([sp, x, parseFloat(getComputedStyle(ln).fontSize) || 1]);
+                ln.textContent = ''; ln.setAttribute('data-txt', txt);
                 var sr = document.createElement('span'); sr.className = 'sr-only'; sr.textContent = txt; ln.appendChild(sr);
                 txt.split('').forEach(function (ch) {
                     var s = document.createElement('span');
                     s.className = 'ch'; s.setAttribute('aria-hidden', 'true');
-                    s.style.setProperty('--i', k++); s.textContent = ch;
-                    ln.appendChild(s);
+                    s.style.setProperty('--i', k++); s.setAttribute('data-c', ch);
+                    ln.appendChild(s); sp.push(s);
                 });
             });
             total = k;
-            hero.classList.add('hero-anim');
+            hero.classList.remove('hero-wait'); hero.classList.add('hero-anim');
+            meta.forEach(function (m) {
+                var w = m[0].map(function (s) { return parseFloat(getComputedStyle(s).width); }), x0 = m[1][0], at = x0;
+                m[0].forEach(function (s, i) { s.style.marginLeft = ((m[1][i] - at) / m[2]).toFixed(4) + 'em'; at = m[1][i] + w[i]; });
+            });
             setTimeout(function () {
-                lines.forEach(function (ln) { if (ln.querySelector('.ch')) ln.textContent = ln.getAttribute('data-txt'); ln.removeAttribute('data-txt'); });
+                /* η πρώτη γραμμή μένει ως έχει· σκέτο κείμενο ξαναγίνεται μόνο η δεύτερη, για τη λάμψη */
+                lines.forEach(function (ln) { if (ln.classList.contains('line2') && ln.querySelector('.ch')) ln.textContent = ln.getAttribute('data-txt'); ln.removeAttribute('data-txt'); });
                 hero.classList.add('hero-anim-done');
             }, 900 + total * 45 + 400);
           }
-          if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(go, 0); });
-          else setTimeout(go, 0);
+          /* πρώτα η γραμματοσειρά του ονόματος (το πολύ 1,2″ αναμονή), μετά η κίνηση */
+          function arxi() {
+            var hero = document.querySelector('.hero'), t0 = performance.now();
+            if (!hero || !document.fonts || !document.fonts.load || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return go();
+            hero.classList.add('hero-wait');
+            (function des() {
+                document.fonts.load("400 40px 'EB Garamond'", hero.querySelector('.hero-name').textContent).then(function (f) {
+                    if (f.length || performance.now() - t0 > 1200) go(); else setTimeout(des, 60);
+                }, go);
+            })();
+            setTimeout(function () { if (!hero.classList.contains('hero-anim')) go(); }, 1300);
+          }
+          if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', arxi); else arxi();
         })();
     </script>
 

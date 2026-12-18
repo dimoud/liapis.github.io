@@ -1890,7 +1890,10 @@ nav:has(.nav-links.open), nav.scrolled:has(.nav-links.open) { backdrop-filter: n
 /* ── Πρώτη οθόνη: περισσότερη κίνηση ── */
 /* όνομα: γράμμα-γράμμα από μάσκα */
 .hero-name .line1, .hero-name .line2 { animation: none !important; }
-.hero-anim:not(.hero-anim-done) .hero-name .line1, .hero-anim:not(.hero-anim-done) .hero-name .line2 { overflow: hidden; padding-top: .12em; margin-top: -.12em; }
+.hero-wait .hero-name { opacity: 0; }
+.hero-name { will-change: transform; }  /* ίδια εξομάλυνση γραμμάτων πριν και μετά την κίνηση */
+.hero-name .ch::before { content: attr(data-c); }
+.hero-anim .hero-name .line1, .hero-anim:not(.hero-anim-done) .hero-name .line2 { overflow: hidden; padding: .12em .12em .2em; margin: -.12em -.12em -.2em; }
 .hero-anim .hero-name .ch { display: inline-block; transform: translateY(110%) rotate(6deg);
     animation: heroCh .9s cubic-bezier(.2,.8,.2,1) calc(.25s + var(--i) * 45ms) forwards; }
 @keyframes heroCh { to { transform: none; } }
@@ -2307,3 +2310,20 @@ html.motion-paused .motion-toggle .mt-pause { display: none; }
 .reviews-starsonly { padding: 0 6%; margin-top: 26px; font-size: 13px; color: var(--stone); }
 @media (max-width: 600px) { .page-table tbody th { width: auto; } }
 @media (max-width: 768px) { .rev-card { width: 270px; } .reviews-score { text-align: center; } .reviews-starsonly { padding: 0 5%; text-align: center; } }
+
+/* ── Συμμετρίες (12/2026): λογότυπο στο ίδιο άκρο με τα κείμενα · στήλες επικοινωνίας με ίδια αρχή και τέλος ·
+   κουμπιά μέσα στο πρώτο κάδρο και σε χαμηλό κινητό ── */
+@media (min-width: 1101px) { nav { padding: 0 6%; } }
+@media (min-width: 769px) {
+    .contact-grid { align-items: stretch; }
+    .contact-info, .contact-form-wrap { display: flex; flex-direction: column; }
+    .contact-detail-list { margin-top: auto; }
+    .contact-form-wrap .form-fields, .contact-form-wrap .field:has(textarea) { flex: 1; }
+    .contact-form-wrap .field:has(textarea) { display: flex; flex-direction: column; }
+    .contact-form-wrap .field textarea { flex: 1; }
+}
+@media (max-width: 768px) and (max-height: 700px) {
+    .hero-inner { margin-top: -14px; }
+    .hero-inner .hero-eyebrow { margin: 6px 0 12px; }
+    .hero-inner .hero-value { margin-bottom: 12px; font-size: 14px; }
+}
