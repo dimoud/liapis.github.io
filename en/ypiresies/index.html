@@ -33,14 +33,10 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="robots" content="max-image-preview:large">
     <meta name="theme-color" content="#1a1410">
-    <link rel="preload" as="image" href="../../cover_photo_2.webp" fetchpriority="high">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="../../fa-subset.css">
-    <link rel="stylesheet" href="../../styles.css?v=20261018">
-    <link rel="stylesheet" href="../../selidio-credit.css?v=2">
+    <link rel="preload" as="font" type="font/woff2" href="../../fonts/inter-latin-wght-normal.woff2" crossorigin>
+    <link rel="stylesheet" href="../../fa-subset.css?v=9ce2afd1">
+    <link rel="stylesheet" href="../../styles.css?v=0f0ef233">
+    <link rel="stylesheet" href="../../selidio-credit.css?v=4fccdd73">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "dateModified": "2026-10-11", "author": {"@id": "https://vaiosliapis.gr/#founder"}, "@id": "https://vaiosliapis.gr/ypiresies/#page", "name": "All services", "url": "https://vaiosliapis.gr/ypiresies/", "about": {"@id": "https://vaiosliapis.gr/#business"}, "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Legalising Unauthorised Works", "url": "https://vaiosliapis.gr/en/taktopoiisi-afthaireton/"}, {"@type": "ListItem", "position": 2, "name": "Building e-Identity", "url": "https://vaiosliapis.gr/en/ilektroniki-taftotita-ktiriou/"}, {"@type": "ListItem", "position": 3, "name": "Building Permits", "url": "https://vaiosliapis.gr/en/oikodomiki-adeia/"}, {"@type": "ListItem", "position": 4, "name": "Land Registry Corrections", "url": "https://vaiosliapis.gr/en/ktimatologio/"}, {"@type": "ListItem", "position": 5, "name": "Transfer of Declarations to Law 4495/2017", "url": "https://vaiosliapis.gr/en/taktopoiisi-afthaireton/"}, {"@type": "ListItem", "position": 6, "name": "Construction Supervision", "url": "https://vaiosliapis.gr/en/epivlepsi-kataskevon/"}, {"@type": "ListItem", "position": 7, "name": "Renovation, Repairs & Insulation", "url": "https://vaiosliapis.gr/en/anakainiseis-monoseis/"}, {"@type": "ListItem", "position": 8, "name": "Energy Performance Certificates", "url": "https://vaiosliapis.gr/en/energeiako-pistopoiitiko-pea/"}, {"@type": "ListItem", "position": 9, "name": "Operating Licences", "url": "https://vaiosliapis.gr/en/adeies-leitourgias/"}, {"@type": "ListItem", "position": 10, "name": "Topographic Surveys", "url": "https://vaiosliapis.gr/en/topografika-diagrammata/"}]}, "inLanguage": "el"}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vaiosliapis.gr/en/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://vaiosliapis.gr/en/ypiresies/"}]}</script>
 </head>
@@ -98,9 +94,9 @@
             <a href="../#contact" class="nav-cta" data-i18n="nav.contact">Contact</a>
         </div>
         <div class="lang-toggle" id="langToggle">
-            <a class="lang-btn" data-lang="el" href="../../ypiresies/" hreflang="el" lang="el">🇬🇷 <span class="lcode">ΕΛ</span></a>
+            <a class="lang-btn" data-lang="el" href="../../ypiresies/" hreflang="el" lang="el"><span class="lcode">ΕΛ</span></a>
             <div class="lang-sep"></div>
-            <a class="lang-btn active" data-lang="en" href="./" hreflang="en" lang="en" aria-current="true">🇬🇧 <span class="lcode">EN</span></a>
+            <a class="lang-btn active" data-lang="en" href="./" hreflang="en" lang="en" aria-current="true"><span class="lcode">EN</span></a>
         </div>
         <div class="hamburger" id="hamburger" onclick="toggleMenu()" role="button" tabindex="0" aria-controls="navLinks" aria-expanded="false" aria-label="Menu" data-i18n-aria="nav.menu">
             <span></span><span></span><span></span>
@@ -108,7 +104,7 @@
     </nav>
 
     <!-- Scroll Elevation Meter -->
-    <div class="scroll-elev" id="scrollElev">
+    <div class="scroll-elev" id="scrollElev" aria-hidden="true">
         <div class="elev-track">
             <div class="elev-fill" id="elevFill"></div>
             <div class="elev-dot" id="elevDot"></div>
@@ -128,7 +124,7 @@
             <div class="page-crumbs" role="navigation" aria-label="Breadcrumb" data-i18n-aria="pg.crumbAria"><a href="../" data-i18n="pg.crumb.home">Home</a><span aria-hidden="true">›</span><span aria-current="page" data-i18n="pg.crumb.services">Services</span></div>
             <i class="fa-solid fa-city page-hero-icon" aria-hidden="true"></i>
             <h1 data-i18n="pg.hub.h1a">Civil engineering services</h1>
-            <p class="page-lead" data-i18n="pg.hub.lead">One engineer for your whole property case, from the first check to the contract or the finished works. Choose a service to see how we work and what is needed.</p>
+            <p class="page-lead" data-i18n="pg.hub.lead">One engineer for your whole property case, from the first check to the contract or the finished works.</p>
             <div class="hero-actions">
                 <a href="tel:+306948675267" class="btn-gold"><i class="fa-solid fa-phone" aria-hidden="true"></i><span data-i18n="pg.call">Call · +30 694 867 5267</span></a>
                 <a href="../#contact" class="btn-outline" data-i18n="pg.msg">Send a message</a>
@@ -139,20 +135,20 @@
     <main id="main" class="page-main page-main--wide">
         <p class="page-updated page-updated--hub"><time datetime="2026-10-11" data-i18n="pg.updated.1011">Updated: 11/10/2026</time></p>
         <ul class="hub-grid">
-            <li><a class="hub-card" href="../taktopoiisi-afthaireton/"><i class="fa-solid fa-house-circle-exclamation" aria-hidden="true"></i><h2 data-i18n="s6.title">Legalising Unauthorised Works</h2><p data-i18n="s6.text">Extra floor area, an enclosed semi-open space, a mezzanine or a change of use: we record what is there and tell you from the start what can be legalised and at what fine, and also what cannot. The file then proceeds under the Spatial and Urban Planning Code (Law 5306/2026) until it is closed.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
-            <li><a class="hub-card" href="../ilektroniki-taftotita-ktiriou/"><i class="fa-solid fa-file-signature" aria-hidden="true"></i><h2 data-i18n="s7.title">Building e-Identity</h2><p data-i18n="s7.text">The Building e-Identity (Articles 341 ff., Law 5306/2026) brings together permits, drawings, legalisations and the actual state of the property. After the site visit we complete it on the TEE platform and issue the certificate of completeness the notary asks for in a sale, parental transfer or gift, the so-called “engineer’s certificate”.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
-            <li><a class="hub-card" href="../oikodomiki-adeia/"><i class="fa-solid fa-city" aria-hidden="true"></i><h2 data-i18n="s2.title">Building Permits</h2><p data-i18n="s2.text">Building permits and minor-works approvals are now issued only online, through an engineer. Every file starts with a check of plot eligibility and building terms; from there we prepare the studies and follow the file until the permit is issued.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
-            <li><a class="hub-card" href="../ktimatologio/"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i><h2 data-i18n="s1.title">Land Registry Corrections</h2><p data-i18n="s1.text">We check what the Land Registry says about your property against your deeds. If an area or boundary needs correcting, we prepare the survey that supports it and the application is filed through our partner notary.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
-            <li><a class="hub-card" href="../taktopoiisi-afthaireton/"><i class="fa-solid fa-right-left" aria-hidden="true"></i><h2 data-i18n="s3.title">Transfer of Declarations to Law 4495/2017</h2><p data-i18n="s3.text">Unauthorised works declared under earlier laws (3843/2010, 4014/2011, 4178/2013) often have to be moved to the current regime (Law 5306/2026, formerly 4495/2017) before the declaration can be completed or the property sold. Before the transfer we check what was declared back then and what has changed since.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
-            <li><a class="hub-card" href="../epivlepsi-kataskevon/"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i><h2 data-i18n="s5.title">Construction Supervision</h2><p data-i18n="s5.text">A building permit requires a supervising engineer. We are on site at the critical stages, from excavation to checking the reinforcement before the concrete is poured.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
-            <li><a class="hub-card" href="../anakainiseis-monoseis/"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><h2 data-i18n="s9.title">Renovation, Repairs &amp; Insulation</h2><p data-i18n="s9.text">From a new kitchen or bathroom to external insulation and crack repair. Where a minor-works approval is needed we obtain it, and we supervise the crews until handover.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
-            <li><a class="hub-card" href="../energeiako-pistopoiitiko-pea/"><i class="fa-solid fa-bolt-lightning" aria-hidden="true"></i><h2 data-i18n="s10.title">Energy Performance Certificates</h2><p data-i18n="s10.text">Energy inspection and Energy Performance Certificate for a sale, a lease or an energy-upgrade programme, for homes and business premises. If the rating comes out low, we show you which improvements raise it at a reasonable cost.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
-            <li><a class="hub-card" href="../adeies-leitourgias/"><i class="fa-solid fa-store" aria-hidden="true"></i><h2 data-i18n="s11.title">Operating Licences</h2><p data-i18n="s11.text">For shops, cafés, offices and warehouses we prepare the technical part of the licence: floor plans, engineer’s certificates and, where needed, a fire-safety study. First we check whether the space allows the use you want, before you sign a lease.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
-            <li><a class="hub-card" href="../topografika-diagrammata/"><i class="fa-solid fa-map" aria-hidden="true"></i><h2 data-i18n="s12.title">Topographic Surveys</h2><p data-i18n="s12.text">Topographic plans tied to the Greek reference system EGSA ’87, for permits, the Land Registry or boundary changes, measured on site and drawn to the specifications of the authority that asks for them.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
+            <li><a class="hub-card" href="../taktopoiisi-afthaireton/"><i class="fa-solid fa-house-circle-exclamation" aria-hidden="true"></i><h2 data-i18n="s6.title">Legalising unauthorised works</h2><p data-i18n="s6.text">Survey, classification and the fine before you decide, then the file through to completion.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
+            <li><a class="hub-card" href="../ilektroniki-taftotita-ktiriou/"><i class="fa-solid fa-file-signature" aria-hidden="true"></i><h2 data-i18n="s7.title">Building e-Identity</h2><p data-i18n="s7.text">The “engineer’s certificate” the notary asks for in a sale, parental transfer or gift.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
+            <li><a class="hub-card" href="../oikodomiki-adeia/"><i class="fa-solid fa-city" aria-hidden="true"></i><h2 data-i18n="s2.title">Building permits</h2><p data-i18n="s2.text">Building terms checked, studies prepared and filed online, until the permit is issued.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
+            <li><a class="hub-card" href="../ktimatologio/"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i><h2 data-i18n="s1.title">Land Registry corrections</h2><p data-i18n="s1.text">Registry entries checked against your deeds, with the survey and application for area or boundary corrections.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
+            <li><a class="hub-card" href="../taktopoiisi-afthaireton/"><i class="fa-solid fa-right-left" aria-hidden="true"></i><h2 data-i18n="s3.title">Transfer of declarations to Law 4495/2017</h2><p data-i18n="s3.text">Earlier declarations (Laws 3843/2010, 4014/2011, 4178/2013) moved to the current regime before a transfer.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
+            <li><a class="hub-card" href="../epivlepsi-kataskevon/"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i><h2 data-i18n="s5.title">Construction supervision</h2><p data-i18n="s5.text">On site at the critical stages, from excavation to the concrete pour.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
+            <li><a class="hub-card" href="../anakainiseis-monoseis/"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><h2 data-i18n="s9.title">Renovation, repairs and insulation</h2><p data-i18n="s9.text">Kitchens, bathrooms, insulation and cracks, with the approval required and supervision.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
+            <li><a class="hub-card" href="../energeiako-pistopoiitiko-pea/"><i class="fa-solid fa-bolt-lightning" aria-hidden="true"></i><h2 data-i18n="s10.title">Energy performance certificates</h2><p data-i18n="s10.text">Inspection and energy certificate for a sale, a lease or an energy-upgrade programme.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
+            <li><a class="hub-card" href="../adeies-leitourgias/"><i class="fa-solid fa-store" aria-hidden="true"></i><h2 data-i18n="s11.title">Operating licences</h2><p data-i18n="s11.text">Permitted use checked before you sign a lease, floor plans and a fire-safety study where needed.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
+            <li><a class="hub-card" href="../topografika-diagrammata/"><i class="fa-solid fa-map" aria-hidden="true"></i><h2 data-i18n="s12.title">Topographic surveys</h2><p data-i18n="s12.text">On-site measurement and a plan in EGSA ’87, for permits, the Land Registry or boundary changes.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
             <li><a class="hub-card" href="../larisa/"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><h2 data-i18n="pg.lar.name">Civil engineer for Larissa</h2><p data-i18n="hub.lar.text">Building e-Identity and legalisation of unauthorised works for properties in Larissa, with a site visit at the property and everything else done remotely.</p><span class="hub-more"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></span></a></li>
         </ul>
         <aside class="page-cta">
-            <p data-i18n="pg.cta">Tell us about your property — the first consultation is free.</p>
+            <p data-i18n="pg.cta">Tell us about your property. The first consultation is free.</p>
             <div class="hero-actions">
                 <a href="tel:+306948675267" class="btn-gold"><i class="fa-solid fa-phone" aria-hidden="true"></i><span data-i18n="pg.call">Call · +30 694 867 5267</span></a>
                 <a href="../#contact" class="btn-outline" data-i18n="pg.msg">Send a message</a>
@@ -169,7 +165,7 @@
                 </div>
                 <div class="footer-brand-text">
                     <p class="fname"><a href="../vaios-liapis/" data-i18n="person.name">Vaios Liapis</a></p>
-                    <p class="ftitle" data-i18n="footer.title">Graduate Civil Engineer AUTH</p>
+                    <p class="ftitle" data-i18n="footer.title">Civil engineer, AUTh</p>
                 </div>
             </div>
             <div class="footer-links">
@@ -216,8 +212,8 @@
 
     </script>
 
-    <script src="../../eng-animations.js"></script>
-    <script src="../../i18n.js"></script>
-    <script src="../../consent.js"></script>
+    <script src="../../eng-animations.js?v=f222a0ee"></script>
+    <script fetchpriority="low" src="../../i18n.js?v=975191a1"></script>
+    <script src="../../consent.js?v=30ac3427"></script>
 </body>
 </html>

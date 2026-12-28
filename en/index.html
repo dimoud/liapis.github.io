@@ -40,14 +40,11 @@
 
     <link rel="preload" as="image" href="../cover_photo.webp" fetchpriority="high" media="(min-width: 769px)">
 
-    <link rel="preload" as="image" href="../founder.webp" imagesrcset="founder-800.webp 800w, founder.webp 1254w" imagesizes="(max-width: 900px) 130vw, 64vw">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="../fa-subset.css">
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="../selidio-credit.css?v=2">
+    <link rel="preload" as="image" href="../founder.webp" imagesrcset="../founder-800.webp 800w, ../founder.webp 1254w" imagesizes="(max-width: 768px) 100vw, (max-width: 900px) 62vw, 56vw">
+    <link rel="preload" as="font" type="font/woff2" href="../fonts/inter-latin-wght-normal.woff2" crossorigin>
+    <link rel="stylesheet" href="../fa-subset.css?v=9ce2afd1">
+    <link rel="stylesheet" href="../styles.css?v=0f0ef233">
+    <link rel="stylesheet" href="../selidio-credit.css?v=4fccdd73">
 </head>
 <body>
     <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -103,9 +100,9 @@
             <a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact</a>
         </div>
         <div class="lang-toggle" id="langToggle">
-            <a class="lang-btn" data-lang="el" href="../" hreflang="el" lang="el">🇬🇷 <span class="lcode">ΕΛ</span></a>
+            <a class="lang-btn" data-lang="el" href="../" hreflang="el" lang="el"><span class="lcode">ΕΛ</span></a>
             <div class="lang-sep"></div>
-            <a class="lang-btn active" data-lang="en" href="./" hreflang="en" lang="en" aria-current="true">🇬🇧 <span class="lcode">EN</span></a>
+            <a class="lang-btn active" data-lang="en" href="./" hreflang="en" lang="en" aria-current="true"><span class="lcode">EN</span></a>
         </div>
         <div class="hamburger" id="hamburger" onclick="toggleMenu()" role="button" tabindex="0" aria-controls="navLinks" aria-expanded="false" aria-label="Menu" data-i18n-aria="nav.menu">
             <span></span><span></span><span></span>
@@ -113,7 +110,7 @@
     </nav>
 
     <!-- Scroll Elevation Meter -->
-    <div class="scroll-elev" id="scrollElev">
+    <div class="scroll-elev" id="scrollElev" aria-hidden="true">
         <div class="elev-track">
             <div class="elev-fill" id="elevFill"></div>
             <div class="elev-dot" id="elevDot"></div>
@@ -142,7 +139,7 @@
         </div>
 
         <figure class="hero-portrait">
-            <img src="../founder.webp" srcset="../founder-800.webp 800w, ../founder.webp 1254w" sizes="(max-width: 900px) 130vw, 64vw" alt="Vaios Liapis, civil engineer" data-i18n-alt="hero.photoAlt" width="1254" height="1254" fetchpriority="high">
+            <img src="../founder.webp" srcset="../founder-800.webp 800w, ../founder.webp 1254w" sizes="(max-width: 768px) 100vw, (max-width: 900px) 62vw, 56vw" alt="Vaios Liapis, civil engineer" data-i18n-alt="hero.photoAlt" width="1254" height="1254" fetchpriority="high">
             <figcaption data-i18n="hero.tag">Athens · Attica</figcaption>
         </figure>
 
@@ -152,11 +149,11 @@
                 <span class="line2" data-i18n="hero.name2">LIAPIS</span>
                 <span class="sr-only" data-i18n="hero.h1role"> — Civil Engineer in Athens and Larissa</span>
             </h1>
-            <div class="hero-eyebrow"><span data-i18n="hero.eyebrow">Civil Engineer — AUTH</span></div>
+            <div class="hero-eyebrow"><span data-i18n="hero.eyebrow">Civil Engineer, AUTh</span></div>
             <p class="hero-value" data-i18n="hero.value">Legalising unauthorised works, Building e-Identity and building permits in Athens, across Attica and in Larissa.</p>
             <div class="hero-actions">
                 <a href="tel:+306948675267" class="btn-gold"><i class="fa-solid fa-phone" aria-hidden="true"></i><span data-i18n="hero.call">Call · +30 694 867 5267</span></a>
-                <a href="#contact" class="btn-outline" data-i18n="hero.cta">Get in Touch</a>
+                <a href="#contact" class="btn-outline" data-i18n="hero.cta">Get in touch</a>
             </div>
             <div class="hero-svc" role="navigation" aria-label="Main services" data-i18n-aria="hero.svcAria">
                 <a href="taktopoiisi-afthaireton/"><i class="fa-solid fa-house-circle-exclamation" aria-hidden="true"></i><span data-i18n="nav.svc.tak">Legalising unauthorised works</span></a>
@@ -200,14 +197,14 @@
         <div class="about2">
             <div class="about2-text" data-reveal>
                 <div class="eyebrow"><span data-i18n="about.eyebrow">The engineer</span></div>
-                <h2 class="section-heading light" data-i18n-html="about.heading">Experience &amp; <em>Expertise</em></h2>
-                <p class="about-lead" data-i18n-html="about.lead">Licensed Civil Engineer from the Aristotle University of Thessaloniki, with <span class="years-exp"></span>+ years of experience in urban planning, cadastral, and construction matters for individuals and professionals throughout Attica.</p>
+                <h2 class="section-heading light" data-i18n-html="about.heading">Experience and <em>expertise</em></h2>
+                <p class="about-lead" data-i18n-html="about.lead">Civil engineer (AUTh) with <span class="years-exp">10</span>+ years in planning, land registry and construction matters across Attica.</p>
                 <a class="service-more" href="vaios-liapis/"><span data-i18n="about.more">More about Vaios Liapis</span> <span aria-hidden="true">→</span></a>
                 <ul class="about-feat">
                     <li>
                         <i class="fa-solid fa-clock" aria-hidden="true"></i>
-                        <strong data-i18n="feature.timeline.label">Timeline</strong>
-                        <span data-i18n="feature.timeline.text">Fast response &amp; strict deadline compliance</span>
+                        <strong data-i18n="feature.timeline.label">Reliability</strong>
+                        <span data-i18n="feature.timeline.text">Fast response, deadlines met</span>
                     </li>
                     <li>
                         <i class="fa-solid fa-handshake" aria-hidden="true"></i>
@@ -216,7 +213,7 @@
                     </li>
                     <li>
                         <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
-                        <strong data-i18n="feature.direct.label">Direct</strong>
+                        <strong data-i18n="feature.direct.label">Coverage</strong>
                         <span data-i18n="feature.direct.text">Service across all of Attica</span>
                     </li>
                 </ul>
@@ -278,7 +275,7 @@
         <div class="services-header">
             <div data-reveal>
                 <div class="eyebrow"><span data-i18n="services.eyebrow">What we offer</span></div>
-                <h2 class="section-heading" data-i18n-html="services.heading">Our <em>Services</em></h2>
+                <h2 class="section-heading" data-i18n-html="services.heading">Our <em>services</em></h2>
             </div>
         </div>
 
@@ -293,71 +290,71 @@
             <div class="service-card">
                 <div class="service-num">01</div>
                 <i class="fa-solid fa-house-circle-exclamation service-icon"></i>
-                <h3 data-i18n="s6.title">Legalising Unauthorised Works</h3>
-                <p data-i18n="s6.text">Extra floor area, an enclosed semi-open space, a mezzanine or a change of use: we record what is there and tell you from the start what can be legalised and at what fine, and also what cannot. The file then proceeds under the Spatial and Urban Planning Code (Law 5306/2026) until it is closed.</p>
+                <h3 data-i18n="s6.title">Legalising unauthorised works</h3>
+                <p data-i18n="s6.text">Survey, classification and the fine before you decide, then the file through to completion.</p>
                 <a class="service-more" href="taktopoiisi-afthaireton/"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></a>
             </div>
             <div class="service-card">
                 <div class="service-num">02</div>
                 <i class="fa-solid fa-file-signature service-icon"></i>
                 <h3 data-i18n="s7.title">Building e-Identity</h3>
-                <p data-i18n="s7.text">The Building e-Identity (Articles 341 ff., Law 5306/2026) brings together permits, drawings, legalisations and the actual state of the property. After the site visit we complete it on the TEE platform and issue the certificate of completeness the notary asks for in a sale, parental transfer or gift, the so-called “engineer’s certificate”.</p>
+                <p data-i18n="s7.text">The “engineer’s certificate” the notary asks for in a sale, parental transfer or gift.</p>
                 <a class="service-more" href="ilektroniki-taftotita-ktiriou/"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></a>
             </div>
             <div class="service-card">
                 <div class="service-num">03</div>
                 <i class="fa-solid fa-city service-icon"></i>
-                <h3 data-i18n="s2.title">Building Permits</h3>
-                <p data-i18n="s2.text">Building permits and minor-works approvals are now issued only online, through an engineer. Every file starts with a check of plot eligibility and building terms; from there we prepare the studies and follow the file until the permit is issued.</p>
+                <h3 data-i18n="s2.title">Building permits</h3>
+                <p data-i18n="s2.text">Building terms checked, studies prepared and filed online, until the permit is issued.</p>
                 <a class="service-more" href="oikodomiki-adeia/"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></a>
             </div>
             <div class="service-card">
                 <div class="service-num">04</div>
                 <i class="fa-solid fa-map-location-dot service-icon"></i>
-                <h3 data-i18n="s1.title">Land Registry Corrections</h3>
-                <p data-i18n="s1.text">We check what the Land Registry says about your property against your deeds. If an area or boundary needs correcting, we prepare the survey that supports it and the application is filed through our partner notary.</p>
+                <h3 data-i18n="s1.title">Land Registry corrections</h3>
+                <p data-i18n="s1.text">Registry entries checked against your deeds, with the survey and application for area or boundary corrections.</p>
                 <a class="service-more" href="ktimatologio/"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></a>
             </div>
             <div class="service-card">
                 <div class="service-num">05</div>
                 <i class="fa-solid fa-right-left service-icon"></i>
-                <h3 data-i18n="s3.title">Transfer of Declarations to Law 4495/2017</h3>
-                <p data-i18n="s3.text">Unauthorised works declared under earlier laws (3843/2010, 4014/2011, 4178/2013) often have to be moved to the current regime (Law 5306/2026, formerly 4495/2017) before the declaration can be completed or the property sold. Before the transfer we check what was declared back then and what has changed since.</p>
+                <h3 data-i18n="s3.title">Transfer of declarations to Law 4495/2017</h3>
+                <p data-i18n="s3.text">Earlier declarations (Laws 3843/2010, 4014/2011, 4178/2013) moved to the current regime before a transfer.</p>
                 <a class="service-more" href="taktopoiisi-afthaireton/"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></a>
             </div>
             <div class="service-card">
                 <div class="service-num">06</div>
                 <i class="fa-solid fa-helmet-safety service-icon"></i>
-                <h3 data-i18n="s5.title">Construction Supervision</h3>
-                <p data-i18n="s5.text">A building permit requires a supervising engineer. We are on site at the critical stages, from excavation to checking the reinforcement before the concrete is poured.</p>
+                <h3 data-i18n="s5.title">Construction supervision</h3>
+                <p data-i18n="s5.text">On site at the critical stages, from excavation to the concrete pour.</p>
                 <a class="service-more" href="epivlepsi-kataskevon/"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></a>
             </div>
             <div class="service-card">
                 <div class="service-num">07</div>
                 <i class="fa-solid fa-screwdriver-wrench service-icon"></i>
-                <h3 data-i18n="s9.title">Renovation, Repairs &amp; Insulation</h3>
-                <p data-i18n="s9.text">From a new kitchen or bathroom to external insulation and crack repair. Where a minor-works approval is needed we obtain it, and we supervise the crews until handover.</p>
+                <h3 data-i18n="s9.title">Renovation, repairs and insulation</h3>
+                <p data-i18n="s9.text">Kitchens, bathrooms, insulation and cracks, with the approval required and supervision.</p>
                 <a class="service-more" href="anakainiseis-monoseis/"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></a>
             </div>
             <div class="service-card">
                 <div class="service-num">08</div>
                 <i class="fa-solid fa-bolt-lightning service-icon"></i>
-                <h3 data-i18n="s10.title">Energy Performance Certificates</h3>
-                <p data-i18n="s10.text">Energy inspection and Energy Performance Certificate for a sale, a lease or an energy-upgrade programme, for homes and business premises. If the rating comes out low, we show you which improvements raise it at a reasonable cost.</p>
+                <h3 data-i18n="s10.title">Energy performance certificates</h3>
+                <p data-i18n="s10.text">Inspection and energy certificate for a sale, a lease or an energy-upgrade programme.</p>
                 <a class="service-more" href="energeiako-pistopoiitiko-pea/"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></a>
             </div>
             <div class="service-card">
                 <div class="service-num">09</div>
                 <i class="fa-solid fa-store service-icon"></i>
-                <h3 data-i18n="s11.title">Operating Licences</h3>
-                <p data-i18n="s11.text">For shops, cafés, offices and warehouses we prepare the technical part of the licence: floor plans, engineer’s certificates and, where needed, a fire-safety study. First we check whether the space allows the use you want, before you sign a lease.</p>
+                <h3 data-i18n="s11.title">Operating licences</h3>
+                <p data-i18n="s11.text">Permitted use checked before you sign a lease, floor plans and a fire-safety study where needed.</p>
                 <a class="service-more" href="adeies-leitourgias/"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></a>
             </div>
             <div class="service-card">
                 <div class="service-num">10</div>
                 <i class="fa-solid fa-map service-icon"></i>
-                <h3 data-i18n="s12.title">Topographic Surveys</h3>
-                <p data-i18n="s12.text">Topographic plans tied to the Greek reference system EGSA ’87, for permits, the Land Registry or boundary changes, measured on site and drawn to the specifications of the authority that asks for them.</p>
+                <h3 data-i18n="s12.title">Topographic surveys</h3>
+                <p data-i18n="s12.text">On-site measurement and a plan in EGSA ’87, for permits, the Land Registry or boundary changes.</p>
                 <a class="service-more" href="topografika-diagrammata/"><span data-i18n="pg.more">More</span> <span aria-hidden="true">→</span></a>
             </div>
         </div>
@@ -383,7 +380,7 @@
             <div class="onestop-head">
                 <div class="eyebrow"><span data-i18n="one.eyebrow">From start to finish</span></div>
                 <h2 class="section-heading light" id="onestopHeading" data-i18n-html="one.heading">We handle <em>the whole</em> journey</h2>
-                <p class="onestop-lead" data-i18n="one.lead">You do not have to run from office to office. From the first site visit to the final approval, one person handles your case and coordinates the surveyor, lawyer or notary where they are needed.</p>
+                <p class="onestop-lead" data-i18n="one.lead">One contact for the whole case, from the first site visit to the final approval. We coordinate the surveyor, lawyer or notary.</p>
             </div>
             <ol class="onestop-path">
                 <li><span class="os-node"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span><span class="os-num">01</span><span class="os-label" data-i18n="one.s1">Site visit and survey</span></li>
@@ -401,10 +398,10 @@
         <div class="news-head" data-reveal>
             <div class="eyebrow"><span data-i18n="rev.eyebrow">Client reviews</span></div>
             <h2 class="section-heading" id="reviewsHeading" data-i18n-html="rev.heading_h">What <em>clients</em> say</h2>
-            <p class="reviews-score"><span class="rev-stars" aria-hidden="true">★★★★★</span> <span data-i18n="rev.score">5.0 on Google · 23 reviews (November 2026)</span> · <a href="https://www.google.com/maps?cid=4804519417881909030" rel="noopener" target="_blank" data-i18n="rev.all">All reviews on Google</a></p>
+            <p class="reviews-score"><span class="rev-stars" aria-hidden="true">★★★★★</span> <span data-i18n="rev.score">5.0 on Google · 23 reviews (November 2026)</span> <a href="https://www.google.com/maps?cid=4804519417881909030" rel="noopener" target="_blank" data-i18n="rev.all">All reviews on Google</a></p>
         </div>
         <div class="news-band" id="revBand">
-            <div class="news-track" id="revTrack" style="animation-duration: 117s">
+            <div class="news-track" id="revTrack">
                 <div class="news-card rev-card"><span class="news-card-top"><span class="news-card-cat rev-stars" role="img" aria-label="5 out of 5" data-i18n-aria="rev.stars">★★★★★</span><span class="news-card-date">Google</span></span><span class="news-card-title">Stavros M.</span><span class="news-card-sum" data-i18n="rev.r1">I worked with Vagios on the Building e-Identity and the certificate for the transfer of a flat in Athens. He found a small unauthorised construction, legalised it quickly and prepared everything needed before the contract. Excellent communication and clear costs from the start. I recommend him without reservation to anyone looking for a reliable civil engineer.</span><span class="news-card-src" data-i18n="rev.t.htk">Building e-Identity · property sale in Athens</span></div>
                 <div class="news-card rev-card"><span class="news-card-top"><span class="news-card-cat rev-stars" role="img" aria-label="5 out of 5" data-i18n-aria="rev.stars">★★★★★</span><span class="news-card-date">Google</span></span><span class="news-card-title">Dimitrios M.</span><span class="news-card-sum" data-i18n="rev.r7">Vaios is a highly qualified and flawless civil engineer. We worked together on legalising my home in Thessaloniki. He carried out the requirements check, the accurate survey of the floor plan and the complete file for legalising the unauthorised spaces flawlessly. Excellent speed, integrity and professionalism; Vaios has now become a permanent partner of mine.</span><span class="news-card-src" data-i18n="rev.t.tak">Legalisation of unauthorised works · Thessaloniki</span></div>
                 <div class="news-card rev-card"><span class="news-card-top"><span class="news-card-cat rev-stars" role="img" aria-label="5 out of 5" data-i18n-aria="rev.stars">★★★★★</span><span class="news-card-date">Google</span></span><span class="news-card-title">Jacco P.</span><span class="news-card-sum" data-i18n="rev.r2">Vagios is an excellent professional! I wanted to buy a house in Greece and he handled my case perfectly. He also explained very well all the steps that needed to be done and the paperwork that needed to be delivered.</span><span class="news-card-src" data-i18n="rev.t.buy">Buying a home</span></div>
@@ -433,8 +430,8 @@
         <div class="projects-header">
             <div data-reveal>
                 <div class="eyebrow"><span data-i18n="projects.eyebrow">From our work</span></div>
-                <h2 class="section-heading light" data-i18n-html="projects.heading">Sample <em>Projects</em></h2>
-                <p class="projects-lead" data-i18n="projects.lead">A few of the projects we have carried out. Tap a project to see all its photos.</p>
+                <h2 class="section-heading light" data-i18n-html="projects.heading">Sample <em>projects</em></h2>
+                <p class="projects-lead" data-i18n="projects.lead">Open a project to see all its photos.</p>
             </div>
         </div>
         <div class="sec-meas" data-sec-meas aria-hidden="true">
@@ -452,7 +449,7 @@
                 <div class="project-card-info">
                     <div class="project-cat" data-i18n="pj1.cat">Renovation</div>
                     <h3 id="pj1-t" data-i18n="pj1.title">House, Mykonos</h3>
-                    <p data-i18n="pj1.desc">House renovation: interiors and façades</p>
+                    <p data-i18n="pj1.desc">Interiors and façades</p>
                 </div>
                 <button type="button" class="pj-open" aria-haspopup="dialog" aria-labelledby="pj1-o pj1-t"><span id="pj1-o" class="sr-only" data-i18n="pj.open">Project photos:</span></button>
             </article>
@@ -463,7 +460,7 @@
                 <div class="project-card-info">
                     <div class="project-cat" data-i18n="pj2.cat">Renovation</div>
                     <h3 id="pj2-t" data-i18n="pj2.title">First-floor apartment, Petralona</h3>
-                    <p data-i18n="pj2.desc">Apartment renovation: kitchen, bathroom, bedrooms</p>
+                    <p data-i18n="pj2.desc">Kitchen, bathroom and bedrooms</p>
                 </div>
                 <button type="button" class="pj-open" aria-haspopup="dialog" aria-labelledby="pj2-o pj2-t"><span id="pj2-o" class="sr-only" data-i18n="pj.open">Project photos:</span></button>
             </article>
@@ -474,7 +471,7 @@
                 <div class="project-card-info">
                     <div class="project-cat" data-i18n="pj3.cat">Renovation</div>
                     <h3 id="pj3-t" data-i18n="pj3.title">Apartment, Petralona</h3>
-                    <p data-i18n="pj3.desc">Apartment renovation: kitchen, bathroom, floors, terrace</p>
+                    <p data-i18n="pj3.desc">Kitchen, bathroom, floors and terrace</p>
                 </div>
                 <button type="button" class="pj-open" aria-haspopup="dialog" aria-labelledby="pj3-o pj3-t"><span id="pj3-o" class="sr-only" data-i18n="pj.open">Project photos:</span></button>
             </article>
@@ -497,17 +494,15 @@
         <div class="contact-grid">
             <div class="contact-info" data-reveal>
                 <div class="eyebrow"><span data-i18n="contact.eyebrow">Contact</span></div>
-                <h2 class="section-heading light" data-i18n-html="contact.heading">Let's <em>talk</em></h2>
-                <p class="contact-lead" data-i18n="contact.lead">
-                    We're here for any question or need. Get in touch today for a free initial consultation.
-                </p>
+                <h2 class="section-heading light" data-i18n-html="contact.heading">Let’s <em>talk</em></h2>
+                <p class="contact-lead" data-i18n="contact.lead">The first consultation is free. Call or write, whichever suits you.</p>
 
                 <div class="person-card">
                     <img loading="lazy" decoding="async" src="../founder-sm.webp" width="240" height="240" alt="Vaios Liapis" data-i18n-alt="person.name" class="person-photo"
                          onerror="if(!this.dataset.fallback){this.dataset.fallback='1';this.src='logo-mark.webp';}">
                     <div class="person-details">
                         <h3 data-i18n="person.name">Vaios Liapis</h3>
-                        <p data-i18n="contact.role">Civil Engineer AUTH</p>
+                        <p data-i18n="contact.role">Civil engineer, AUTh</p>
                     </div>
                 </div>
 
@@ -526,13 +521,13 @@
                     </a>
                     <div class="contact-detail">
                         <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-                        <span data-i18n="contact.area">Athens &amp; all of Attica</span>
+                        <span data-i18n="contact.area">Athens and all of Attica</span>
                     </div>
                 </div>
             </div>
 
             <div class="contact-form-wrap" data-reveal>
-                <h3 data-i18n="form.title">Send a Message</h3>
+                <h3 data-i18n="form.title">Send a message</h3>
                 <form id="clientContactForm" class="form-fields">
                     <input type="hidden" name="_to" value="vaioliap93@gmail.com">
                     <input type="hidden" name="_key" value="vl_b8lYlp771H3A_i3u6da8JRO9">
@@ -571,7 +566,7 @@
                         <label for="cf-message" data-i18n="form.label.message">Message</label>
                         <textarea id="cf-message" name="message" placeholder="Briefly describe your request..." data-i18n-placeholder="form.ph.message"></textarea>
                     </div>
-                    <button type="submit" class="btn-submit" data-i18n="form.submit">Send Message</button>
+                    <button type="submit" class="btn-submit" data-i18n="form.submit">Send message</button>
                     <p id="formStatus" role="status" aria-live="polite"></p>
                 </form>
             </div>
@@ -598,7 +593,7 @@
                 </div>
                 <div class="footer-brand-text">
                     <p class="fname"><a href="vaios-liapis/" data-i18n="person.name">Vaios Liapis</a></p>
-                    <p class="ftitle" data-i18n="footer.title">Graduate Civil Engineer AUTH</p>
+                    <p class="ftitle" data-i18n="footer.title">Civil engineer, AUTh</p>
                 </div>
             </div>
             <div class="footer-links">
@@ -731,14 +726,10 @@
             if (!grid || !('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
             var cards = [].slice.call(grid.querySelectorAll('.service-card')), byTop = {};
             cards.forEach(function (el) { var k = el.offsetTop; (byTop[k] = byTop[k] || []).push(el); });
-            var spread = window.innerWidth < 700 ? 14 : 26, lift = window.innerWidth < 700 ? 10 : 18;
             Object.keys(byTop).forEach(function (k) {
-                var row = byTop[k], n = row.length;
-                row.forEach(function (el, c) {
-                    var d = c - (n - 1) / 2;
-                    el.style.transform = 'translate(' + (d * spread).toFixed(1) + 'px,' + ((c % 2 ? 1 : -1) * lift).toFixed(1) + 'px)';
-                    el.style.opacity = '0.45';
-                });
+                var row = byTop[k];
+                /* 28/12/2026: η σειρά ανεβαίνει ενιαία· χωριστές μετατοπίσεις έσπαγαν τις κοινές γραμμές του πίνακα */
+                row.forEach(function (el) { el.style.transform = 'translateY(16px)'; el.style.opacity = '0'; });
                 var io = new IntersectionObserver(function (es) {
                     if (!es[0].isIntersecting) return;
                     io.disconnect();
@@ -821,12 +812,13 @@
         document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
 
     </script>
-    <script src="../eng-animations.js"></script>
-    <script src="../i18n.js"></script>
-    <script src="../reviews-carousel.js" defer></script>
-    <script src="../consent.js"></script>
-    <script src="../news-carousel.js" defer></script>
-    <script src="../map-click.js" defer></script>
+    <script src="../eng-animations.js?v=f222a0ee"></script>
+    <script fetchpriority="low" src="../i18n.js?v=975191a1"></script>
+    <script src="../karouzel.js?v=1d6e2b70"></script>
+    <script src="../reviews-carousel.js?v=735ebb01" defer></script>
+    <script src="../consent.js?v=30ac3427"></script>
+    <script src="../news-carousel.js?v=097b4888" defer></script>
+    <script src="../map-click.js?v=69da713c" defer></script>
     <script>
         /* τίτλος του iframe στη γλώσσα της σελίδας (το map-click.js τον διαβάζει τη στιγμή του πατήματος) */
         document.addEventListener('langchange', function () {
@@ -846,7 +838,7 @@
             io.observe(fig);
         })();
     </script>
-    <script src="../contact-form.js" defer></script>
+    <script src="../contact-form.js?v=8b31473c" defer></script>
 </body>
 </html>
 

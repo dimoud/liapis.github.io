@@ -1,5 +1,5 @@
 /**
- * contact-form.js — φόρμα προς Google Apps Script                       — v2
+ * contact-form.js — φόρμα προς Google Apps Script                       — v3
  * ──────────────────────────────────────────────────────────────────────────
  *   1. Ανάπτυξη του Apps Script ως Web App (Execute as: Me, Access: Anyone).
  *   2. Η διεύθυνση /exec στο GOOGLE_SCRIPT_URL παρακάτω.
@@ -17,11 +17,11 @@
   var MSG = {
     el: { sending: 'Αποστολή…', success: 'Το μήνυμά σας στάλθηκε. Θα επικοινωνήσουμε σύντομα.',
           error: 'Κάτι πήγε στραβά. Δοκιμάστε ξανά ή καλέστε μας.', network: 'Σφάλμα δικτύου. Ελέγξτε τη σύνδεσή σας.',
-          timeout: 'Η αποστολή άργησε πολύ. Δοκιμάστε ξανά ή καλέστε μας.', invalid: 'Συμπληρώστε τα σημειωμένα πεδία.',
+          timeout: 'Η αποστολή άργησε πολύ. Δοκιμάστε ξανά ή καλέστε μας.',
           notConfigured: 'Η φόρμα δεν έχει ρυθμιστεί ακόμα.' },
     en: { sending: 'Sending…', success: 'Your message was sent. We will be in touch soon.',
           error: 'Something went wrong. Please try again or call us.', network: 'Network error. Check your connection.',
-          timeout: 'Sending took too long. Please try again or call us.', invalid: 'Please complete the highlighted fields.',
+          timeout: 'Sending took too long. Please try again or call us.',
           notConfigured: 'The form is not configured yet.' }
   };
   function T(k) { var l = (document.documentElement.lang || 'el').slice(0, 2); return (MSG[l] || MSG.el)[k]; }
@@ -33,20 +33,41 @@
     el.style.display = 'block';
   }
 
+  /* v3: κάθε πεδίο λέει κάτω του τι λείπει και γιατί· το μήνυμα φεύγει μόλις διορθωθεί */
+  var ERR = {
+    el: { name: 'Γράψτε το όνομά σας.', email: 'Γράψτε το email σας, για να λάβετε απάντηση.', emailType: 'Το email δεν είναι πλήρες. Παράδειγμα: onoma@example.gr', other: 'Συμπληρώστε αυτό το πεδίο.' },
+    en: { name: 'Enter your name.', email: 'Enter your email so we can reply.', emailType: 'This email is incomplete. Example: name@example.com', other: 'Please fill in this field.' }
+  };
+  function lathos(f) {
+    var E = ERR[(document.documentElement.lang || 'el').slice(0, 2)] || ERR.el;
+    if (f.validity.typeMismatch) return E.emailType;
+    return f.validity.valid ? '' : (E[f.name] || E.other);
+  }
+  function deixe(f) {
+    var id = (f.id || f.name) + '-err', p = document.getElementById(id), m = lathos(f);
+    if (!m) { if (p) p.remove(); f.removeAttribute('aria-invalid'); f.removeAttribute('aria-describedby'); return true; }
+    if (!p) { p = document.createElement('p'); p.id = id; p.className = 'field-err'; f.insertAdjacentElement('afterend', p); }
+    p.textContent = m; f.setAttribute('aria-invalid', 'true'); f.setAttribute('aria-describedby', id);
+    return false;
+  }
+  function elegxosPedion(form) {
+    var bad = Array.prototype.filter.call(form.elements, function (f) { return f.willValidate && f.type !== 'submit' && !deixe(f); });
+    if (bad[0]) bad[0].focus();
+    return !bad.length;
+  }
+
   function init() {
     var form   = document.getElementById('clientContactForm');
     var status = document.getElementById('formStatus');
     if (!form) return;
+    form.noValidate = true;
+    form.addEventListener('input', function (e) { if (e.target.getAttribute('aria-invalid')) deixe(e.target); });
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
       if (GOOGLE_SCRIPT_URL.indexOf('YOUR_') === 0) { setStatus(status, T('notConfigured'), 'error'); return; }
-      if (form.checkValidity && !form.checkValidity()) {
-        setStatus(status, T('invalid'), 'error');
-        if (form.reportValidity) form.reportValidity();
-        return;
-      }
+      if (!elegxosPedion(form)) return;
 
       var btn = form.querySelector('[type="submit"]');
       var label = btn ? btn.textContent : '';

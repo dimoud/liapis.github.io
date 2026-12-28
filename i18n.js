@@ -35,7 +35,7 @@
         'meta.hub.desc': { el: 'Όλες οι υπηρεσίες του πολιτικού μηχανικού: αυθαίρετα, Ηλεκτρονική Ταυτότητα, άδειες, ΠΕΑ, τοπογραφικά, Κτηματολόγιο, ανακαινίσεις, σε Αθήνα, Αττική και Λάρισα.', en: 'All civil engineering services: unauthorised works, Building e-Identity, permits, energy certificates, surveys, Land Registry, renovation in Athens and Larissa.' },
         'pg.hub.h1': { el: 'Όλες οι υπηρεσίες', en: 'All services' },
         'pg.hub.h1a': { el: 'Υπηρεσίες πολιτικού μηχανικού', en: 'Civil engineering services' },
-        'pg.hub.lead': { el: 'Ένας μηχανικός για όλη την υπόθεση του ακινήτου σας, από τον πρώτο έλεγχο ως το συμβόλαιο ή την παράδοση του έργου. Διαλέξτε την υπηρεσία για να δείτε πώς δουλεύουμε και τι χρειάζεται.', en: 'One engineer for your whole property case, from the first check to the contract or the finished works. Choose a service to see how we work and what is needed.' },
+        'pg.hub.lead': { el: 'Ένας μηχανικός για όλη την υπόθεση του ακινήτου σας, από τον πρώτο έλεγχο ως το συμβόλαιο ή την παράδοση του έργου.', en: 'One engineer for your whole property case, from the first check to the contract or the finished works.' },
         'nav.svc.all': { el: 'Όλες οι υπηρεσίες →', en: 'All services →' },
         'nav.close': { el: 'Κλείσιμο μενού', en: 'Close menu' },
         'gallery.aria': { el: 'Φωτογραφίες έργου', en: 'Project photos' },
@@ -125,7 +125,7 @@
         'nav.svc.ktim': { el: 'Κτηματολόγιο', en: 'Land Registry' },
         'pg.ktim.h1': { el: 'Κτηματολόγιο: έλεγχος και διορθώσεις', en: 'Land Registry: checks and corrections' },
         'pg.ktim.h1a': { el: 'Κτηματολόγιο: έλεγχος και διορθώσεις στην Αθήνα', en: 'Land Registry checks and corrections in Athens' },
-        'pg.ktim.lead': { el: 'Λάθος εμβαδόν, μετατοπισμένα όρια ή ακίνητο που φαίνεται «αγνώστου ιδιοκτήτη». Ελέγχουμε τι γράφει το Κτηματολόγιο, τι ισχύει στην πραγματικότητα και ποιος είναι ο δρόμος για τη διόρθωση.', en: 'A wrong area, shifted boundaries or a property shown as “unknown owner”. We check what the Land Registry says, what is true on the ground and which route leads to the correction.' },
+        'pg.ktim.lead': { el: 'Λάθος εμβαδόν, μετατοπισμένα όρια ή ένδειξη «αγνώστου ιδιοκτήτη»: έλεγχος των εγγραφών και ο σωστός δρόμος για τη διόρθωση.', en: 'A wrong area, shifted boundaries or an “unknown owner” entry: we check the records and find the right route to the correction.' },
         'pg.ktim.now.t': { el: 'Τι μπορεί να διορθωθεί', en: 'What can be corrected' },
         'pg.ktim.now.p1': { el: 'Τα <strong>γεωμετρικά στοιχεία</strong>, όπως εμβαδόν και όρια, διορθώνονται με αίτηση στο Κτηματολόγιο, με τοπογραφικό διάγραμμα μεταβολών και τη σύμφωνη γνώμη των ομόρων που θίγονται (άρθρο 19 §2 ν.2664/1998). Την αίτηση δεν την υποβάλλει ο μηχανικός· την υποβάλλει ο συνεργαζόμενος συμβολαιογράφος μας, με το τοπογραφικό που ετοιμάζουμε εμείς.', en: '<strong>Geometric details</strong> such as area and boundaries are corrected by application to the Land Registry, with a survey of the change and the consent of any affected neighbours (Article 19(2), Law 2664/1998). The engineer does not file the application: our partner notary does, with the survey we prepare.' },
         'pg.ktim.now.p2': { el: 'Όταν η διαφορά αφορά την ίδια την κυριότητα, για παράδειγμα λάθος δικαιούχος ή ένδειξη «αγνώστου ιδιοκτήτη», ο δρόμος είναι νομικός και η υπόθεση προχωρά μαζί με δικηγόρο. Η προθεσμία για τη διόρθωση ανακριβών πρώτων εγγραφών έχει παραταθεί πολλές φορές, γι’ αυτό την ελέγχουμε σε κάθε υπόθεση.', en: 'When the issue is ownership itself, for example the wrong owner or an “unknown owner” entry, the route is legal and the case proceeds with a lawyer. The deadline for correcting inaccurate first entries has been extended many times, so we check it for every case.' },
@@ -177,7 +177,7 @@
         'nav.svc.pea': { el: 'Ενεργειακό πιστοποιητικό (ΠΕΑ)', en: 'Energy certificate (EPC)' },
         'pg.pea.h1': { el: 'Ενεργειακό Πιστοποιητικό (ΠΕΑ)', en: 'Energy Performance Certificate (EPC)' },
         'pg.pea.h1a': { el: 'Ενεργειακό Πιστοποιητικό (ΠΕΑ) στην Αθήνα', en: 'Energy Performance Certificate (EPC) in Athens' },
-        'pg.pea.lead': { el: 'Για πώληση ή ενοικίαση, για νέο κτίριο και για το «Εξοικονομώ». Επίσκεψη, υπολογισμός και καταχώριση, με τον αριθμό πρωτοκόλλου που ζητούν ο συμβολαιογράφος και η δήλωση μίσθωσης.', en: 'For a sale or a rental, for a new building and for energy-upgrade grants. Site visit, calculation and registration, with the protocol number the notary and the rental declaration ask for.' },
+        'pg.pea.lead': { el: 'Για πώληση, ενοικίαση, νέο κτίριο ή «Εξοικονομώ»: επίσκεψη, υπολογισμός και καταχώριση με αριθμό πρωτοκόλλου.', en: 'For a sale, a rental, a new building or an energy-upgrade grant: site visit, calculation and registration with a protocol number.' },
         'pg.pea.now.t': { el: 'Πότε χρειάζεται ΠΕΑ', en: 'When you need an EPC' },
         'pg.pea.now.p1': { el: 'Κατά τον ν.4122/2013 (άρθρο 12), ΠΕΑ χρειάζεται <strong>στην πώληση</strong> και <strong>στη μίσθωση σε νέο ενοικιαστή</strong>, καθώς και μετά την κατασκευή νέου κτιρίου ή μια ριζική ανακαίνιση. Ισχύει και για διαμερίσματα κάτω από 50 τ.μ.', en: 'Under Law 4122/2013 (Article 12), an EPC is required <strong>when selling</strong> and <strong>when renting to a new tenant</strong>, as well as after a new building is completed or a major renovation. It also applies to flats under 50 m².' },
         'pg.pea.now.p2': { el: 'Ο αριθμός πρωτοκόλλου του ΠΕΑ αναγράφεται στο συμβόλαιο αγοραπωλησίας και στη δήλωση μίσθωσης. Όταν το ακίνητο διαφημίζεται για πώληση ή ενοικίαση, η ενεργειακή κατηγορία πρέπει να φαίνεται στην αγγελία.', en: 'The EPC protocol number goes into the sale contract and the rental declaration. When the property is advertised for sale or rent, the energy class must appear in the listing.' },
@@ -217,8 +217,8 @@
         /* HERO */
         'hero.name1':   { el: 'ΒΑΪΟΣ',                   en: 'VAIOS' },
         'hero.name2':   { el: 'ΛΙΑΠΗΣ',                  en: 'LIAPIS' },
-        'hero.eyebrow': { el: 'Πολιτικός Μηχανικός ΑΠΘ', en: 'Civil Engineer — AUTH' },
-        'hero.cta':     { el: 'Επικοινωνία',              en: 'Get in Touch' },
+        'hero.eyebrow': { el: 'Πολιτικός Μηχανικός ΑΠΘ', en: 'Civil Engineer, AUTh' },
+        'hero.cta': { el: 'Επικοινωνία', en: 'Get in touch' },
         'hero.value':   { el: 'Τακτοποίηση αυθαιρέτων, Ηλεκτρονική Ταυτότητα Κτιρίου και οικοδομικές άδειες στην Αθήνα, σε όλη την Αττική και στη Λάρισα.', en: 'Legalising unauthorised works, Building e-Identity and building permits in Athens, across Attica and in Larissa.' },
         'hero.call':    { el: 'Κλήση · 694 867 5267', en: 'Call · +30 694 867 5267' },
         'hero.h1role': { el: ' — Πολιτικός Μηχανικός στην Αθήνα και τη Λάρισα', en: ' — Civil Engineer in Athens and Larissa' },
@@ -238,14 +238,8 @@
         'marquee.m6': { el: 'Διπλωματούχος Μηχανικός ΑΠΘ',     en: 'Graduate Engineer AUTH' },
 
         /* ABOUT */
-        'about.heading': {
-            el: 'Εμπειρία &amp; <em>Εξειδίκευση</em>',
-            en: 'Experience &amp; <em>Expertise</em>',
-        },
-        'about.lead': {
-            el: 'Διπλωματούχος Πολιτικός Μηχανικός του Αριστοτέλειου Πανεπιστημίου Θεσσαλονίκης, με <span class="years-exp"></span>+ χρόνια εμπειρία στην αντιμετώπιση πολεοδομικών, κτηματολογικών και κατασκευαστικών θεμάτων για ιδιώτες και επαγγελματίες σε όλη την Αττική.',
-            en: 'Licensed Civil Engineer from the Aristotle University of Thessaloniki, with <span class="years-exp"></span>+ years of experience in urban planning, cadastral, and construction matters for individuals and professionals throughout Attica.',
-        },
+        'about.heading': { el: 'Εμπειρία και <em>εξειδίκευση</em>', en: 'Experience and <em>expertise</em>' },
+        'about.lead': { el: 'Διπλωματούχος πολιτικός μηχανικός ΑΠΘ, με <span class="years-exp">10</span>+ χρόνια σε πολεοδομικά, κτηματολογικά και κατασκευαστικά θέματα σε όλη την Αττική.', en: 'Civil engineer (AUTh) with <span class="years-exp">10</span>+ years in planning, land registry and construction matters across Attica.' },
         'about.dim': { el: 'Αθήνα — Αττική', en: 'Athens — Attica' },
         'about.eyebrow': { el: 'Ο μηχανικός', en: 'The engineer' },
         'about.drawCap': { el: 'Τομή · Φέρων οργανισμός από οπλισμένο σκυρόδεμα', en: 'Section · Reinforced-concrete structural frame' },
@@ -253,70 +247,67 @@
         'news.heading': { el: 'Τι <em>αλλάζει</em> στη νομοθεσία', en: 'News <em>feed</em>' },
 
         /* FEATURES */
-        'feature.timeline.label':     { el: 'Χρονοδιάγραμμα', en: 'Timeline' },
-        'feature.timeline.text':      { el: 'Γρήγορη ανταπόκριση & τήρηση προθεσμιών', en: 'Fast response & strict deadline compliance' },
+        'feature.timeline.label': { el: 'Συνέπεια', en: 'Reliability' },
+        'feature.timeline.text': { el: 'Γρήγορη ανταπόκριση, τήρηση προθεσμιών', en: 'Fast response, deadlines met' },
         'feature.transparency.label': { el: 'Διαφάνεια',       en: 'Transparency' },
         'feature.transparency.text':  { el: 'Σαφής ενημέρωση σε κάθε στάδιο',          en: 'Clear updates at every stage' },
-        'feature.direct.label':       { el: 'Άμεση',           en: 'Direct' },
+        'feature.direct.label': { el: 'Κάλυψη', en: 'Coverage' },
         'feature.direct.text':        { el: 'Εξυπηρέτηση σε ολόκληρη την Αττική',      en: 'Service across all of Attica' },
 
         /* SERVICES */
         'services.eyebrow': { el: 'Τι προσφέρουμε',  en: 'What we offer' },
-        'services.heading': {
-            el: 'Οι <em>Υπηρεσίες</em> μας',
-            en: 'Our <em>Services</em>',
-        },
+        'services.heading': { el: 'Οι <em>υπηρεσίες</em> μας', en: 'Our <em>services</em>' },
         'service.more': { el: 'Μάθε Περισσότερα', en: 'Learn More' },
 
-        's1.title': { el: 'Κτηματολόγιο: Διορθώσεις', en: 'Land Registry Corrections' },
-        's1.text': { el: 'Ελέγχουμε τι γράφει το Κτηματολόγιο για το ακίνητό σας σε σχέση με τους τίτλους. Αν χρειαστεί διόρθωση εμβαδού ή ορίων, ετοιμάζουμε το τοπογραφικό που τη στηρίζει και η αίτηση υποβάλλεται μέσω του συνεργαζόμενου συμβολαιογράφου μας.', en: 'We check what the Land Registry says about your property against your deeds. If an area or boundary needs correcting, we prepare the survey that supports it and the application is filed through our partner notary.' },
+        's1.title': { el: 'Κτηματολόγιο: διορθώσεις', en: 'Land Registry corrections' },
+        's1.text': { el: 'Σύγκριση εγγραφών και τίτλων, τοπογραφικό και αίτηση διόρθωσης για εμβαδόν ή όρια.', en: 'Registry entries checked against your deeds, with the survey and application for area or boundary corrections.' },
 
-        's2.title': { el: 'Πολεοδομικές Άδειες', en: 'Building Permits' },
-        's2.text':  { el: 'Οικοδομικές άδειες και εγκρίσεις εργασιών μικρής κλίμακας εκδίδονται πλέον μόνο ηλεκτρονικά, μέσω μηχανικού. Ο φάκελος ξεκινά από τον έλεγχο αρτιότητας και όρων δόμησης· από εκεί και πέρα συντάσσουμε τις μελέτες και τον παρακολουθούμε μέχρι την έκδοση.', en: 'Building permits and minor-works approvals are now issued only online, through an engineer. Every file starts with a check of plot eligibility and building terms; from there we prepare the studies and follow the file until the permit is issued.' },
+        's2.title': { el: 'Πολεοδομικές άδειες', en: 'Building permits' },
+        's2.text': { el: 'Έλεγχος όρων δόμησης, μελέτες και ηλεκτρονική υποβολή, ως την έκδοση της άδειας.', en: 'Building terms checked, studies prepared and filed online, until the permit is issued.' },
 
-        's3.title': { el: 'Μεταφορά Αυθαιρέτων στον ν.4495/2017', en: 'Transfer of Declarations to Law 4495/2017' },
-        's3.text':  { el: 'Αυθαίρετα που είχαν δηλωθεί με παλαιότερους νόμους (ν.3843/2010, ν.4014/2011, ν.4178/2013) συχνά πρέπει να περάσουν στη ρύθμιση του πρώην ν.4495/2017 (σήμερα Κώδικας Χωροταξίας-Πολεοδομίας) για να ολοκληρωθεί η δήλωση ή για να γίνει μεταβίβαση. Πριν τη μεταφορά ελέγχουμε τι είχε δηλωθεί τότε και τι έχει αλλάξει στο μεταξύ.', en: 'Unauthorised works declared under earlier laws (3843/2010, 4014/2011, 4178/2013) often have to be moved to the current regime (Law 5306/2026, formerly 4495/2017) before the declaration can be completed or the property sold. Before the transfer we check what was declared back then and what has changed since.' },
+        's3.title': { el: 'Μεταφορά αυθαιρέτων στον ν.4495/2017', en: 'Transfer of declarations to Law 4495/2017' },
+        's3.text': { el: 'Παλαιές δηλώσεις (ν.3843/2010, ν.4014/2011, ν.4178/2013) περνούν στη σημερινή ρύθμιση, πριν από τη μεταβίβαση.', en: 'Earlier declarations (Laws 3843/2010, 4014/2011, 4178/2013) moved to the current regime before a transfer.' },
 
         's4.title': { el: 'Βεβαιώσεις Μηχανικού για Μεταβίβαση', en: 'Engineer’s Certificate for Property Transfers' },
         's4.text': { el: 'Για αγοραπωλησία, γονική παροχή ή δωρεά χρειάζεται η Ηλεκτρονική Ταυτότητα του ακινήτου με το πιστοποιητικό πληρότητας, που ισχύει δύο μήνες. Μετά την αυτοψία και τη σύγκριση με την άδεια, αν βρεθεί αυθαιρεσία σας λέμε πριν το συμβόλαιο πώς διορθώνεται.', en: 'For a sale, a parental transfer or a gift, the notary needs the property’s Building e-Identity with its certificate of completeness, valid for two months. After the site visit and the comparison with the permit, if anything is unauthorised we tell you before the contract how to fix it.' },
 
-        's5.title': { el: 'Επίβλεψη Κατασκευών & Έργων', en: 'Construction Supervision' },
-        's5.text':  { el: 'Η οικοδομική άδεια προβλέπει επιβλέποντα μηχανικό. Είμαστε στο εργοτάξιο στις κρίσιμες φάσεις, από την εκσκαφή ως τον έλεγχο του οπλισμού πριν τη σκυροδέτηση.', en: 'A building permit requires a supervising engineer. We are on site at the critical stages, from excavation to checking the reinforcement before the concrete is poured.' },
+        's5.title': { el: 'Επίβλεψη κατασκευών και έργων', en: 'Construction supervision' },
+        's5.text': { el: 'Παρουσία στο εργοτάξιο στις κρίσιμες φάσεις, από την εκσκαφή ως τη σκυροδέτηση.', en: 'On site at the critical stages, from excavation to the concrete pour.' },
 
-        's6.title': { el: 'Τακτοποίηση Αυθαιρέτων', en: 'Legalising Unauthorised Works' },
-        's6.text':  { el: 'Υπέρβαση δόμησης, κλειστός ημιυπαίθριος, πατάρι ή αλλαγή χρήσης: καταγράφουμε τι υπάρχει και σας λέμε από την αρχή τι τακτοποιείται και με ποιο πρόστιμο, αλλά και τι δεν τακτοποιείται. Ο φάκελος προχωρά κατά τον Κώδικα Χωροταξίας-Πολεοδομίας (ν.5306/2026, πρώην ν.4495/2017) μέχρι την περαίωση.', en: 'Extra floor area, an enclosed semi-open space, a mezzanine or a change of use: we record what is there and tell you from the start what can be legalised and at what fine, and also what cannot. The file then proceeds under the Spatial and Urban Planning Code (Law 5306/2026) until it is closed.' },
+        's6.title': { el: 'Τακτοποίηση αυθαιρέτων', en: 'Legalising unauthorised works' },
+        's6.text': { el: 'Καταγραφή, κατάταξη και πρόστιμο πριν αποφασίσετε, και φάκελος ως την περαίωση.', en: 'Survey, classification and the fine before you decide, then the file through to completion.' },
 
         's7.title': { el: 'Ηλεκτρονική Ταυτότητα Κτιρίου', en: 'Building e-Identity' },
-        's7.text': { el: 'Η Ηλεκτρονική Ταυτότητα Κτιρίου (άρθρα 341 επ. του Κώδικα Χωροταξίας-Πολεοδομίας, ν.5306/2026) συγκεντρώνει άδειες, σχέδια, τακτοποιήσεις και την πραγματική κατάσταση του ακινήτου. Μετά την αυτοψία τη συμπληρώνουμε στην πλατφόρμα του ΤΕΕ και εκδίδουμε το πιστοποιητικό πληρότητας που ζητά ο συμβολαιογράφος σε πώληση, γονική παροχή ή δωρεά, τη λεγόμενη «βεβαίωση μηχανικού».', en: 'The Building e-Identity (Articles 341 ff., Law 5306/2026) brings together permits, drawings, legalisations and the actual state of the property. After the site visit we complete it on the TEE platform and issue the certificate of completeness the notary asks for in a sale, parental transfer or gift, the so-called “engineer’s certificate”.' },
+        's7.text': { el: 'Η «βεβαίωση μηχανικού» που ζητά ο συμβολαιογράφος σε πώληση, γονική παροχή ή δωρεά.', en: 'The “engineer’s certificate” the notary asks for in a sale, parental transfer or gift.' },
 
         's8.title': { el: 'Υπηρεσία Μιας Στάσης', en: 'One-Stop Service' },
         's8.text':  { el: 'Μια υπόθεση ακινήτου συχνά χρειάζεται μηχανικό, τοπογράφο, δικηγόρο και συμβολαιογράφο. Συντονίζουμε εμείς τους συνεργάτες και εσείς έχετε έναν άνθρωπο να ρωτάτε.', en: 'A property case often needs an engineer, a surveyor, a lawyer and a notary. We coordinate the partners, and you have one person to ask.' },
 
-        's9.title': { el: 'Ανακαινίσεις, Επισκευές & Μονώσεις', en: 'Renovation, Repairs & Insulation' },
-        's9.text':  { el: 'Από ανακαίνιση κουζίνας και μπάνιου μέχρι θερμομόνωση κελύφους και επισκευή ρωγμών. Όπου απαιτείται έγκριση εργασιών μικρής κλίμακας την εκδίδουμε εμείς, και επιβλέπουμε τα συνεργεία μέχρι την παράδοση.', en: 'From a new kitchen or bathroom to external insulation and crack repair. Where a minor-works approval is needed we obtain it, and we supervise the crews until handover.' },
+        's9.title': { el: 'Ανακαινίσεις, επισκευές και μονώσεις', en: 'Renovation, repairs and insulation' },
+        's9.text': { el: 'Κουζίνα, μπάνιο, θερμομόνωση και ρωγμές, με την έγκριση που απαιτείται και επίβλεψη.', en: 'Kitchens, bathrooms, insulation and cracks, with the approval required and supervision.' },
 
-        's10.title': { el: 'Ενεργειακά Πιστοποιητικά', en: 'Energy Performance Certificates' },
-        's10.text':  { el: 'Ενεργειακή επιθεώρηση και Πιστοποιητικό Ενεργειακής Απόδοσης για πώληση, μίσθωση ή πρόγραμμα ενεργειακής αναβάθμισης, σε κατοικίες και επαγγελματικούς χώρους. Αν η κατάταξη βγει χαμηλή, σας δείχνουμε ποιες παρεμβάσεις την ανεβάζουν με λογικό κόστος.', en: 'Energy inspection and Energy Performance Certificate for a sale, a lease or an energy-upgrade programme, for homes and business premises. If the rating comes out low, we show you which improvements raise it at a reasonable cost.' },
+        's10.title': { el: 'Ενεργειακά πιστοποιητικά', en: 'Energy performance certificates' },
+        's10.text': { el: 'Επιθεώρηση και ΠΕΑ για πώληση, μίσθωση ή πρόγραμμα ενεργειακής αναβάθμισης.', en: 'Inspection and energy certificate for a sale, a lease or an energy-upgrade programme.' },
 
-        's11.title': { el: 'Άδειες Λειτουργίας', en: 'Operating Licences' },
-        's11.text':  { el: 'Για καταστήματα, καφέ, γραφεία και αποθήκες ετοιμάζουμε τα τεχνικά στοιχεία της αδειοδότησης: κατόψεις, βεβαιώσεις μηχανικού και, όπου χρειάζεται, μελέτη πυροπροστασίας. Πρώτα ελέγχουμε αν ο χώρος επιτρέπει τη χρήση που θέλετε, πριν υπογράψετε μίσθωση.', en: 'For shops, cafés, offices and warehouses we prepare the technical part of the licence: floor plans, engineer’s certificates and, where needed, a fire-safety study. First we check whether the space allows the use you want, before you sign a lease.' },
+        's11.title': { el: 'Άδειες λειτουργίας', en: 'Operating licences' },
+        's11.text': { el: 'Έλεγχος χρήσης του χώρου πριν τη μίσθωση, κατόψεις και μελέτη πυροπροστασίας όπου χρειάζεται.', en: 'Permitted use checked before you sign a lease, floor plans and a fire-safety study where needed.' },
 
-        's12.title': { el: 'Τοπογραφικά Διαγράμματα', en: 'Topographic Surveys' },
-        's12.text':  { el: 'Τοπογραφικό διάγραμμα εξαρτημένο στο ΕΓΣΑ ’87, για άδεια, Κτηματολόγιο ή αλλαγή ορίων, με μέτρηση στο πεδίο και τις προδιαγραφές της υπηρεσίας που το ζητά.', en: 'Topographic plans tied to the Greek reference system EGSA ’87, for permits, the Land Registry or boundary changes, measured on site and drawn to the specifications of the authority that asks for them.' },
+        's12.title': { el: 'Τοπογραφικά διαγράμματα', en: 'Topographic surveys' },
+        's12.text': { el: 'Μέτρηση στο πεδίο και διάγραμμα στο ΕΓΣΑ ’87, για άδεια, Κτηματολόγιο ή αλλαγή ορίων.', en: 'On-site measurement and a plan in EGSA ’87, for permits, the Land Registry or boundary changes.' },
 
         /* PROJECTS */
         'projects.eyebrow': { el: 'Από τη δουλειά μας', en: 'From our work' },
-        'projects.heading': { el: 'Δείγματα <em>Έργων</em>', en: 'Sample <em>Projects</em>' },
-        'projects.lead': { el: 'Μερικά από τα έργα που έχουμε αναλάβει. Πατήστε σε ένα έργο για να δείτε όλες τις φωτογραφίες.', en: 'A few of the projects we have carried out. Tap a project to see all its photos.' },
+        'projects.heading': { el: 'Δείγματα <em>έργων</em>', en: 'Sample <em>projects</em>' },
+        'projects.lead': { el: 'Κάθε έργο ανοίγει σε όλες του τις φωτογραφίες.', en: 'Open a project to see all its photos.' },
         'pj1.cat': { el: 'Ανακαίνιση', en: 'Renovation' },
         'pj1.title': { el: 'Κατοικία, Μύκονος', en: 'House, Mykonos' },
-        'pj1.desc': { el: 'Ανακαίνιση κατοικίας: εσωτερικοί χώροι και όψεις', en: 'House renovation: interiors and façades' },
+        'pj1.desc': { el: 'Εσωτερικοί χώροι και όψεις', en: 'Interiors and façades' },
         'pj2.cat': { el: 'Ανακαίνιση', en: 'Renovation' },
         'pj2.title': { el: 'Διαμέρισμα 1ου ορόφου, Πετράλωνα', en: 'First-floor apartment, Petralona' },
-        'pj2.desc': { el: 'Ανακαίνιση διαμερίσματος: κουζίνα, λουτρό, υπνοδωμάτια', en: 'Apartment renovation: kitchen, bathroom, bedrooms' },
+        'pj2.desc': { el: 'Κουζίνα, λουτρό και υπνοδωμάτια', en: 'Kitchen, bathroom and bedrooms' },
         'pj3.cat': { el: 'Ανακαίνιση', en: 'Renovation' },
         'pj3.title': { el: 'Διαμέρισμα, Πετράλωνα', en: 'Apartment, Petralona' },
-        'pj3.desc': { el: 'Ανακαίνιση διαμερίσματος: κουζίνα, λουτρό, δάπεδα, βεράντα', en: 'Apartment renovation: kitchen, bathroom, floors, terrace' },
+        'pj3.desc': { el: 'Κουζίνα, λουτρό, δάπεδα και βεράντα', en: 'Kitchen, bathroom, floors and terrace' },
         'pj.photos': { el: 'φωτογραφίες', en: 'photos' },
         'pj.open': { el: 'Φωτογραφίες του έργου:', en: 'Project photos:' },
         'gal.close': { el: 'Κλείσιμο', en: 'Close' },
@@ -330,18 +321,12 @@
 
         /* CONTACT */
         'contact.eyebrow': { el: 'Επικοινωνία', en: 'Contact' },
-        'contact.heading': {
-            el: 'Μιλήστε <em>μαζί μας</em>',
-            en: 'Let\'s <em>talk</em>',
-        },
-        'contact.lead': {
-            el: 'Είμαστε εδώ για κάθε ερώτηση ή ανάγκη. Επικοινωνήστε μαζί μας σήμερα για δωρεάν αρχική ενημέρωση.',
-            en: 'We\'re here for any question or need. Get in touch today for a free initial consultation.',
-        },
-        'contact.role': { el: 'Πολιτικός Μηχανικός ΑΠΘ', en: 'Civil Engineer AUTH' },
+        'contact.heading': { el: 'Μιλήστε <em>μαζί μας</em>', en: 'Let’s <em>talk</em>' },
+        'contact.lead': { el: 'Η πρώτη ενημέρωση είναι δωρεάν. Τηλέφωνο ή μήνυμα, όπως σας βολεύει.', en: 'The first consultation is free. Call or write, whichever suits you.' },
+        'contact.role': { el: 'Πολιτικός μηχανικός ΑΠΘ', en: 'Civil engineer, AUTh' },
 
         /* FORM */
-        'form.title':          { el: 'Στείλτε μήνυμα',        en: 'Send a Message' },
+        'form.title': { el: 'Στείλτε μήνυμα', en: 'Send a message' },
         'form.label.name':     { el: 'Ονοματεπώνυμο',         en: 'Full Name' },
         'form.ph.name':        { el: 'Το όνομά σας',           en: 'Your name' },
         'form.label.phone':    { el: 'Τηλέφωνο',              en: 'Phone' },
@@ -353,13 +338,13 @@
         'form.opt.5':          { el: 'Άλλο',                           en: 'Other' },
         'form.label.message':  { el: 'Μήνυμα',                en: 'Message' },
         'form.ph.message':     { el: 'Περιγράψτε σύντομα το αίτημά σας...', en: 'Briefly describe your request...' },
-        'form.submit':         { el: 'Αποστολή Μηνύματος',    en: 'Send Message' },
+        'form.submit': { el: 'Αποστολή μηνύματος', en: 'Send message' },
 
         /* ΠΡΟΣΒΑΣΙΜΟΤΗΤΑ & ΟΡΓΑΝΑ ΜΕΤΡΗΣΗΣ */
         'skip':           { el: 'Μετάβαση στο περιεχόμενο', en: 'Skip to content' },
         'nav.name':       { el: 'Β. ΛΙΑΠΗΣ',              en: 'V. LIAPIS' },
         'person.name':    { el: 'Βάιος Λιάπης',           en: 'Vaios Liapis' },
-        'contact.area':   { el: 'Αθήνα & Όλη η Αττική', en: 'Athens & all of Attica' },
+        'contact.area': { el: 'Αθήνα και όλη η Αττική', en: 'Athens and all of Attica' },
         'contact.addr': { el: 'Δελβίνου 31, 113 63 Αθήνα', en: 'Delvinou 31, 113 63 Athens' },
         'map.dir': { el: 'Οδηγίες στους Χάρτες Google', en: 'Directions in Google Maps' },
         'map.show': { el: 'Εμφάνιση χάρτη', en: 'Show map' },
@@ -374,7 +359,7 @@
         'meas.services': { el: '10 ΥΠΗΡΕΣΙΕΣ &mdash; 400.00 m²', en: '10 SERVICES &mdash; 400.00 m²' },
         'one.eyebrow': { el: 'Από την αρχή ως το τέλος', en: 'From start to finish' },
         'one.heading': { el: 'Αναλαμβάνουμε <em>όλη</em> τη διαδρομή', en: 'We handle <em>the whole</em> journey' },
-        'one.lead': { el: 'Δεν χρειάζεται να τρέχετε εσείς από υπηρεσία σε υπηρεσία. Από την πρώτη αυτοψία ως την τελική έγκριση, την υπόθεσή σας τη χειρίζεται ένας άνθρωπος, που συντονίζει και τοπογράφο, δικηγόρο ή συμβολαιογράφο όπου χρειάζονται.', en: 'You do not have to run from office to office. From the first site visit to the final approval, one person handles your case and coordinates the surveyor, lawyer or notary where they are needed.' },
+        'one.lead': { el: 'Μία επαφή για όλη την υπόθεση, από την πρώτη αυτοψία ως την τελική έγκριση. Τοπογράφο, δικηγόρο ή συμβολαιογράφο τους συντονίζουμε εμείς.', en: 'One contact for the whole case, from the first site visit to the final approval. We coordinate the surveyor, lawyer or notary.' },
         'one.s1': { el: 'Αυτοψία και καταγραφή', en: 'Site visit and survey' },
         'one.s2': { el: 'Μελέτη και φάκελος', en: 'Study and file' },
         'one.s3': { el: 'Υποβολή στις υπηρεσίες', en: 'Submission to the authorities' },
@@ -393,7 +378,7 @@
         'pg.steps': { el: 'Πώς δουλεύουμε', en: 'How we work' },
         'pg.need': { el: 'Τι χρειάζεται από εσάς', en: 'What we need from you' },
         'pg.faq': { el: 'Συχνές ερωτήσεις', en: 'Frequently asked questions' },
-        'pg.cta': { el: 'Πείτε μας για το ακίνητό σας — η πρώτη ενημέρωση είναι δωρεάν.', en: 'Tell us about your property — the first consultation is free.' },
+        'pg.cta': { el: 'Πείτε μας για το ακίνητό σας. Η πρώτη ενημέρωση είναι δωρεάν.', en: 'Tell us about your property. The first consultation is free.' },
         'pg.related': { el: 'Σχετικές υπηρεσίες', en: 'Related services' },
         'pg.more': { el: 'Περισσότερα', en: 'More' },
         'pg.need.missing': { el: 'Αν κάτι λείπει, το αναζητούμε εμείς στην πολεοδομία.', en: 'If something is missing, we request it from the planning office.' },
@@ -428,7 +413,7 @@
         'pg.htk.now.p2': { el: 'Ζητείται σε μεταβιβάσεις, σε οικοδομικές άδειες για ανακαίνιση ή προσθήκη, σε προγράμματα όπως το «Εξοικονομώ», σε άδειες λειτουργίας και σε δάνεια. Για διαμέρισμα συντάσσεται ταυτότητα της διηρημένης ιδιοκτησίας.', en: 'It is required for property transfers, for permits for renovation or extensions, for programmes such as «Exoikonomo», for operating licences and for loans. For a flat, an e-Identity of the individual unit is prepared.' },
         'pg.htk.now.p1_h': { el: 'Είναι ο ηλεκτρονικός φάκελος του ακινήτου στην πλατφόρμα του ΤΕΕ (άρθρα 341 επ. του Κώδικα Χωροταξίας-Πολεοδομίας, ν.5306/2026). Περιέχει, όπου υπάρχουν, την οικοδομική άδεια με τα σχέδιά της, τις <a href="../taktopoiisi-afthaireton/">τακτοποιήσεις αυθαιρέτων</a>, το Πιστοποιητικό Ενεργειακής Απόδοσης, κατόψεις της πραγματικής κατάστασης και το πιστοποιητικό πληρότητας.', en: 'It is the property’s electronic file on the Technical Chamber platform (Articles 341 ff., Spatial and Urban Planning Code, Law 5306/2026). Where they exist, it holds the building permit and its plans, <a href="../taktopoiisi-afthaireton/">legalised works</a>, the Energy Performance Certificate, floor plans of the actual state and the completeness certificate.' },
         'pg.htk.now.p3_h': { el: 'Μέχρι το 2021 η μεταβίβαση γινόταν με τη <strong>βεβαίωση μηχανικού</strong> του άρθρου 83 ν.4495/2017. Από 1/2/2021 τη θέση της πήρε η Ηλεκτρονική Ταυτότητα με το <strong>πιστοποιητικό πληρότητας</strong>, που ισχύει δύο μήνες από την αυτοψία. Όταν λοιπόν σας ζητούν «βεβαίωση μηχανικού για το συμβόλαιο», αυτό χρειάζεστε.', en: 'Until 2021 transfers relied on the <strong>engineer’s certificate</strong> of Article 83, Law 4495/2017. Since 1/2/2021 its place has been taken by the Building e-Identity with its <strong>certificate of completeness</strong>, valid for two months from the site visit. So when you are asked for “an engineer’s certificate for the contract”, this is what you need.' },
-        'pg.htk.step1': { el: 'Συγκεντρώνουμε άδεια, σχέδια και τακτοποιήσεις — από την πολεοδομία, αν δεν τα έχετε.', en: 'We gather the permit, plans and legalisations — from the planning office if you do not have them.' },
+        'pg.htk.step1': { el: 'Συγκεντρώνουμε άδεια, σχέδια και τακτοποιήσεις. Αν δεν τα έχετε, τα αναζητούμε στην πολεοδομία.', en: 'We gather the permit, plans and legalisations. If you do not have them, we look for them at the planning office.' },
         'pg.htk.step2': { el: 'Αυτοψία και αποτύπωση.', en: 'On-site inspection and survey.' },
         'pg.htk.step3': { el: 'Σύγκριση με τα εγκεκριμένα σχέδια. Αν βρεθεί διαφορά, σας λέμε πριν το συμβόλαιο πώς διορθώνεται.', en: 'Comparison with the approved plans. If there is a difference, we tell you how to fix it before the contract.' },
         'pg.htk.step4': { el: 'Καταχώριση στην πλατφόρμα του ΤΕΕ, πιστοποιητικό πληρότητας και βεβαίωση.', en: 'Entry on the Technical Chamber platform, completeness certificate and engineer’s certificate.' },
@@ -469,7 +454,7 @@
         'meta.lar.title': { el: 'Πολιτικός Μηχανικός για τη Λάρισα · ΗΤΚ, Αυθαίρετα | Β. Λιάπης', en: 'Civil Engineer for Larissa · Building e-Identity, Legalisation | V. Liapis' },
         'meta.lar.desc': { el: 'Πολιτικός μηχανικός με καταγωγή από τη Λάρισα και συνεργάτη στην πόλη: Ηλεκτρονική Ταυτότητα Κτιρίου, τακτοποίηση αυθαιρέτων και άδειες, με αυτοψία στο ακίνητο.', en: 'Civil engineer with roots in Larissa and a partner in the city: Building e-Identity, legalisation of unauthorised works and permits, with a site visit at the property.' },
         'pg.lar.name': { el: 'Πολιτικός μηχανικός για τη Λάρισα', en: 'Civil engineer for Larissa' },
-        'pg.lar.lead': { el: 'Το γραφείο μας είναι στην Αθήνα, όμως ο Βάιος Λιάπης κατάγεται από τη Λάρισα και συνεργάζεται με συνάδελφο στην πόλη. Τα ακίνητα της Λάρισας τα δουλεύουμε όπως και της Αττικής: αυτοψία, καθαρή εικόνα για το τι ισχύει, φάκελος ως το τέλος.', en: 'Our office is in Athens, but Vaios Liapis comes from Larissa and works with a colleague in the city. We handle properties in Larissa the same way we do in Attica: a site visit, a clear picture of where things stand, and the file seen through to the end.' },
+        'pg.lar.lead': { el: 'Γραφείο στην Αθήνα, καταγωγή από τη Λάρισα και συνεργάτης στην πόλη. Αυτοψία στο ακίνητο και φάκελος ως το τέλος.', en: 'An office in Athens, roots in Larissa and a partner in the city. A site visit at the property and the file seen through to the end.' },
         'pg.lar.s1.t': { el: 'Πώς οργανώνουμε μια υπόθεση στη Λάρισα', en: 'How we organise a case in Larissa' },
         'pg.lar.s1.p1': { el: 'Το μεγαλύτερο μέρος της δουλειάς δεν απαιτεί φυσική παρουσία. Η αναζήτηση της άδειας και των σχεδίων, ο έλεγχος των τίτλων και του Κτηματολογίου, οι υπολογισμοί και οι υποβολές στις πλατφόρμες του ΤΕΕ και του e-Άδειες γίνονται ηλεκτρονικά. Στο ακίνητο χρειάζεται η αυτοψία και η αποτύπωση.', en: 'Most of the work does not need anyone on site. Tracing the permit and drawings, checking title deeds and the Land Registry, the calculations and the filings on the TEE and e-Adeies platforms are all done online. What needs the property itself is the site visit and the measured survey.' },
         'pg.lar.s2.t': { el: 'Τα βήματα', en: 'The steps' },
@@ -493,7 +478,7 @@
         'meta.htkl.title': { el: 'Ηλεκτρονική Ταυτότητα Κτιρίου Λάρισα · Μεταβίβαση | Β. Λιάπης', en: 'Building e-Identity in Larissa · Property Transfer | V. Liapis' },
         'meta.htkl.desc': { el: 'Ηλεκτρονική Ταυτότητα Κτιρίου και πιστοποιητικό πληρότητας για πώληση, γονική παροχή ή δωρεά ακινήτου στη Λάρισα. Αυτοψία, έλεγχος με τα σχέδια, έκδοση πριν το συμβόλαιο.', en: 'Building e-Identity and certificate of completeness for selling, gifting or transferring property in Larissa. Site visit, check against the drawings, issued before the contract.' },
         'pg.htkl.name': { el: 'Ηλεκτρονική Ταυτότητα Κτιρίου στη Λάρισα', en: 'Building e-Identity in Larissa' },
-        'pg.htkl.lead': { el: 'Πουλάτε, μεταβιβάζετε ή κληρονομήσατε ακίνητο στη Λάρισα; Για το συμβόλαιο θα χρειαστείτε Ηλεκτρονική Ταυτότητα με πιστοποιητικό πληρότητας. Την ετοιμάζουμε με αυτοψία στο ακίνητο, και ο έλεγχος γίνεται πριν κλειστεί ημερομηνία.', en: 'Selling, transferring or inheriting a property in Larissa? The notary will need a Building e-Identity with a certificate of completeness. We prepare it with a visit to the property, and the check happens before a contract date is set.' },
+        'pg.htkl.lead': { el: 'Για πώληση, μεταβίβαση ή κληρονομιά στη Λάρισα: αυτοψία, έλεγχος και πιστοποιητικό πληρότητας πριν κλειστεί το συμβόλαιο.', en: 'For a sale, a transfer or an inheritance in Larissa: site visit, checks and the certificate of completeness before the contract is set.' },
         'pg.htkl.s1.t': { el: 'Τι ζητά ο συμβολαιογράφος', en: 'What the notary asks for' },
         'pg.htkl.s1.p1': { el: 'Από την 1η Φεβρουαρίου 2021 η μεταβίβαση ακινήτου γίνεται με την Ηλεκτρονική Ταυτότητα Κτιρίου ή Διηρημένης Ιδιοκτησίας και το πιστοποιητικό πληρότητας, που εκδίδεται στην πλατφόρμα του ΤΕΕ (άρθρα 341 επ. του Κώδικα Χωροταξίας-Πολεοδομίας, ν.5306/2026). Το πιστοποιητικό ισχύει δύο μήνες από την αυτοψία, οπότε τον χρόνο τον μετράμε ανάποδα από την ημερομηνία του συμβολαίου.', en: 'Since 1 February 2021 a property transfer requires the Building (or Unit) e-Identity and the certificate of completeness issued on the Technical Chamber (TEE) platform (Articles 341 ff., Spatial and Urban Planning Code, Law 5306/2026). The certificate is valid for two months from the site visit, so we plan backwards from the contract date.' },
         'pg.htkl.s2.t': { el: 'Πώς δουλεύουμε', en: 'How we work' },
@@ -516,7 +501,7 @@
         'meta.takl.title': { el: 'Τακτοποίηση Αυθαιρέτων Λάρισα · ν.4495/2017 | Β. Λιάπης', en: 'Legalising Unauthorised Works in Larissa · Law 4495/2017 | V. Liapis' },
         'meta.takl.desc': { el: 'Τακτοποίηση αυθαιρέτων στη Λάρισα κατά τον ν.4495/2017: αυτοψία, κατάταξη, πρόστιμο πριν αποφασίσετε και φάκελος ως την περαίωση. Κατηγορίες 1-4 έως 31/3/2028.', en: 'Legalising unauthorised works in Larissa under Law 4495/2017: site visit, classification, the fine before you decide, and the file through to completion. Categories 1-4 until 31/3/2028.' },
         'pg.takl.name': { el: 'Τακτοποίηση αυθαιρέτων στη Λάρισα', en: 'Legalising unauthorised works in Larissa' },
-        'pg.takl.lead': { el: 'Ετοιμάζετε πώληση ή γονική παροχή, ή θέλετε απλώς να ξέρετε πού στέκεται το ακίνητό σας στη Λάρισα; Ξεκινάμε με αυτοψία και υπολογισμό του προστίμου, πριν δεσμευτείτε σε οτιδήποτε.', en: 'Preparing a sale or a parental gift, or simply want to know where your property in Larissa stands? We start with a site visit and a calculation of the fine, before you commit to anything.' },
+        'pg.takl.lead': { el: 'Πριν από πώληση ή γονική παροχή στη Λάρισα: αυτοψία και υπολογισμός του προστίμου, χωρίς καμία δέσμευση.', en: 'Before a sale or a parental gift in Larissa: a site visit and the fine calculated before you commit to anything.' },
         'pg.takl.s1.t': { el: 'Τι μπορεί να τακτοποιηθεί', en: 'What can be legalised' },
         'pg.takl.s1.p1': { el: 'Ο Κώδικας Χωροταξίας-Πολεοδομίας (ν.5306/2026, πρώην ν.4495/2017) επιτρέπει να εξαιρεθούν από την κατεδάφιση αυθαίρετες κατασκευές και χρήσεις που έγιναν έως τις 28/7/2011, με πρόστιμο που εξαρτάται από την κατηγορία της παράβασης, το εμβαδόν και την τιμή ζώνης. Για τις κατηγορίες 1-4 η υπαγωγή είναι ανοιχτή έως τις 31/3/2028.', en: 'The Spatial and Urban Planning Code (Law 5306/2026, formerly Law 4495/2017) lets unauthorised construction and changes of use made up to 28/7/2011 be exempted from demolition, against a fine that depends on the category of the breach, the area and the official zone value. For categories 1-4, applications are open until 31/3/2028.' },
         'pg.takl.s2.t': { el: 'Τι συναντάμε πιο συχνά', en: 'What we come across most' },
@@ -543,7 +528,7 @@
 
         /* ΟΡΑΤΟΤΗΤΑ AI (ai #Α1 #Α2 #Α4) */
         'pg.bio.name': { el: 'Βάιος Λιάπης, πολιτικός μηχανικός', en: 'Vaios Liapis, civil engineer' },
-        'pg.bio.lead': { el: 'Διπλωματούχος πολιτικός μηχανικός του Αριστοτελείου Πανεπιστημίου Θεσσαλονίκης, με μεταπτυχιακό από το Πανεπιστήμιο Θεσσαλίας. Από το 2016 δουλεύει σε ό,τι χρειάζεται ένα ακίνητο για να είναι νόμιμο και να μεταβιβάζεται, με γραφείο στην Αθήνα και υποθέσεις σε όλη την Αττική και στη Λάρισα.', en: 'Civil engineer with a diploma from the Aristotle University of Thessaloniki and a master’s degree from the University of Thessaly. Since 2016 he has worked on what a property needs to be legal and transferable, from an office in Athens, with cases across Attica and in Larissa.' },
+        'pg.bio.lead': { el: 'Διπλωματούχος πολιτικός μηχανικός ΑΠΘ με μεταπτυχιακό από το Πανεπιστήμιο Θεσσαλίας. Από το 2016, ό,τι χρειάζεται ένα ακίνητο για να είναι νόμιμο και να μεταβιβάζεται.', en: 'Civil engineer (AUTh) with a master’s degree from the University of Thessaly. Since 2016, everything a property needs to be legal and transferable.' },
         'pg.bio.f1.k': { el: 'Ιδιότητα', en: 'Profession' },
         'pg.bio.f1.v': { el: 'Πολιτικός μηχανικός, δίπλωμα ΑΠΘ', en: 'Civil engineer, diploma from AUTh' },
         'pg.bio.f2.k': { el: 'Μεταπτυχιακό', en: 'Postgraduate' },
@@ -685,7 +670,7 @@
         'rev.pause': { el: 'Παύση', en: 'Pause' },
 
         /* FOOTER */
-        'footer.title': { el: 'Διπλωματούχος Πολιτικός Μηχανικός ΑΠΘ', en: 'Graduate Civil Engineer AUTH' },
+        'footer.title': { el: 'Διπλωματούχος πολιτικός μηχανικός ΑΠΘ', en: 'Civil engineer, AUTh' },
         'footer.copy': {
             el: '&copy; 2026 Βάιος Λιάπης &mdash; Πολιτικός Μηχανικός Αθήνα',
             en: '&copy; 2026 Vaios Liapis &mdash; Civil Engineer Athens',

@@ -5,9 +5,7 @@
  * κυλά αργά από τα αριστερά προς τα δεξιά. Το ίδιο αρχείο τροφοδοτεί και
  * τις αναρτήσεις στο Facebook, οπότε η ενημέρωση γίνεται σε ένα σημείο.
  *
- * Η λωρίδα σταματά όταν ο κέρσορας περνά από πάνω, όταν η ενότητα βγει από
- * το κάδρο και όταν η καρτέλα πάει σε δεύτερο πλάνο. Με prefers-reduced-motion
- * δεν κινείται καθόλου και οι κάρτες κυλούν με το χέρι.
+ * Η λωρίδα σύρεται με δάχτυλο ή ποντίκι, σταματά στο άγγιγμα και εκτός οθόνης (karouzel.js).
  *
  * Τοπικά (άνοιγμα με file://) ο browser δεν επιτρέπει την ανάγνωση του JSON.
  * Σε αυτή την περίπτωση η ενότητα αποκρύπτεται αθόρυβα· στον διακομιστή
@@ -16,8 +14,6 @@
 (function () {
   'use strict';
 
-  var SPEED = 26;   // δευτερόλεπτα ανά πλήρη κύκλο — αργό επίτηδες
-  var MIN_COPIES = 2;
 
   function isEn() {
     return (document.documentElement.getAttribute('lang') || 'el')
@@ -79,29 +75,12 @@
     });
 
     var one = items.map(card).join('');
-    /* Διπλασιάζεται ώστε ο βρόχος να μη δείχνει κενό στο γύρισμα */
-    var html = '';
-    for (var i = 0; i < MIN_COPIES; i++) html += one;
-    track.innerHTML = html;
+    track.innerHTML = one;
     sec.hidden = false;
-
-    var reduced = window.matchMedia &&
-      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduced) { track.style.animation = 'none'; return; }
-
-    track.style.animationDuration = (items.length * SPEED / 4).toFixed(1) + 's';
-
-    var band = document.getElementById('newsBand');
-    function play(on) { track.style.animationPlayState = on ? 'running' : 'paused'; }
-    if (band) {
-      band.addEventListener('mouseenter', function () { play(false); });
-      band.addEventListener('mouseleave', function () { play(true); });
-    }
-    document.addEventListener('visibilitychange', function () { play(!document.hidden); });
-    if ('IntersectionObserver' in window && band) {
-      new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) { play(e.isIntersecting); });
-      }, { threshold: 0 }).observe(band);
+    /* κύλιση και σύρσιμο: karouzel.js (μία φορά· τα αντίγραφα τα φτιάχνει εκείνο) */
+    if (window.Karouzel && !track.__kar) {
+      track.__kar = true; track.classList.add('kar');
+      window.Karouzel(track, { roi: 28, dir: 1 }, isEn() ? 'Industry news' : 'Νέα του κλάδου');
     }
   }
 
@@ -113,7 +92,7 @@
     var one = _items.slice().sort(function (a, b) {
       return String(b.date || '').localeCompare(String(a.date || ''));
     }).map(card).join('');
-    track.innerHTML = one + one;
+    track.innerHTML = one;
   });
 
   function init() {
