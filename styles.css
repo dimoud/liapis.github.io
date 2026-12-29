@@ -135,7 +135,7 @@ nav.scrolled {
     opacity: 0;
     transition: opacity 1.5s ease-in-out;
     transform: scale(1.06);
-    animation: kenburns 20s ease-in-out infinite alternate; /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
+    animation: kenburns 20s ease-in-out infinite alternate;
 }
 .hero-slide.active { opacity: 1; }
 .hero-slide:nth-child(1) { background-image: url('cover_photo.webp'); }
@@ -245,7 +245,7 @@ nav.scrolled {
 }
 .marquee-track {
     display: inline-flex; gap: 0;
-    animation: marquee 28s linear infinite; /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
+    animation: marquee 28s linear infinite;
 }
 .marquee-item {
     display: inline-flex; align-items: center; gap: 20px;
@@ -594,22 +594,6 @@ footer {
     transition: color 0.3s;
 }
 .footer-links a:hover { color: var(--gold); }
-.footer-bottom {
-    display: flex; justify-content: space-between; align-items: center;
-    flex-wrap: wrap; gap: 16px;
-}
-
-.footer-socials { display: flex; gap: 12px; }
-.social-link {
-    width: 40px; height: 40px;
-    border: 1px solid rgba(255,255,255,0.12);
-    display: flex; align-items: center; justify-content: center;
-    color: rgba(255,255,255,0.5); font-size: var(--fs-s);
-    transition: color 0.3s, background-color 0.3s, border-color 0.3s, opacity 0.3s, transform 0.3s, box-shadow 0.3s;
-}
-.social-link:hover {
-    border-color: var(--gold); color: var(--gold);
-}
 
 /* ===== ENGINEERING ANIMATIONS ===== */
 
@@ -665,7 +649,7 @@ footer {
         linear-gradient(rgba(201,168,108,0.065) 1px, transparent 1px),
         linear-gradient(90deg, rgba(201,168,108,0.065) 1px, transparent 1px);
     background-size: 54px 54px;
-    animation: bpShift 45s linear infinite; /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
+    animation: bpShift 45s linear infinite;
 }
 @keyframes bpShift {
     from { background-position: 0 0; }
@@ -676,7 +660,7 @@ footer {
 .crosshair-wrap {
     position: absolute; top: 20%; right: 9%; z-index: 3;
     pointer-events: none;
-    animation: chFloat 9s ease-in-out infinite; /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
+    animation: chFloat 9s ease-in-out infinite;
     opacity: 0; transition: opacity 2s 0.8s;
 }
 .crosshair-wrap.loaded { opacity: 0.60; }
@@ -1303,8 +1287,6 @@ color: var(--gold2);
     .hero-eyebrow span { font-size: var(--fs-xs); letter-spacing: 2px; }
     .hero-portrait figcaption { font-size: var(--fs-xs); letter-spacing: 2.5px; }
     .footer-brand-text .ftitle { font-size: var(--fs-xs); letter-spacing: .5px; line-height: 1.5; text-wrap: balance; }
-
-    .social-link { width: 44px; height: 44px; }
     .btn-outline, .hero-actions .btn-outline { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
     .page-crumbs { align-items: center; margin: -15px 0 13px; }
     .page-crumbs a { display: inline-block; padding: 15px 4px; }
@@ -1380,10 +1362,6 @@ color: var(--gold2);
 }
 
 /* ── Κάρτες υπηρεσιών: όλη η κάρτα οδηγεί στη σελίδα της υπηρεσίας ── */
-.service-card:has(.service-more) { cursor: pointer; }
-.service-card .service-more::before { content: ''; position: absolute; inset: 0; z-index: 1; }
-.service-card .service-more:focus-visible { outline: none; }
-.service-card:has(.service-more:focus-visible) { outline: 2px solid var(--gold); outline-offset: -2px; }
 
 /* ── Νέα του κλάδου (news.json) ── */
 .news-section { background: var(--cream2); padding-left: 0; padding-right: 0; }
@@ -1393,7 +1371,7 @@ color: var(--gold2);
     -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
     mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
 }
-.news-track { display: inline-flex; gap: 22px; will-change: transform; animation: newsDrift 90s linear infinite; } /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
+.news-track { display: inline-flex; gap: 22px; will-change: transform; animation: newsDrift 90s linear infinite; }
 @keyframes newsDrift { from { transform: translateX(-50%); } to { transform: translateX(0); } }
 .news-card {
     position: relative; display: flex; flex-direction: column; gap: 10px;
@@ -1408,7 +1386,6 @@ color: var(--gold2);
 .news-card-title { font-size: var(--fs-m); font-weight: 600; line-height: 1.35; }
 .news-card-sum { font-size: var(--fs-s); line-height: 1.6; color: #3d3935; }
 .news-card-src { font-size: var(--fs-xs); color: var(--stone); margin-top: auto; }
-.news-card-go { position: absolute; right: 20px; bottom: 16px; color: var(--gold); font-size: var(--fs-l); }
 .news-card--link .news-card-src { padding-right: 28px; }
 @media (max-width: 768px) {
     .news-head { padding: 0 5%; margin-bottom: 32px; text-align: center; }
@@ -1434,7 +1411,6 @@ a.hub-card:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(14,
 .hub-card .fa-solid { color: var(--gold); font-size: var(--fs-h3); }
 .page-main .hub-card h2 { font-family: var(--ff-text); font-size: var(--fs-l); font-weight: 600; margin: 4px 0 0; line-height: 1.35; }
 .hub-card p { font-size: var(--fs-s); line-height: 1.65; color: #3d3935; margin: 0; }
-.hub-more { margin-top: auto; padding-top: 8px; font-size: var(--fs-xs); font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #8a6d3b; }
 
 .nav-links .nav-sub a.nav-sub-all { border-top: 1px solid rgba(201,168,108,0.2); margin-top: 6px; color: var(--gold); }
 @media (max-width: 768px) {
@@ -1470,60 +1446,13 @@ nav:has(.nav-links.open), nav.scrolled:has(.nav-links.open) { backdrop-filter: n
 .onestop-inner { position: relative; max-width: 1100px; margin: 0 auto; }
 .onestop-head { max-width: 680px; }
 .onestop-lead { margin-top: 18px; color: rgba(255,255,255,0.75); font-size: var(--fs-m); line-height: 1.75; }
-.onestop-path { list-style: none; margin: 64px 0 0; padding: 0; position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.onestop-path li { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px;
-    opacity: 0; transform: translateY(14px); transition: opacity .6s var(--ease), transform .6s var(--ease); }
-.os-node { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: var(--ink2);
-    border: 1.5px solid rgba(201,168,108,0.35); color: var(--gold); font-size: var(--fs-h3); transition: border-color .5s, box-shadow .5s, background .5s; }
-.os-num { font-size: var(--fs-xs); letter-spacing: 3px; color: var(--gold2); }
-.os-label { font-size: var(--fs-m); color: #fff; max-width: 190px; }
-.os-track { position: absolute; z-index: 0; left: 12.5%; right: 12.5%; top: 31px; height: 2px; background: rgba(201,168,108,0.18); }
-.os-fill { position: absolute; inset: 0; background: linear-gradient(90deg, var(--gold), var(--gold2)); transform-origin: left center; transform: scaleX(0); transition: transform 2.2s cubic-bezier(.45,.05,.25,1) .3s; }
-.os-runner { position: absolute; top: 50%; left: 0; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; display: grid; place-items: center;
-    background: var(--gold); color: var(--ink); font-size: var(--fs-s); box-shadow: 0 0 0 6px rgba(201,168,108,0.18); opacity: 0; }
-.onestop-note { margin-top: 44px; text-align: center; color: var(--gold2); font-size: var(--fs-s); letter-spacing: .3px; opacity: 0; transition: opacity .8s 2.6s; }
-.onestop-inner.visible .onestop-path li { opacity: 1; transform: none; }
-.onestop-inner.visible .onestop-path li:nth-child(1) { transition-delay: .2s; }
-.onestop-inner.visible .onestop-path li:nth-child(2) { transition-delay: .9s; }
-.onestop-inner.visible .onestop-path li:nth-child(3) { transition-delay: 1.6s; }
-.onestop-inner.visible .onestop-path li:nth-child(4) { transition-delay: 2.3s; }
-.onestop-inner.visible .os-node { border-color: var(--gold); box-shadow: 0 0 0 6px rgba(201,168,108,0.10); }
-.onestop-inner.visible li:nth-child(1) .os-node { transition-delay: .3s; }
-.onestop-inner.visible li:nth-child(2) .os-node { transition-delay: 1s; }
-.onestop-inner.visible li:nth-child(3) .os-node { transition-delay: 1.7s; }
-.onestop-inner.visible li:nth-child(4) .os-node { transition-delay: 2.4s; background: rgba(201,168,108,0.14); }
-.onestop-inner.visible .os-fill { transform: scaleX(1); }
-.onestop-inner.visible .os-runner { animation: osRun 2.2s cubic-bezier(.45,.05,.25,1) .3s forwards; }
-.onestop-inner.visible li:nth-child(4) .os-node { animation: osPulse 2.4s ease-in-out 2.7s infinite; } /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
-.onestop-inner.visible .onestop-note { opacity: 1; }
-@keyframes osRun { 0% { left: 0; opacity: 0; } 8% { opacity: 1; } 90% { opacity: 1; } 100% { left: 100%; opacity: 0; } }
-@keyframes osPulse { 0%, 100% { box-shadow: 0 0 0 6px rgba(201,168,108,0.18); } 50% { box-shadow: 0 0 0 12px rgba(201,168,108,0.06); } }
 @media (max-width: 768px) {
     .onestop { padding: 72px 6% 64px; }
-    .onestop-path { grid-template-columns: minmax(0, 1fr); gap: 26px; margin-top: 40px; }
-    .onestop-path li { flex-direction: row; text-align: left; gap: 16px; }
-    .os-node { width: 52px; height: 52px; font-size: var(--fs-l); flex-shrink: 0; }
-    .os-num { order: 3; margin-left: auto; }
-    .os-label { max-width: none; }
-    .os-track { left: 25px; right: auto; top: 26px; bottom: 26px; width: 2px; height: auto; }
-    .os-fill { transform-origin: center top; transform: scaleY(0); background: linear-gradient(180deg, var(--gold), var(--gold2)); }
-    .onestop-inner.visible .os-fill { transform: scaleY(1); }
-    .os-runner { left: 50%; top: 0; width: 28px; height: 28px; margin: -14px 0 0 -14px; font-size: var(--fs-xs); }
-    .onestop-inner.visible .os-runner { animation: osRunV 2.2s cubic-bezier(.45,.05,.25,1) .3s forwards; }
-    .onestop-note { text-align: left; margin-top: 32px; }
-}
-@keyframes osRunV { 0% { top: 0; opacity: 0; } 8% { opacity: 1; } 90% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
-@media (prefers-reduced-motion: reduce) {
-    .onestop-path li, .onestop-note { opacity: 1; transform: none; transition: none; }
-    .os-fill { transform: none !important; transition: none; }
-    .os-runner { display: none; }
 }
 
 .contact-map-ph { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 16px;
     background-image: linear-gradient(rgba(201,168,108,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(201,168,108,0.07) 1px, transparent 1px); background-size: 28px 28px; }
 .contact-map-ph > i { font-size: var(--fs-h2); color: var(--gold); }
-.contact-map-btn { font: inherit; font-size: var(--fs-xs); letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold); background: transparent; border: 1px solid var(--gold); padding: 12px 26px; min-height: 44px; cursor: pointer; transition: background .3s, color .3s; }
-.contact-map-btn:hover, .contact-map-btn:focus-visible { background: var(--gold); color: var(--ink); }
 .contact-map-ph small { font-size: var(--fs-xs); color: rgba(255,255,255,0.6); }
 
 /* ── Δείγματα έργων + προβολή φωτογραφιών ── */
@@ -1557,32 +1486,6 @@ nav:has(.nav-links.open), nav.scrolled:has(.nav-links.open) { backdrop-filter: n
 .onestop-head { max-width: none; }
 .onestop-lead { max-width: 680px; }
 @media (min-width: 900px) { #onestopHeading { white-space: nowrap; } }
-.os-fill { transition: none; transform: scaleX(0); }
-.onestop-inner.visible .os-fill { transform: scaleX(0); animation: osFillLoop 6s linear 0.6s infinite; } /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
-.onestop-inner.visible .os-runner { animation: osRunLoop 6s linear 0.6s infinite; } /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
-.onestop-inner.visible .onestop-path li .os-node { animation: osHit 6s linear infinite; } /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
-.onestop-inner.visible .onestop-path li:nth-child(1) .os-node { animation-delay: 0.6s; }
-.onestop-inner.visible .onestop-path li:nth-child(2) .os-node { animation-delay: 2.3s; }
-.onestop-inner.visible .onestop-path li:nth-child(3) .os-node { animation-delay: 4s; }
-.onestop-inner.visible .onestop-path li:nth-child(4) .os-node { animation-delay: 5.7s; }
-@keyframes osRunLoop { 0% { left: 0; opacity: 0; } 5% { opacity: 1; } 85% { left: 100%; opacity: 1; } 95%, 100% { left: 100%; opacity: 0; } }
-@keyframes osFillLoop { 0% { transform: scaleX(0); opacity: 1; } 85% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
-@keyframes osHit {
-    0% { background: var(--gold); color: var(--ink); border-color: var(--gold); box-shadow: 0 0 0 10px rgba(201,168,108,0.22); }
-    14% { background: var(--ink2); color: var(--gold); border-color: var(--gold); box-shadow: 0 0 0 6px rgba(201,168,108,0.10); }
-    100% { background: var(--ink2); color: var(--gold); border-color: var(--gold); box-shadow: 0 0 0 6px rgba(201,168,108,0.10); }
-}
-@media (max-width: 768px) {
-    .os-fill { transform: scaleY(0); }
-    .onestop-inner.visible .os-fill { transform: scaleY(0); animation-name: osFillLoopV; }
-    .onestop-inner.visible .os-runner { animation-name: osRunLoopV; }
-}
-@keyframes osRunLoopV { 0% { top: 0; opacity: 0; } 5% { opacity: 1; } 85% { top: 100%; opacity: 1; } 95%, 100% { top: 100%; opacity: 0; } }
-@keyframes osFillLoopV { 0% { transform: scaleY(0); opacity: 1; } 85% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
-@media (prefers-reduced-motion: reduce) {
-    .onestop-inner.visible .os-fill { animation: none; transform: none; }
-    .onestop-inner.visible .os-runner, .onestop-inner.visible .onestop-path li .os-node { animation: none; }
-}
 
 /* ── Υπηρεσίες: 2 σειρές των 5 (κινητό: ανά 2), «φερμουάρ» με την κύλιση ── */
 .services-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); overflow: visible; }
@@ -1610,7 +1513,6 @@ nav:has(.nav-links.open), nav.scrolled:has(.nav-links.open) { backdrop-filter: n
 .contact-map-band { background: var(--ink); border-top: 1px solid rgba(201,168,108,0.3); border-bottom: 1px solid rgba(201,168,108,0.3); height: 340px; }
 .contact-map-band iframe { display: block; width: 100%; height: 100%; border: 0; filter: grayscale(35%) contrast(1.05); }
 @media (max-width: 768px) { .contact-map-band { height: 260px; } }
-.service-card .service-more { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 
 /* ── Πρώτη οθόνη: περισσότερη κίνηση ── */
 /* όνομα: γράμμα-γράμμα από μάσκα */
@@ -1627,7 +1529,7 @@ nav:has(.nav-links.open), nav.scrolled:has(.nav-links.open) { backdrop-filter: n
     background: linear-gradient(100deg, var(--gold) 0%, var(--gold) 42%, #f6e3b4 50%, var(--gold) 58%, var(--gold) 100%);
     background-size: 260% 100%; background-position: 100% 0;
     -webkit-background-clip: text; background-clip: text; color: transparent;
-    animation: heroShine 7s ease-in-out 0.4s infinite !important; } /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
+    animation: heroShine 7s ease-in-out 0.4s infinite !important; }
 @keyframes heroShine { 0% { background-position: 100% 0; } 30%, 100% { background-position: 0% 0; } }
 /* υπότιτλος: η γραμμή σχεδιάζεται */
 .hero-anim .hero-eyebrow::before { transform-origin: left; animation: heroRule 1s var(--ease) 1.1s both; }
@@ -1643,12 +1545,12 @@ nav:has(.nav-links.open), nav.scrolled:has(.nav-links.open) { backdrop-filter: n
 .hero-anim .hero-svc a:nth-child(3) { animation-delay: 1.99s; }
 /* κουμπί κλήσης: απαλός παλμός */
 .hero-anim .hero-actions .btn-gold { position: relative; }
-.hero-anim .hero-actions .btn-gold::after { content: ''; position: absolute; inset: 0; border: 1px solid var(--gold); pointer-events: none; animation: heroRing 3.2s ease-out 3s infinite; opacity: 0; border-radius: inherit; } /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
+.hero-anim .hero-actions .btn-gold::after { content: ''; position: absolute; inset: 0; border: 1px solid var(--gold); pointer-events: none; animation: heroRing 3.2s ease-out 3s infinite; opacity: 0; border-radius: inherit; }
 @keyframes heroRing { 0% { opacity: .8; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(1.12, 1.4); } }
 /* πορτρέτο: το χρυσό πλαίσιο σχεδιάζεται, αργό ζουμ */
 .hero-anim .hero-portrait::after { animation: heroFrame 1.6s cubic-bezier(.65,0,.35,1) .9s both; }
 @keyframes heroFrame { from { clip-path: inset(0 100% 100% 0); } 50% { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
-.hero-anim .hero-portrait img { animation: heroPortraitIn 1.4s var(--ease) .1s both, heroKB 22s ease-in-out 1.5s infinite alternate; transition: translate .6s cubic-bezier(.2,.8,.2,1); } /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
+.hero-anim .hero-portrait img { animation: heroPortraitIn 1.4s var(--ease) .1s both, heroKB 22s ease-in-out 1.5s infinite alternate; transition: translate .6s cubic-bezier(.2,.8,.2,1); }
 @keyframes heroKB { from { transform: scale(1); } to { transform: scale(1.07); } }
 .hero-anim .hero-portrait figcaption { animation: heroUp .8s var(--ease) 2.2s both; }
 @media (max-width: 900px) { .hero-anim .hero-portrait figcaption { animation-name: heroFade; } }
@@ -1658,7 +1560,7 @@ nav:has(.nav-links.open), nav.scrolled:has(.nav-links.open) { backdrop-filter: n
 .hero-scan span { position: absolute; left: 0; right: 0; top: 0; height: 1px; opacity: 0;
     background: linear-gradient(90deg, transparent, rgba(201,168,108,.0) 5%, rgba(232,201,138,.85) 50%, rgba(201,168,108,0) 95%, transparent);
     box-shadow: 0 0 12px 2px rgba(232,201,138,.35); }
-.hero-anim .hero-scan span { animation: heroScan 9s cubic-bezier(.45,0,.55,1) 2.4s infinite; } /* ΜΗ-02: παύση με .motion-toggle (html.motion-paused) */
+.hero-anim .hero-scan span { animation: heroScan 9s cubic-bezier(.45,0,.55,1) 2.4s infinite; }
 @keyframes heroScan { 0% { top: 8%; opacity: 0; } 6% { opacity: .9; } 44% { top: 92%; opacity: .9; } 50%, 100% { top: 92%; opacity: 0; } }
 @media (min-width: 901px) { .hero-scan { right: calc(42% + 4px); } }
 @media (prefers-reduced-motion: reduce) {
@@ -1764,41 +1666,6 @@ background: none; animation: none;
 }
 
 /* ── Παύση κινήσεων (eng-animations.js, WCAG 2.2.2): οι συνεχείς κινήσεις σταματούν ── */
-html.motion-paused .hero-slide,
-html.motion-paused .scroll-hint,
-html.motion-paused .hero-blueprint,
-html.motion-paused .crosshair-wrap,
-html.motion-paused .hero-anim .hero-scan span,
-html.motion-paused .hero-anim .hero-actions .btn-gold::after,
-html.motion-paused .hero-anim .hero-portrait img,
-html.motion-paused .hero-anim-done .hero-name .line2,
-html.motion-paused .onestop-inner.visible .os-fill,
-html.motion-paused .onestop-inner.visible .os-runner,
-html.motion-paused .onestop-inner.visible .onestop-path li .os-node,
-html.motion-paused .xsig-m i { animation: none !important; }
-html.motion-paused .marquee-track,
-html.motion-paused .news-track { animation-play-state: paused !important; }
-html.motion-paused .onestop-inner.visible .os-fill { transform: none !important; }
-html.motion-paused .onestop-inner.visible .os-runner { opacity: 0 !important; }
-.motion-toggle {
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    width: 36px; height: 36px; padding: 0; border-radius: 50%; cursor: pointer;
-    background: rgba(14,13,11,0.55); color: var(--gold); border: 1px solid rgba(201,168,108,0.55);
-    transition: background .25s, color .25s;
-}
-.motion-toggle:hover { background: var(--gold); color: var(--ink); }
-.motion-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-.motion-toggle .mt-play { display: none; }
-html.motion-paused .motion-toggle .mt-play { display: block; }
-html.motion-paused .motion-toggle .mt-pause { display: none; }
-.motion-toggle.mt-hero { position: absolute; left: 16px; bottom: 16px; z-index: 6; }
-.motion-toggle.mt-onestop { position: absolute; right: 16px; top: 16px; z-index: 3; }
-.footer-links .motion-toggle.mt-footer {
-    width: auto; height: auto; min-height: 24px; border: 0; border-radius: 0; background: none; padding: 0;
-    color: rgba(255,255,255,0.55); font-family: inherit; font-size: var(--fs-xs); font-weight: 600; letter-spacing: 2px; text-transform: uppercase;
-}
-.footer-links .motion-toggle.mt-footer:hover, .footer-links .motion-toggle.mt-footer:focus-visible { color: var(--gold); background: none; }
-.footer-links .motion-toggle.mt-footer .mt-i { width: 9px; height: 9px; }
 .footer-links { align-items: center; }
 /* ── Πρώτο κάδρο κινητού (K12 / ΜΗ-22): πορτρέτο χαμηλότερο ώστε η πρόταση αξίας και το κουμπί
    κλήσης να φαίνονται πάνω από τη μπάρα cookies σε 360–414 × 800 ── */
@@ -1822,8 +1689,7 @@ transition: background-color .2s, color .2s;
    Ο χρυσός (#c9a86c) μένει για σκούρο φόντο· σε κρεμ/ανοιχτό φόντο το «μελάνι χρυσού» (5,2:1). */
 :root { --gold-ink: #7d5f27; }
 .services-section .eyebrow span, .news-section .eyebrow span, .svc-area .service-more,
-.services-section .service-more, .page-answer .page-answer-label, .news-card-cat, .hub-more { color: var(--gold-ink); }
-.services-section .service-card:hover .service-more { color: var(--gold2); }
+.services-section .service-more, .page-answer .page-answer-label, .news-card-cat{ color: var(--gold-ink); }
 .page-section a, .svc-area p a { color: var(--gold-ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .page-section a:hover, .svc-area p a:hover { color: var(--ink); }
 .page-section .service-more, .page-section .btn-gold, .page-section .btn-outline { text-decoration: none; }
@@ -1836,13 +1702,9 @@ transition: background-color .2s, color .2s;
 .contact-map-band .map-click-btn { width: 100%; height: 100%; border: 0; cursor: pointer; font: inherit; color: #fff;
     background: radial-gradient(ellipse at center, rgba(201,168,108,0.10), transparent 70%), var(--ink); }
 .contact-map-band .contact-map-addr { font-size: var(--fs-m); letter-spacing: .5px; color: rgba(255,255,255,0.9); }
-.contact-map-band .map-click-btn:hover .contact-map-btn, .contact-map-band .map-click-btn:focus-visible .contact-map-btn { background: var(--gold); color: var(--ink); }
 .contact-map-band .map-click-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: -4px; }
 
 /* ── Κουμπί παύσης στο κινητό: επάνω δεξιά στο πορτρέτο, όχι πάνω στους συνδέσμους υπηρεσιών (K4) ── */
-@media (max-width: 768px) {
-    .motion-toggle.mt-hero { left: auto; bottom: auto; top: 76px; right: 22px; }
-}
 
 /* Μενού υπολογιστή σε στενές οθόνες (769–1100px): πιο σφιχτά, για να χωρά και το «Νέα» χωρίς να ακουμπά τη γλώσσα */
 @media (min-width: 769px) and (max-width: 1100px) {
@@ -1892,20 +1754,6 @@ transition: background-color .2s, color .2s;
 
 /* 7. «Αναλαμβάνουμε όλη τη διαδικασία»: μία διαδρομή 01 → 04 και στάση στην «Έγκριση και παράδοση».
       Ο δρομέας κινείται με transform σε όλο το πλάτος της γραμμής (--os-w από το eng-animations.js). */
-.os-fill { transition: transform 3.2s cubic-bezier(.45,.05,.25,1) .4s; }
-.onestop-inner.visible .os-fill { animation: none; transform: scaleX(1); }
-.onestop-inner.visible .os-runner { animation: osRunOnce 3.2s cubic-bezier(.45,.05,.25,1) .4s 1 both; }
-.onestop-inner.visible .onestop-path li .os-node { animation: none; }
-.onestop-inner.visible li:nth-child(1) .os-node { transition-delay: .4s; }
-.onestop-inner.visible li:nth-child(2) .os-node { transition-delay: 1.45s; }
-.onestop-inner.visible li:nth-child(3) .os-node { transition-delay: 2.5s; }
-.onestop-inner.visible li:nth-child(4) .os-node { transition-delay: 3.55s; animation: osPulse 2.4s ease-in-out 3.7s 3; }
-@keyframes osRunOnce { 0% { transform: translateX(0); opacity: 0; } 8% { opacity: 1; } 92% { opacity: 1; } 100% { transform: translateX(var(--os-w, 0px)); opacity: 0; } }
-@media (max-width: 768px) {
-    .onestop-inner.visible .os-fill { animation: none; transform: scaleY(1); }
-    .onestop-inner.visible .os-runner { animation-name: osRunOnceV; }
-}
-@keyframes osRunOnceV { 0% { transform: translateY(0); opacity: 0; } 8% { opacity: 1; } 92% { opacity: 1; } 100% { transform: translateY(var(--os-h, 0px)); opacity: 0; } }
 
 /* 8. Ό,τι συνεχές μένει (ταινία, ειδήσεις, υπογραφή) σταματά όταν δεν φαίνεται */
 .anim-off, .anim-off::before, .anim-off::after, .anim-off *, .anim-off *::before, .anim-off *::after { animation-play-state: paused !important; }
@@ -1914,8 +1762,6 @@ transition: background-color .2s, color .2s;
     .hero-slide, .hero-scan span, .hero-anim .hero-portrait img { animation: none !important; transform: none; }
     html.anim-ready [data-reveal], html.anim-ready [data-reveal-r] { opacity: 1; animation: none !important; }
     .hero-anim-done .hero-name .line2 { animation: none !important; background-position: 0 0; }
-    .onestop-inner.visible .os-runner, .onestop-inner.visible li:nth-child(4) .os-node { animation: none !important; }
-    .onestop-inner.visible .os-fill { transform: none !important; transition: none; }
 }
 
 /* ═══ Σελίδες v2 (18/10/2026) — HERO ΚΑΙ ΙΕΡΑΡΧΙΑ ΥΠΟΣΕΛΙΔΩΝ ════════════════
@@ -2031,9 +1877,8 @@ linear-gradient(90deg, rgba(201,168,108,.06) 1px, transparent 1px) 0 0 / 32px 32
 .rev-card .news-card-cat { letter-spacing: 2px; }
 .rev-card .news-card-sum { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
 .rev-card { width: 300px; padding: 20px 20px 18px; }
-.reviews-starsonly { padding: 0 6%; margin-top: 26px; font-size: var(--fs-s); color: var(--stone); }
 @media (max-width: 600px) { .page-table tbody th { width: auto; } }
-@media (max-width: 768px) { .rev-card { width: 270px; } .reviews-score { text-align: center; } .reviews-starsonly { padding: 0 5%; text-align: center; } }
+@media (max-width: 768px) { .rev-card { width: 270px; } .reviews-score { text-align: center; } }
 
 /* ── Συμμετρίες (12/2026): λογότυπο στο ίδιο άκρο με τα κείμενα · στήλες επικοινωνίας με ίδια αρχή και τέλος ·
    κουμπιά μέσα στο πρώτο κάδρο και σε χαμηλό κινητό ── */
@@ -2058,13 +1903,13 @@ linear-gradient(90deg, rgba(201,168,108,.06) 1px, transparent 1px) 0 0 / 32px 32
    ══════════════════════════════════════════════════════════════════ */
 
 /* 1. Ένας αριστερός και ένας δεξιός άξονας σε όλες τις σελίδες, από το μενού ως το υποσέλιδο */
-:root { --edge: max(6%, calc(50% - 612px)); --gap-y: 112px; --line: rgba(14,13,11,.14); --line-d: rgba(201,168,108,.24); }
+:root { --edge: max(5%, calc(50% - 660px)); --gap-y: 112px; --line: rgba(14,13,11,.14); --line-d: rgba(201,168,108,.24); }
 nav, footer { padding-left: var(--edge); padding-right: var(--edge); }
 section, .about-section, .onestop { padding: var(--gap-y) var(--edge); }
 .news-section { padding-left: 0; padding-right: 0; }
-.news-head, .reviews-starsonly { padding-left: var(--edge); padding-right: var(--edge); }
+.news-head{ padding-left: var(--edge); padding-right: var(--edge); }
 .about2, .onestop-inner, .svc-areas { max-width: none; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }
-.hero-inner { padding-left: max(6vw, calc(50vw - 612px)); }
+.hero-inner { padding-left: max(5vw, calc(50vw - 660px)); }
 .page-main section { padding: 0; }
 .ph-v2 .page-hero-inner { max-width: none; padding: 0 var(--edge); }
 .page-main, .page-main--wide { max-width: none; padding: 88px var(--edge) 96px; }
@@ -2090,18 +1935,18 @@ body { font-optical-sizing: auto; -webkit-font-smoothing: antialiased; }
 .about-lead, .onestop-lead, .contact-lead, .projects-lead { font-size: var(--fs-m); line-height: 1.65; color: rgba(255,255,255,.82); text-wrap: pretty; }
 .about2 .service-more { min-height: 44px; margin-top: 6px; }
 .bio-facts dd a { display: inline-flex; align-items: center; min-height: 44px; margin: -11px 0; }
-.service-more, .hub-more { font-size: var(--fs-s); letter-spacing: 0; text-transform: none; }
+.service-more{ font-size: var(--fs-s); letter-spacing: 0; text-transform: none; }
 .nav-links a { letter-spacing: 1.4px; }
-.footer-links a, footer .footer-links button.footer-cc, footer .footer-links .motion-toggle.mt-footer { font-size: var(--fs-s); font-weight: 600; letter-spacing: 0; text-transform: none; color: rgba(255,255,255,.72); }
+.footer-links a, footer .footer-links button.footer-cc{ font-size: var(--fs-s); font-weight: 600; letter-spacing: 0; text-transform: none; color: rgba(255,255,255,.72); }
 .footer-brand-text .ftitle { font-size: var(--fs-s); letter-spacing: 0; text-transform: none; color: rgba(255,255,255,.72); }
 .person-details p, .project-count { letter-spacing: 0; text-transform: none; font-size: var(--fs-s); }
 .news-card-src, .page-note { font-style: normal; }
 .news-card-src, .news-card-date, .project-count, .about-stat-label, .page-answer .page-updated, .page-updated--hub { font-size: var(--fs-s); }
 .ph-fig figcaption { font-size: var(--fs-xs); }
-.about-stat-num, .service-num, .os-num, .page-steps li::before { font-variant-numeric: lining-nums tabular-nums; }
+.about-stat-num, .service-num, .page-steps li::before { font-variant-numeric: lining-nums tabular-nums; }
 
 /* 4. Κουμπιά: ίδιο ύψος, ίδιο σχήμα, πλάτος όσο το κείμενο, πάντα μία γραμμή */
-.btn-gold, .btn-outline, .btn-submit, .contact-map-btn,
+.btn-gold, .btn-outline, .btn-submit,
 .hero-actions .btn-gold, .hero-actions .btn-outline, .ph-v2 .hero-actions .btn-gold {
   display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
   width: auto; max-width: none; min-height: 44px; margin: 0; padding: 0 24px; border-radius: 2px;
@@ -2146,8 +1991,6 @@ body { font-optical-sizing: auto; -webkit-font-smoothing: antialiased; }
 .service-card p { font-size: var(--fs-m); line-height: 1.55; color: var(--stone); }
 .service-card:hover { background: rgba(201,168,108,.1); }
 .service-card:hover h3 { color: var(--ink); } .service-card:hover p { color: var(--ink); } .service-card:hover .service-num { color: var(--gold-ink); }
-.services-section .service-card:hover .service-more { color: var(--ink); }
-.service-card .service-more { margin-top: 8px; }
 @media (min-width: 1101px) {
   .service-card:nth-child(5n+1) { padding-left: 0; }
   .service-card:nth-child(5n) { padding-right: 0; border-right: 0; }
@@ -2160,11 +2003,6 @@ body { font-optical-sizing: auto; -webkit-font-smoothing: antialiased; }
 .svc-area .svc-area-name { font-size: var(--fs-m); letter-spacing: 0; text-transform: none; }
 
 /* 8. Διαδρομή: οι σταθμοί ξεκινούν από το άκρο του τίτλου */
-.onestop-path { margin-top: 52px; }
-.onestop-path li { align-items: flex-start; text-align: left; }
-.os-track { left: 32px; right: calc(25% - 44px); }
-.os-label { font-size: var(--fs-m); max-width: none; }
-.onestop-note { text-align: left; font-size: var(--fs-m); margin-top: 36px; color: rgba(255,255,255,.82); }
 
 /* 9. Ταινίες αξιολογήσεων και νέων: φυσική κύλιση που σύρεται με δάχτυλο και ποντίκι (features/karouzel) */
 .news-track.kar { display: flex; gap: 20px; animation: none; will-change: auto; }
@@ -2178,7 +2016,6 @@ body { font-optical-sizing: auto; -webkit-font-smoothing: antialiased; }
 .news-card-title { text-wrap: pretty; }
 .news-card-cat { letter-spacing: .4px; text-transform: none; font-size: var(--fs-s); }
 .news-card-sum { font-size: var(--fs-m); line-height: 1.55; }
-.reviews-starsonly { margin-top: 24px; font-size: var(--fs-s); }
 
 /* 9β. Έργα: η περιγραφή φαίνεται πάντα, σε μία γραμμή, ώστε οι τίτλοι να πατούν στο ίδιο ύψος */
 .project-card-info { padding: 24px; }
@@ -2307,7 +2144,7 @@ html:lang(en) .page-review blockquote p::after { content: '”'; }
   .hero-svc a { width: auto; padding: 0 10px; font-size: var(--fs-s); }
   .hero-svc a:nth-child(2) { order: 3; }
   .hero-svc a::after, .hero-svc a i { display: none; }
-  .news-head, .reviews-score, .reviews-starsonly { text-align: left; }
+  .news-head, .reviews-score{ text-align: left; }
   .news-head .eyebrow { justify-content: flex-start; } .reviews-score { line-height: 1.6; }
   .news-head { margin-bottom: 28px; }
   .services-header, .projects-header { margin-bottom: 28px; }
@@ -2320,8 +2157,6 @@ html:lang(en) .page-review blockquote p::after { content: '”'; }
   .service-card h3 { font-size: var(--fs-m); line-height: 1.25; }
   .service-card p { display: block; overflow: visible; font-size: var(--fs-s); line-height: 1.5; -webkit-line-clamp: none; }
   .svc-areas { margin-top: 40px; }
-  .onestop-path li { align-items: center; }
-  .os-track { left: 25px; right: auto; }
   .contact-form-wrap { padding: 24px 20px; }
   .contact-form-wrap h3 { font-size: var(--fs-h2); margin-bottom: 20px; }
   .person-card { flex-direction: row; padding: 0; }
@@ -2330,7 +2165,7 @@ html:lang(en) .page-review blockquote p::after { content: '”'; }
   .hub-grid { grid-template-columns: minmax(0, 1fr); gap: 0; } .hub-grid > li:last-child { grid-column: auto; }
   .hub-card { display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 14px; row-gap: 6px; padding: 18px 0 8px; background: none; border: 0; border-top: 1px solid var(--line); }
   .hub-card > * { grid-column: 2; } .hub-card > i { grid-column: 1; grid-row: 1; align-self: center; text-align: center; font-size: var(--fs-l); }
-  .page-main .hub-card h2 { margin: 0; } .hub-card .hub-more { padding: 0; min-height: 32px; display: flex; align-items: center; }
+  .page-main .hub-card h2 { margin: 0; }
   a.hub-card:hover { transform: none; box-shadow: none; }
   .page-section, .page-main .page-section, .page-answer, .page-review { padding: 28px 0; }
   .page-answer { padding-top: 20px; } .page-answer .page-answer-label { margin-bottom: 8px; } .page-answer .svc-lede { font-size: var(--fs-l); }
@@ -2355,12 +2190,11 @@ b, strong { font-weight: 600; }
 /* τίτλοι */
 h1, h2, h3, h2.section-heading, .page-hero h1, .page-hero h1.ph-long, .page-section h2, .page-related h2, .page-main .hub-card h2,
 .service-card h3, .project-card-info h3, .person-details h3, .svc-areas h3, .contact-form-wrap h3,
-.news-card .news-card-title, .onestop-path .os-label, .svc-area .svc-area-name, .page-cta p, .page-review blockquote p, footer .fname a {
+.news-card .news-card-title, .svc-area .svc-area-name, .page-cta p, .page-review blockquote p, footer .fname a {
   font-family: var(--ff-text); font-weight: 600; letter-spacing: -.01em; line-height: 1.3; }
 h2.section-heading, .page-hero h1, .page-hero h1.ph-long { font-size: var(--fs-h1); line-height: 1.15; letter-spacing: -.02em; }
 .page-section h2, .page-related h2, .svc-areas h3, .contact-form-wrap h3, .page-cta p { font-size: var(--fs-h2); }
-.page-main .hub-card h2, .service-card h3, .project-card-info h3, .person-details h3, .news-card .news-card-title,
-.onestop-path .os-label, .svc-area .svc-area-name, .page-review blockquote p, footer .fname a { font-size: var(--fs-h3); }
+.page-main .hub-card h2, .service-card h3, .project-card-info h3, .person-details h3, .news-card .news-card-title, .svc-area .svc-area-name, .page-review blockquote p, footer .fname a { font-size: var(--fs-h3); }
 .page-review blockquote p { font-weight: 400; line-height: 1.45; }
 h1 em, h2 em { font-style: normal; }
 .hero-name .line1, .hero-name .line2 { font-weight: 600; letter-spacing: 0; line-height: 1; }
@@ -2369,19 +2203,18 @@ nav .logo-text .name { font-family: var(--ff-text); font-size: var(--fs-m); font
 .service-num { font-family: var(--ff-text); font-size: var(--fs-h2); font-weight: 600; }
 /* κείμενο */
 .page-section p, .page-section li, .page-section a, .page-steps li, .page-list li, .about-lead, .onestop-lead, .contact-lead, .projects-lead,
-.svc-area p, .service-card p, .hub-card p, .news-card-sum, .project-card-info p, .onestop-note, .page-note, .faq p { font-size: var(--fs-m); line-height: 1.6; letter-spacing: 0; }
+.svc-area p, .service-card p, .hub-card p, .news-card-sum, .project-card-info p, .page-note, .faq p { font-size: var(--fs-m); line-height: 1.6; letter-spacing: 0; }
 .hero-inner .hero-value, .page-hero .page-lead, .page-answer .svc-lede { font-size: var(--fs-l); line-height: 1.6; }
 /* μικρό κείμενο */
-.service-more, .hub-card .hub-more, .service-card .service-more, .page-crumbs, .page-crumbs a, .page-crumbs span, .page-updated, .page-updated--hub, .nea-src, .nea-src a, .nea-meta, .nea-meta *,
+.service-more, .page-crumbs, .page-crumbs a, .page-crumbs span, .page-updated, .page-updated--hub, .nea-src, .nea-src a, .nea-meta, .nea-meta *,
 .news-card-date, .news-card-src, .news-card-cat, .about-stat-label, .hero-svc a, .hero-svc a span, .about-feat li span, .project-count, .project-cat, .page-answer .page-answer-label, .page-review .page-review-label,
-.map-click-btn small, .contact-map-band .contact-map-addr, .reviews-score, .reviews-score *, .reviews-starsonly, .ftitle, .footer-links a, .footer-cc, .mt-txt, .field label, .page-answer .page-src, .page-answer .page-src a,
-.onestop-path .os-num, table th, table td, .xsig .xsig-by, .xsig .xsig-l, .xsig .xsig-copy { font-size: var(--fs-s); letter-spacing: 0; }
-.footer-links a, .footer-cc, .mt-txt, .reviews-score a { font-weight: 400; }
+.map-click-btn small, .contact-map-band .contact-map-addr, .reviews-score, .reviews-score *, .ftitle, .footer-links a, .footer-cc, .field label, .page-answer .page-src, .page-answer .page-src a, table th, table td, .xsig .xsig-by, .xsig .xsig-l, .xsig .xsig-copy { font-size: var(--fs-s); letter-spacing: 0; }
+.footer-links a, .footer-cc, .reviews-score a { font-weight: 400; }
 /* κεφαλαίες ετικέτες: ένα μέγεθος, ένα βάρος, ένα διάκενο */
 .eyebrow span, .hero-eyebrow, .hero-eyebrow span, .marquee-item, .logo-text .title, .nav-links > li > a, .nav-links .nav-cta, .nav-drop-top, .lang-btn .lcode, .hero-portrait figcaption, .fig-cap span, .elev-label {
   font-size: var(--fs-xs); font-weight: 600; letter-spacing: .12em; }
 /* κουμπιά */
-.btn-gold, .btn-gold span, .btn-outline, .btn-submit, .contact-map-btn, .hero-actions .btn-gold, .hero-actions .btn-outline { font-family: var(--ff-text); font-size: var(--fs-m); font-weight: 600; letter-spacing: 0; }
+.btn-gold, .btn-gold span, .btn-outline, .btn-submit, .hero-actions .btn-gold, .hero-actions .btn-outline { font-family: var(--ff-text); font-size: var(--fs-m); font-weight: 600; letter-spacing: 0; }
 /* χάρακας κύλισης */
 .scroll-ruler, .sr-value, .scroll-elev, .elev-tick span, .elev-label { font-family: var(--ff-text); font-size: var(--fs-xs); letter-spacing: 0; }
 /* λεπτομέρειες που έμεναν εκτός */
@@ -2401,3 +2234,165 @@ footer .footer-links button, footer .footer-links button.footer-cc { font-weight
 @media (max-width: 380px) { .hero-inner .hero-actions .btn-gold, .hero-inner .hero-actions .btn-outline, html:lang(en) .hero-inner .hero-actions a { padding: 0 7px; } .hero-inner .hero-actions .btn-gold, .hero-inner .hero-actions .btn-outline { font-size: var(--fs-m); } }
 @media (max-width: 374px) { .hero-inner .hero-actions .btn-gold, .hero-inner .hero-actions .btn-outline, .hero-inner .hero-actions a.btn-gold span, html:lang(en) .hero-inner .hero-actions a { font-size: var(--fs-s); } }
 @media (max-width: 340px) { .hero-actions, .hero-inner .hero-actions { flex-wrap: wrap; } }
+
+/* 16. ΣΤΟΙΧΙΣΗ, ΚΟΥΜΠΙΑ, ΓΩΝΙΕΣ (29/12/2026) */
+:root { --r: 10px; --r-s: 6px; }
+
+/* κουμπιά: σε κάθε ομάδα ίδιο πλάτος, παντού ίδιο ύψος και ίδια γωνία */
+.btn-gold, .btn-outline, .btn-submit, .hero-actions .btn-gold, .hero-actions .btn-outline, .ph-v2 .hero-actions .btn-gold, .ph-v2 .hero-actions .btn-outline {
+  min-height: 48px; border-radius: var(--r-s); padding: 0 22px; margin: 0; width: auto; }
+.nav-links .nav-cta { min-height: 40px; border-radius: var(--r-s); }
+.ph-v2 .hero-actions .btn-outline { border: 1px solid rgba(255,255,255,.34); text-decoration: none; background: none; color: #fff; }
+.ph-v2 .hero-actions .btn-outline:hover { border-color: var(--gold); color: var(--gold2); }
+.hero-actions, .ph-v2 .hero-actions, .page-cta .hero-actions { display: inline-grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; width: auto; max-width: 100%; }
+.contact-form-wrap .btn-submit { width: 100%; }
+
+/* πρώτη οθόνη: όνομα, κουμπιά και υπηρεσίες γεμίζουν ακριβώς το ίδιο πλάτος (--hw).
+   Πλάτη από τα περιγράμματα των γραμμάτων του Inter 600: ΛΙΑΠΗΣ 3,834 em, ΒΑΪΟΣ 2,994 em, VAIOS 3,080, LIAPIS 3,022 */
+.hero-inner { --hw: min(720px, 53vw - max(5vw, 50vw - 660px), (100svh - 330px) * 1.9); }
+.hero-name { --k: 3.934; width: var(--hw); font-size: calc(var(--hw) / var(--k)); font-kerning: none; white-space: nowrap; }
+.hero-name .line1, .hero-name .line2 { font-size: 1em; line-height: .92; letter-spacing: .02em; }
+.hero-name .line1, .hero-name .line2 { position: relative; }
+.hero-name .line1 { font-size: 1.14em; letter-spacing: .114em; left: -.073em; }
+.hero-name .line2 { left: -.024em; top: .04em; width: calc(100% + .2em); }
+html:lang(en) .hero-name { --k: 3.18; }
+html:lang(en) .hero-name .line1 { font-size: 1em; letter-spacing: .025em; left: -.024em; }
+html:lang(en) .hero-name .line2 { letter-spacing: .0316em; left: -.073em; }
+.hero-inner .hero-value, .hero-inner .hero-actions, .hero-inner .hero-svc { width: var(--hw); max-width: var(--hw); }
+.hero-inner .hero-eyebrow { margin: 22px 0 16px; }
+.hero-inner .hero-value { margin: 0 0 26px; }
+.hero-inner .hero-actions { display: grid; }
+.hero-inner .hero-svc { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 12px 0 0; }
+.hero-inner .hero-svc a { justify-content: center; text-align: center; min-height: 48px; padding: 6px 10px; border-radius: var(--r-s); white-space: normal; line-height: 1.25; text-wrap: balance; }
+@media (min-width: 769px) and (max-width: 1240px) { .hero-inner .hero-svc a i { display: none; } }
+
+/* γωνίες στα πλαίσια */
+.news-card, .rev-card, .hub-card, .project-card, .contact-form-wrap, .page-cta, .ph-fig svg, .ph-fig img, .ph-fig--photo img, .gal-fig img, .contact-map-band { border-radius: var(--r); }
+.news-card, .rev-card, .hub-card { border: 1px solid var(--line); background: #fff; }
+.project-card { overflow: hidden; }
+.projects-grid { gap: 16px; }
+.project-count { border-radius: var(--r-s); }
+
+/* σχετικά: τίτλος, κείμενο, πλεονεκτήματα και αριθμοί στο ίδιο πλάτος· το σχέδιο στο ίδιο ύψος */
+.about2 { align-items: stretch; }
+.about2-text { container-type: inline-size; }
+.about2 .section-heading { font-size: calc(100cqi / 11.7); white-space: nowrap; margin-bottom: 20px; }
+html:lang(en) .about2 .section-heading { font-size: calc(100cqi / 11.9); }
+.about2 .about-lead { max-width: none; }
+.about2 .service-more, .page-section .service-more { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.about-feat, .about-stats { gap: 12px; }
+.about-feat { margin-top: 20px; }
+.about-feat li, .about-stat { box-sizing: border-box; padding: 18px; border: 1px solid var(--line-d); border-radius: var(--r); background: rgba(255,255,255,.025); }
+.about-stats { margin-top: 12px; padding-top: 0; border-top: 0; }
+.about-draw { display: flex; align-items: center; justify-content: center; margin: 0; }
+.about-draw svg { width: 100%; height: 100%; max-height: 560px; }
+
+/* υπηρεσίες: κάρτες, όλη η κάρτα είναι ο σύνδεσμος */
+.services-grid { gap: 16px; border-top: 0; position: relative; }
+.services-grid .service-card:nth-child(n) { position: relative; padding: 22px 20px 24px; border: 1px solid var(--line); border-radius: var(--r); background: #fff; cursor: pointer; grid-template-rows: auto auto 1fr; transition: border-color .25s, box-shadow .25s; }
+@supports (grid-template-rows: subgrid) { .services-grid .service-card:nth-child(n) { grid-row: span 3; grid-template-rows: subgrid; } }
+.service-card::after { display: none; }
+.services-grid .service-card:hover { background: #fff; border-color: var(--gold-ink); box-shadow: 0 10px 26px rgba(28,26,22,.1); }
+.service-card h3 a { color: inherit; text-decoration: none; }
+.service-card h3 a::before { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+.service-card h3 a:focus-visible, .svc-area-name a:focus-visible { outline: 2px solid var(--gold-ink); outline-offset: 4px; }
+.service-card .service-num { margin-bottom: 14px; } .service-card .service-icon { margin-top: 6px; }
+.svc-areas-grid .svc-area { padding: 20px; border: 1px solid var(--line); border-radius: var(--r); background: #fff; }
+
+/* «φερμουάρ» */
+.services-grid.zip .service-card { opacity: 0; will-change: translate, rotate; }
+.services-grid.zip .service-card:nth-child(-n+5) { translate: 0 -120px; rotate: -7deg; }
+.services-grid.zip .service-card:nth-child(n+6) { translate: 0 120px; rotate: 7deg; }
+.services-grid.zip-go .service-card:nth-child(n) { opacity: 1; translate: none; rotate: none;
+  transition: opacity .25s ease-out, translate .7s cubic-bezier(.2,1.25,.35,1), rotate .7s cubic-bezier(.2,1.25,.35,1); transition-delay: calc(.15s + var(--z) * .42s); }
+.zip-pull { position: absolute; left: 0; width: 46px; height: 18px; margin: -9px 0 0 -46px; border-radius: 9px; background: var(--gold-ink); box-shadow: 0 0 0 4px var(--cream), 0 6px 16px rgba(28,26,22,.25); z-index: 3; opacity: 0; }
+.zip-pull::before { content: ''; position: absolute; right: 100%; top: 8px; width: 2000px; height: 2px; background: linear-gradient(90deg, transparent, var(--gold-ink)); }
+.zip-pull::after { content: ''; position: absolute; left: 14px; top: 6px; width: 24px; height: 6px; border-radius: 3px; background: var(--cream); }
+.services-section { overflow: clip; }
+.zip-go .zip-pull { animation: zipPull 2.4s linear .1s both; }
+@keyframes zipPull { 0% { left: 0; opacity: 0; } 6% { opacity: 1; } 88% { opacity: 1; } 100% { left: calc(100% + 46px); opacity: 0; } }
+
+/* διαδρομή: ένα πλαίσιο, τέσσερις σκηνές πάνω στην ίδια γραμμή εδάφους */
+.diadromi { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line-d); border-radius: var(--r); overflow: hidden; background: rgba(255,255,255,.025); }
+.diadromi li { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 12px; align-items: baseline; padding-bottom: 24px; }
+.diadromi li + li { border-left: 1px solid rgba(201,168,108,.14); }
+.diadromi svg { grid-column: 1 / -1; display: block; width: 100%; height: auto; margin-bottom: 14px; }
+.di-n { padding-left: 24px; font-size: var(--fs-h3); font-weight: 600; color: var(--gold); font-variant-numeric: lining-nums tabular-nums; }
+.di-t { padding-right: 16px; font-size: var(--fs-h3); font-weight: 600; line-height: 1.3; letter-spacing: -.01em; color: #fff; }
+.diadromi path, .diadromi circle { fill: none; stroke: rgba(255,255,255,.82); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+.diadromi .g { stroke: var(--gold); stroke-width: 2; stroke-linecap: butt; }
+.diadromi .t { stroke: #fff; stroke-width: 2.2; }
+.diadromi .a { stroke: var(--gold); stroke-width: 1.1; }
+.diadromi .k { stroke: rgba(255,255,255,.55); stroke-dasharray: 5 5; }
+.diadromi .p { fill: rgba(201,168,108,.09); stroke: none; }
+.diadromi .f { fill: var(--gold); stroke: none; }
+.diadromi .b { fill: var(--gold); stroke: none; } .diadromi .c { stroke: var(--ink); stroke-width: 3.4; }
+.diadromi text { fill: var(--gold); font: 600 13px var(--ff-text); text-anchor: middle; }
+@media (prefers-reduced-motion: no-preference) {
+  html.anim-ready .diadromi [pathLength] { stroke-dasharray: 1; stroke-dashoffset: 1; }
+  html.anim-ready .diadromi :is(.k, .p, .f, text) { opacity: 0; }
+  html.anim-ready .diadromi .d { translate: -30px 0; }
+  html.anim-ready .diadromi .s { scale: 0; transform-box: fill-box; transform-origin: center; }
+  html.anim-ready .onestop-inner.visible .diadromi [pathLength] { stroke-dashoffset: 0; transition: stroke-dashoffset 1.1s cubic-bezier(.5,.05,.25,1) calc(var(--p) * .75s + .25s); }
+  html.anim-ready .onestop-inner.visible .diadromi .g { transition-duration: .75s; transition-timing-function: linear; transition-delay: calc(var(--p) * .75s); }
+  html.anim-ready .onestop-inner.visible .diadromi :is(.k, .p, .f, text) { opacity: 1; transition: opacity .6s ease-out calc(var(--p) * .75s + .8s); }
+  html.anim-ready .onestop-inner.visible .diadromi .d { translate: none; transition: translate 1s cubic-bezier(.2,.8,.2,1) 1.9s; }
+  html.anim-ready .onestop-inner.visible .diadromi .s { scale: 1; transition: scale .5s cubic-bezier(.2,1.6,.4,1) 3.5s; }
+}
+.diadromi li { --p: 0; } .diadromi li:nth-child(2) { --p: 1; } .diadromi li:nth-child(3) { --p: 2; } .diadromi li:nth-child(4) { --p: 3; }
+
+/* χάρτης: φαίνεται αμέσως, μέσα στον άξονα της σελίδας */
+.contact-section { padding-bottom: 48px; }
+.contact-map-band.map-click { position: relative; height: 360px; margin: 0 var(--edge); border: 1px solid var(--line-d); overflow: hidden; }
+main:has(> .contact-map-band) { background: var(--ink); padding-bottom: 72px; }
+@media (min-width: 1101px) { .contact-info { display: flex; flex-direction: column; } .contact-detail-list { flex: 1; display: flex; flex-direction: column; margin-top: 8px; } .contact-detail { flex: 1; } .contact-detail:last-child { border-bottom: 1px solid rgba(255,255,255,.1); padding-bottom: 14px; } }
+.contact-map-band .map-click-btn { text-decoration: none; }
+
+/* υποσέλιδο: μία γραμμή, δικαιώματα αριστερά, σχεδίαση δεξιά */
+footer .xsig { grid-column: 1 / -1; width: 100%; box-sizing: border-box; display: flex; flex-direction: row-reverse; justify-content: space-between; }
+footer .xsig .xsig-copy { border: 0; margin: 0; padding: 0; } footer .xsig .xsig-copy::before { display: none; }
+
+@media (max-width: 1100px) { .services-grid { gap: 12px; } }
+@media (max-width: 960px) { .about2-text { max-width: 680px; } .about-draw svg { max-height: 420px; } }
+@media (max-width: 768px) {
+  .hero-inner { --hw: min(100%, 420px); padding-left: 20px; padding-right: 20px; container-type: inline-size; }
+  .hero-inner > * { margin-left: auto !important; margin-right: auto !important; }
+  .hero-name { font-size: calc(min(100cqi, 420px) / var(--k)); text-align: left; }
+  .hero-inner .hero-eyebrow { margin-top: 12px; margin-bottom: 8px; justify-content: center; }
+  .hero-inner .hero-value { margin-bottom: 14px; }
+  .hero-inner .hero-actions { gap: 8px; }
+  .hero-actions .btn-gold, .hero-actions .btn-outline, .hero-inner .hero-actions a, .hero-inner .hero-actions a.btn-gold span, .hero-actions .btn-gold span, html:lang(en) .hero-inner .hero-actions a { font-size: var(--fs-s); }
+  .hero-actions .btn-gold .fa-solid, .hero-inner .hero-actions .btn-gold .fa-solid { display: none; }
+  .hero-inner .hero-svc { gap: 8px; margin-top: 8px; }
+  .hero-inner .hero-svc a:nth-child(2) { order: 0; }
+  .hero-inner .hero-actions .btn-gold, .hero-inner .hero-actions .btn-outline { padding: 0 2px; letter-spacing: -.01em; }
+  .hero-inner .hero-svc a { padding: 6px 4px; }
+  .ph-v2 .hero-actions, .page-cta .hero-actions { display: grid; width: 100%; }
+  .ph-v2 .hero-actions .btn-gold, .ph-v2 .hero-actions .btn-outline, .page-cta .btn-gold, .page-cta .btn-outline { padding: 0 2px; letter-spacing: -.01em; }
+  .hero-actions, .ph-v2 .hero-actions, .page-cta .hero-actions { gap: 8px; }
+  .page-cta { padding-left: 16px; padding-right: 16px; }
+  .about2 .section-heading { font-size: calc(100cqi / 11.7); }
+  .about-feat { gap: 8px; } .about-feat li { padding: 14px 16px; }
+  .about-stats { gap: 8px; margin-top: 8px; } .about-stat { padding: 14px 10px; }
+  .services-grid { gap: 10px; }
+  .services-grid .service-card:nth-child(n) { padding: 16px 14px; }
+  .services-grid.zip .service-card:nth-child(odd) { translate: -70px 0; rotate: -5deg; }
+  .services-grid.zip .service-card:nth-child(even) { translate: 70px 0; rotate: 5deg; }
+  .diadromi { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 28px; }
+  .diadromi li { grid-template-columns: minmax(0, 1fr); padding: 0 14px 16px; } .diadromi svg { width: calc(100% + 28px); margin: 0 -14px 8px; }
+  .di-n, .di-t { padding: 0; }
+  .diadromi li:nth-child(3) { border-left: 0; } .diadromi li:nth-child(n+3) { border-top: 1px solid rgba(201,168,108,.14); }
+  .hub-grid { gap: 10px; } .hub-card { padding: 16px; border: 1px solid var(--line); background: #fff; }
+  .contact-section { padding-bottom: 24px; }
+  .contact-map-band.map-click { height: 280px; }
+  footer .xsig { padding: 8px 0; gap: 8px; flex-wrap: nowrap; }
+}
+@media (max-width: 1100px) {
+  .services-grid.zip .service-card:nth-child(odd) { translate: -90px 0; rotate: -5deg; }
+  .services-grid.zip .service-card:nth-child(even) { translate: 90px 0; rotate: 5deg; }
+  .services-grid.zip .service-card.zip-in:nth-child(n) { opacity: 1; translate: none; rotate: none; transition: opacity .25s ease-out, translate .75s cubic-bezier(.2,1.2,.35,1), rotate .75s cubic-bezier(.2,1.2,.35,1); }
+}
+@media (max-width: 350px) { .hero-inner .hero-actions, .ph-v2 .hero-actions, .page-cta .hero-actions { grid-template-columns: minmax(0, 1fr); } }
+.svc-area .svc-area-name a { color: inherit; text-decoration: none; border: 0; } .svc-area:has(.svc-area-name a) { position: relative; } .svc-area-name a::before { content: ''; position: absolute; inset: 0; } .svc-area p a { position: relative; z-index: 1; } .svc-area .svc-area-name a { position: static; }
+@media (max-width: 768px) and (max-height: 700px) { .hero-portrait { height: 40svh; min-height: 240px; } .hero-inner .hero-eyebrow { margin-top: 8px; margin-bottom: 4px; } .hero-inner .hero-value { margin-bottom: 10px; line-height: 1.45; } }
+@media (max-width: 374px) { .page-cta .hero-actions { grid-template-columns: minmax(0, 1fr); } }

@@ -22,13 +22,13 @@
     var copy = {
         el: {
             title:  'Χρησιμοποιούμε cookies',
-            body:   'Με τη συγκατάθεσή σας, το Google Analytics μετρά ανώνυμα πώς χρησιμοποιείται ο ιστότοπος. Χωρίς αυτήν δεν φορτώνεται τίποτα.',
+            body:   'Με τη συγκατάθεσή σας, το Google Analytics μετρά ανώνυμα πώς χρησιμοποιείται ο ιστότοπος. Χωρίς αυτήν δεν γίνεται καμία μέτρηση.',
             accept: 'Αποδοχή',
             reject: 'Απόρριψη',
         },
         en: {
             title:  'We use cookies',
-            body:   'With your consent, Google Analytics measures anonymously how the site is used. Without it, nothing is loaded.',
+            body:   'With your consent, Google Analytics measures anonymously how the site is used. Without it, nothing is measured.',
             accept: 'Accept',
             reject: 'Decline',
         },

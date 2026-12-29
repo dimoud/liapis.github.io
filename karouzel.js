@@ -39,7 +39,7 @@ window.Karouzel = (function () {
             max = t.scrollWidth - t.clientWidth;
         };
         var halt = function () { cancelAnimationFrame(raf); raf = 0; clearTimeout(timer); t.classList.remove('kar-go'); };
-        var free = function () { return seen && !document.documentElement.classList.contains('motion-paused') && !held && !over && !document.hidden && max > 8; };
+        var free = function () { return seen && !held && !over && !document.hidden && max > 8; };
         var drift = function (now) {
             if (!free()) { raf = 0; return; }
             var dt = Math.min(50, now - last); last = now; pos += dir * roi * dt / 1000;

@@ -292,51 +292,9 @@
     }, { passive: true });
 })();
 
-/* ─── ΠΑΥΣΗ ΚΙΝΗΣΕΩΝ (WCAG 2.2.2) ─────────────────────────────────────────
- * Ό,τι κινείται συνεχώς (σάρωση, παλμός κουμπιού, διαδρομή βημάτων, λωρίδες,
- * εναλλαγή φωτογραφιών) σταματά με ένα κουμπί: στην αρχική (επάνω εικόνα,
- * «Από την αρχή ως το τέλος») και στο υποσέλιδο κάθε σελίδας. Η επιλογή
- * θυμάται (localStorage) και ισχύει σε όλες τις σελίδες. */
-(function () {
-    var KEY = 'liapis_motion', root = document.documentElement, btns = [], paused = false;
-    var T = { el: { p: 'Παύση κινήσεων', r: 'Συνέχιση κινήσεων' }, en: { p: 'Pause animations', r: 'Resume animations' } };
-    try { paused = localStorage.getItem(KEY) === 'paused'; } catch (e) {}
-    function t() { return (root.lang || 'el').slice(0, 2) === 'en' ? T.en : T.el; }
-    var ICON = '<svg class="mt-i mt-pause" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><rect x="2" y="1.5" width="2.6" height="9" rx=".6" fill="currentColor"/><rect x="7.4" y="1.5" width="2.6" height="9" rx=".6" fill="currentColor"/></svg>' +
-               '<svg class="mt-i mt-play" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 1.6v8.8L10.4 6z" fill="currentColor"/></svg>';
-    function render() {
-        root.classList.toggle('motion-paused', paused);
-        var s = paused ? t().r : t().p;
-        btns.forEach(function (b) {
-            b.setAttribute('aria-pressed', paused ? 'true' : 'false');
-            b.title = s;
-            var x = b.querySelector('.mt-txt');
-            if (x) x.textContent = s; else b.setAttribute('aria-label', s);
-        });
-    }
-    function make(where, cls, text) {
-        if (!where) return;
-        var b = document.createElement('button');
-        b.type = 'button'; b.className = 'motion-toggle ' + cls;
-        b.innerHTML = ICON + (text ? '<span class="mt-txt"></span>' : '');
-        b.addEventListener('click', function () {
-            paused = !paused;
-            try { localStorage.setItem(KEY, paused ? 'paused' : 'running'); } catch (e) {}
-            render();
-        });
-        where.appendChild(b); btns.push(b);
-    }
-    make(document.querySelector('header.hero'), 'mt-hero', false);
-    make(document.querySelector('.onestop'), 'mt-onestop', false);
-    make(document.querySelector('footer .footer-links'), 'mt-footer', true);
-    render();
-    document.addEventListener('langchange', render);
-})();
-
 /* ─── ΚΙΝΗΣΗ v2.16 (14/10/2026) ───────────────────────────────────────────
    1. Παύση εκτός οθόνης για ό,τι συνεχές μένει (KN6): ταινία, ειδήσεις, υπογραφή.
-   2. Μήκος διαδρομής του δρομέα στο «Αναλαμβάνουμε όλη τη διαδικασία»
-      (μετριέται μία φορά, η κίνηση γίνεται με transform). */
+   2. «Φερμουάρ» στις κάρτες υπηρεσιών. */
 (function () {
     'use strict';
     if ('IntersectionObserver' in window) {
@@ -347,12 +305,29 @@
             el.classList.add('anim-off'); off.observe(el);
         });
     }
-    var track = document.querySelector('.os-track');
-    function size() {
-        if (!track) return;
-        track.style.setProperty('--os-w', track.clientWidth + 'px');
-        track.style.setProperty('--os-h', track.clientHeight + 'px');
+    /* «Φερμουάρ» στις υπηρεσίες: ο δρομέας περνά ανάμεσα στις δύο σειρές και κλείνει τις κάρτες ανά ζεύγος.
+       Κινητό: δύο στήλες, κάθε σειρά κλείνει από δεξιά και αριστερά μόλις φανεί. Μία φορά. */
+    var grid = document.querySelector('.services-grid');
+    if (!grid || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var cards = [].slice.call(grid.children);
+    grid.classList.add('zip');
+    if (matchMedia('(min-width: 1101px)').matches) {
+        var pull = document.createElement('span');
+        pull.className = 'zip-pull'; pull.setAttribute('aria-hidden', 'true');
+        cards.forEach(function (c, i) { c.style.setProperty('--z', i % 5); });
+        grid.appendChild(pull);
+        var place = function () { pull.style.top = (cards[5].offsetTop - 8) + 'px'; };
+        place(); window.addEventListener('resize', place);
+        var zo = new IntersectionObserver(function (es) {
+            if (!es[0].isIntersecting) return;
+            zo.disconnect(); grid.classList.add('zip-go');
+            setTimeout(function () { grid.classList.remove('zip', 'zip-go'); pull.remove(); }, 3600);
+        }, { rootMargin: '0px 0px -22% 0px' });
+        zo.observe(pull);
+    } else {
+        var co = new IntersectionObserver(function (es) {
+            es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('zip-in'); co.unobserve(e.target); } });
+        }, { rootMargin: '0px 0px -12% 0px' });
+        cards.forEach(function (c) { co.observe(c); });
     }
-    size();
-    window.addEventListener('resize', size);
 })();

@@ -60,8 +60,7 @@
     var sec = document.getElementById('newsSection');
     var enPrefix = sec && sec.getAttribute('data-en-prefix');
     var href = isEn() && enPrefix && url.charAt(0) === '/' ? enPrefix + url : url;
-    return '<a class="news-card news-card--link" href="' + esc(href) + '">' + body +
-           '<span class="news-card-go" aria-hidden="true">&rarr;</span></a>';
+    return '<a class="news-card news-card--link" href="' + esc(href) + '">' + body + '</a>';
   }
 
   function build(items) {
