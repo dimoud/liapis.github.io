@@ -9,16 +9,18 @@
      Δεν μπαίνει στο sitemap, δεν έχει canonical. -->
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <style>
+  @font-face { font-family: Inter; font-weight: 400 700; font-display: swap; src: url(/fonts/inter-greek-wght-normal.woff2) format("woff2"); unicode-range: U+0370-03FF; }
+  @font-face { font-family: Inter; font-weight: 400 700; font-display: swap; src: url(/fonts/inter-latin-wght-normal.woff2) format("woff2"); unicode-range: U+0020-00FF, U+2010-203A; }
   body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f5f0e8; color: #0e0d0b;
          font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
   main { max-width: 38rem; padding: 2.5rem 1.5rem; }
-  .k { font-size: 13px; letter-spacing: 2px; text-transform: uppercase; color: #4a4540; margin: 0 0 .5rem; }
-  h1 { font-family: "EB Garamond", Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; margin: 0 0 .75rem; }
+  .k { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #4a4540; margin: 0 0 .5rem; }
+  h1 { font-weight: 600; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; margin: 0 0 .75rem; }
   p { margin: .4rem 0; }
   .en { color: #4a4540; }
   ul { list-style: none; padding: 0; margin: 1.5rem 0 0; border-top: 1px solid #d8cfbf; }
   li { border-bottom: 1px solid #d8cfbf; }
-  li a { display: block; min-height: 44px; padding: 11px 0; box-sizing: border-box; color: #0e0d0b; text-decoration: none; font-weight: 500; }
+  li a { display: block; min-height: 44px; padding: 11px 0; box-sizing: border-box; color: #0e0d0b; text-decoration: none; font-weight: 600; }
   li a:hover { text-decoration: underline; }
   .cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
   .cta a { min-height: 44px; line-height: 44px; padding: 0 1.25rem; border-radius: 2px; text-decoration: none; font-weight: 600;

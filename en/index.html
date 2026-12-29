@@ -43,7 +43,7 @@
     <link rel="preload" as="image" href="../founder.webp" imagesrcset="../founder-800.webp 800w, ../founder.webp 1254w" imagesizes="(max-width: 768px) 100vw, (max-width: 900px) 62vw, 56vw">
     <link rel="preload" as="font" type="font/woff2" href="../fonts/inter-latin-wght-normal.woff2" crossorigin>
     <link rel="stylesheet" href="../fa-subset.css?v=9ce2afd1">
-    <link rel="stylesheet" href="../styles.css?v=0f0ef233">
+    <link rel="stylesheet" href="../styles.css?v=abda51d9">
     <link rel="stylesheet" href="../selidio-credit.css?v=4fccdd73">
 </head>
 <body>
@@ -784,7 +784,7 @@
             if (!hero || !document.fonts || !document.fonts.load || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return go();
             hero.classList.add('hero-wait');
             (function des() {
-                document.fonts.load("400 40px 'EB Garamond'", hero.querySelector('.hero-name').textContent).then(function (f) {
+                document.fonts.load("600 40px 'Inter'", hero.querySelector('.hero-name').textContent).then(function (f) {
                     if (f.length || performance.now() - t0 > 1200) go(); else setTimeout(des, 60);
                 }, go);
             })();
@@ -816,7 +816,7 @@
     <script fetchpriority="low" src="../i18n.js?v=975191a1"></script>
     <script src="../karouzel.js?v=1d6e2b70"></script>
     <script src="../reviews-carousel.js?v=735ebb01" defer></script>
-    <script src="../consent.js?v=30ac3427"></script>
+    <script src="../consent.js?v=a23b5942"></script>
     <script src="../news-carousel.js?v=097b4888" defer></script>
     <script src="../map-click.js?v=69da713c" defer></script>
     <script>
