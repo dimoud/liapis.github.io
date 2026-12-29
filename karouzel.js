@@ -3,7 +3,7 @@
    roi = συνεχής κύλιση σε px/s, ατέλειωτη λούπα (οι κάρτες αντιγράφονται πριν και μετά) · dir = 1 προς τα αριστερά, -1 προς τα δεξιά · μόνο vima = μία κάρτα κάθε τόσα ms */
 window.Karouzel = (function () {
     'use strict';
-    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 900px)').matches, still = window.matchMedia('(max-width: 900px)').matches;   /* κινητό: καμία αυτόματη κίνηση, μόνο με το δάχτυλο */
     var kar = function (t, how, label) {
         if (!t || t.children.length < 2) return;
         t.tabIndex = 0; t.setAttribute('aria-label', label); if (t.tagName !== 'UL') t.setAttribute('role', 'group');
@@ -58,7 +58,7 @@ window.Karouzel = (function () {
             })(t0);
         };
         var run = function (ms) {
-            halt(); if (!free()) return;
+            halt(); if (still || !free()) return;
             timer = setTimeout(function () {
                 if (!free()) return;
                 if (roi) { pos = t.scrollLeft; last = performance.now(); raf = requestAnimationFrame(drift); } else next();

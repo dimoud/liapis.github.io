@@ -1165,7 +1165,7 @@ footer {
 }
 
 /* ── Μειωμένη κίνηση (03-kinisi.md· κανόνας 5 της istoselida) ── */
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce), (max-width: 900px) {
     *, *::before, *::after {
 animation-duration: .01ms !important;
 animation-delay: .01ms !important;
@@ -1341,7 +1341,7 @@ color: var(--gold2);
     margin-top: 14px; text-align: center; font-size: var(--fs-xs); letter-spacing: 2px;
     text-transform: uppercase; color: rgba(201,168,108,0.8);
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce), (max-width: 900px) {
     .about-draw .ln, .about-draw .tx { transition: none; }
 }
 @media (max-width: 768px) {
@@ -1392,7 +1392,7 @@ color: var(--gold2);
     .news-head .eyebrow { justify-content: center; }
     .news-card { width: 290px; padding: 20px; }
 }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce), (max-width: 900px) {
     .news-track { animation: none; }
     .news-band { overflow-x: auto; }
 }
@@ -1554,7 +1554,7 @@ nav:has(.nav-links.open), nav.scrolled:has(.nav-links.open) { backdrop-filter: n
 .hero-anim .hero-scan span { animation: heroScan 9s cubic-bezier(.45,0,.55,1) 2.4s infinite; }
 @keyframes heroScan { 0% { top: 8%; opacity: 0; } 6% { opacity: .9; } 44% { top: 92%; opacity: .9; } 50%, 100% { top: 92%; opacity: 0; } }
 @media (min-width: 901px) { .hero-scan { right: calc(42% + 4px); } }
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce), (max-width: 900px) {
     .hero-scan { display: none; }
 }
 .hero-portrait { overflow: hidden; }
@@ -1745,7 +1745,7 @@ transition: background-color .2s, color .2s;
 /* 8. Ό,τι συνεχές μένει (ταινία, ειδήσεις, υπογραφή) σταματά όταν δεν φαίνεται */
 .anim-off, .anim-off::before, .anim-off::after, .anim-off *, .anim-off *::before, .anim-off *::after { animation-play-state: paused !important; }
 
-@media (prefers-reduced-motion: reduce) {
+@media (prefers-reduced-motion: reduce), (max-width: 900px) {
     .hero-slide, .hero-scan span, .hero-anim .hero-portrait img { animation: none !important; transform: none; }
     html.anim-ready [data-reveal], html.anim-ready [data-reveal-r] { opacity: 1; animation: none !important; }
 }
@@ -1799,7 +1799,7 @@ linear-gradient(90deg, rgba(201,168,108,.06) 1px, transparent 1px) 0 0 / 32px 32
 .ph-fig figcaption span:first-child { color: var(--gold); }
 .ph-fig--photo img { display: block; width: 100%; max-width: 420px; aspect-ratio: 1; object-fit: cover; margin-left: auto; filter: grayscale(.15); }
 /* Χάραξη του σχεδίου όταν φαίνεται (μία φορά, διαδοχικά) */
-@media (prefers-reduced-motion: no-preference) {
+@media (prefers-reduced-motion: no-preference) and (min-width: 901px) {
     .ph-fig svg path, .ph-fig svg circle { stroke-dasharray: 900; stroke-dashoffset: 900; animation: phDraw 1.8s var(--ease) forwards; }
     .ph-fig svg .ph-d path { animation-delay: .25s; }
     .ph-fig svg .ph-dim path, .ph-fig svg .ph-dim circle { animation-delay: 1.1s; }
@@ -2307,7 +2307,7 @@ html:lang(en) .about2 .section-heading { font-size: calc(100cqi / 11.9); }
 .diadromi .f { fill: var(--gold); stroke: none; }
 .diadromi .b { fill: var(--gold); stroke: none; } .diadromi .c { stroke: var(--ink); stroke-width: 3.4; }
 .diadromi text { fill: var(--gold); font: 600 13px var(--ff-text); text-anchor: middle; }
-@media (prefers-reduced-motion: no-preference) {
+@media (prefers-reduced-motion: no-preference) and (min-width: 901px) {
   html.anim-ready .diadromi [pathLength] { stroke-dasharray: 1; stroke-dashoffset: 1; }
   html.anim-ready .diadromi :is(.k, .p, .f, text) { opacity: 0; }
   html.anim-ready .diadromi .d { translate: -30px 0; }
@@ -2427,4 +2427,31 @@ footer .xsig .xsig-copy { border: 0; margin: 0; padding: 0; } footer .xsig .xsig
   html .ph-v2 .hero-actions .btn-gold, html .ph-v2 .hero-actions .btn-outline, html .page-cta .btn-gold, html .page-cta .btn-outline { height: 42px; min-height: 42px; }
   html .page-hero.ph-v2 svg { max-height: 150px; }
   html footer { padding-top: 24px; } html .footer-links { gap: 6px 16px; }
+}
+
+/* ── 18. Κινητό: μόνο η πρώτη οθόνη στο άνοιγμα, λίγο κείμενο, καμία κίνηση (29/12/2026, ΜΗ-144, ΜΗ-145) ── */
+@media (max-width: 900px) {
+  /* όλα στη θέση τους από το πρώτο καρέ */
+  html body *, html body *::before, html body *::after { animation: none !important; }
+  html body :not(.nav-links, .nav-scrim), html body *::before, html body *::after { transition: none !important; }
+  html [data-reveal], html [data-reveal-r], html .contact-info .contact-detail, html .contact-form-wrap h3, html .contact-form-wrap .form-fields > * { opacity: 1 !important; transform: none !important; translate: none !important; }
+  html .hero-wait .hero-name { opacity: 1; }
+  html .hero .hero-scan, html .hero .crosshair-wrap, html .hero .hero-meas { display: none; }
+  /* η πρώτη οθόνη πιάνει ακριβώς όλη την οθόνη: η φωτογραφία παίρνει ό,τι ύψος περισσεύει */
+  html .hero { display: flex; flex-direction: column; height: 100vh; height: 100svh; min-height: 470px; max-height: none; }
+  html .hero .hero-portrait { flex: 1 1 0; height: auto; min-height: 0; }
+  html .hero .hero-inner { flex: 0 0 auto; padding-bottom: 26px; }
+  html .hero-inner .hero-value { display: none; }
+  html .hero-inner .hero-eyebrow { margin: 10px 0 18px; }
+  html .marquee-wrap { display: none; }
+}
+@media (max-width: 768px) {
+  /* λιγότερο κείμενο: ό,τι κρύβεται εδώ υπάρχει στην αντίστοιχη υποσελίδα */
+  html .about-feat, html .about-draw, html .onestop-lead, html .projects-lead, html .contact-lead, html .svc-area > p:not(.svc-area-name), html .news-card-sum { display: none; }
+  html .svc-areas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html .svc-areas-grid .svc-area .svc-area-name { margin: 0; }
+  /* κριτικές και νέα: μόνο με το δάχτυλο, από το ίδιο αριστερό άκρο */
+  html .news-band { -webkit-mask-image: none; mask-image: none; }
+  html .news-track.kar { padding: 0 20px; scroll-padding: 0 20px; box-sizing: border-box; }
+  html .news-card-src { margin-top: 10px; }
 }

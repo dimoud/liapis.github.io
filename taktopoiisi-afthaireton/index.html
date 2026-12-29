@@ -2,7 +2,7 @@
 <html lang="el">
 <head>
     <meta charset="UTF-8">
-    <script>/* ΜΗ-01: κρυφή αρχική κατάσταση μόνο με JS· αν δεν τρέξει το eng-animations.js σε 3″, όλα φαίνονται */document.documentElement.classList.add('anim-ready');setTimeout(function(){if(!window.__engAnim)document.documentElement.classList.remove('anim-ready')},3000);</script>
+    <script>/* ΜΗ-01: κρυφή αρχική κατάσταση μόνο με JS· αν δεν τρέξει το eng-animations.js σε 3″, όλα φαίνονται */if(matchMedia('(min-width: 901px)').matches)document.documentElement.classList.add('anim-ready');setTimeout(function(){if(!window.__engAnim)document.documentElement.classList.remove('anim-ready')},3000);</script>
     <!-- Προεπιλογές συγκατάθεσης — ΠΡΙΝ φορτώσει οτιδήποτε gtag -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -35,7 +35,7 @@
     <meta name="theme-color" content="#1a1410">
     <link rel="preload" as="font" type="font/woff2" href="../fonts/inter-greek-wght-normal.woff2" crossorigin>
     <link rel="stylesheet" href="../fa-subset.css?v=9ce2afd1">
-    <link rel="stylesheet" href="../styles.css?v=8adad544">
+    <link rel="stylesheet" href="../styles.css?v=6df090ac">
     <link rel="stylesheet" href="../selidio-credit.css?v=4fccdd73">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "@id": "https://vaiosliapis.gr/taktopoiisi-afthaireton/#service", "name": "Τακτοποίηση αυθαιρέτων", "serviceType": "Τακτοποίηση αυθαιρέτων", "url": "https://vaiosliapis.gr/taktopoiisi-afthaireton/", "areaServed": [{"@type": "City", "name": "Αθήνα"}, {"@type": "AdministrativeArea", "name": "Αττική"}], "provider": {"@id": "https://vaiosliapis.gr/#business"}, "inLanguage": "el"}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Μέχρι πότε μπορώ να τακτοποιήσω αυθαίρετο;", "acceptedAnswer": {"@type": "Answer", "text": "Για τις κατηγορίες 1 έως 4 η προθεσμία υπαγωγής είναι σήμερα η 31η Μαρτίου 2028 (ν.5270/2026, άρθρο 43). Οι προθεσμίες έχουν αλλάξει πολλές φορές, γι’ αυτό τις επιβεβαιώνουμε σε κάθε υπόθεση."}}, {"@type": "Question", "name": "Πόσο θα πληρώσω πρόστιμο;", "acceptedAnswer": {"@type": "Answer", "text": "Εξαρτάται από την κατηγορία, το εμβαδόν, την τιμή ζώνης και τη χρήση. Γι’ αυτό το υπολογίζουμε στην αρχή, μετά την αυτοψία, και όχι στο τέλος."}}, {"@type": "Question", "name": "Μπορώ να πουλήσω ακίνητο που έχει αυθαίρετο;", "acceptedAnswer": {"@type": "Answer", "text": "Για τη μεταβίβαση χρειάζεται η Ηλεκτρονική Ταυτότητα με πιστοποιητικό πληρότητας, όπου ο μηχανικός καταγράφει αν υπάρχουν αυθαιρεσίες. Αν υπάρχουν, τακτοποιούνται πρώτα και μετά υπογράφεται το συμβόλαιο."}}, {"@type": "Question", "name": "Τακτοποιείται κάτι που χτίστηκε μετά το 2011;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι με τη ρύθμιση των αυθαιρέτων του Κώδικα Χωροταξίας-Πολεοδομίας (πρώην ν.4495/2017). Για νεότερες κατασκευές μπορεί να εξεταστεί έκδοση άδειας, αν η κατασκευή συμφωνεί με τους σημερινούς όρους δόμησης· αλλιώς η λύση είναι η αποκατάσταση."}}]}</script>
@@ -262,8 +262,8 @@
 
     </script>
 
-    <script src="../eng-animations.js?v=49c53356"></script>
+    <script src="../eng-animations.js?v=fe6b56f2"></script>
     <script fetchpriority="low" src="../i18n.js?v=a9cb9ac1"></script>
-    <script src="../consent.js?v=ab35c21a"></script>
+    <script src="../consent.js?v=2d07f189"></script>
 </body>
 </html>

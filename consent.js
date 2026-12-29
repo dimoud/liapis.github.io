@@ -23,12 +23,14 @@
         el: {
             title:  'Χρησιμοποιούμε cookies',
             body:   'Με τη συγκατάθεσή σας, το Google Analytics μετρά ανώνυμα πώς χρησιμοποιείται ο ιστότοπος. Χωρίς αυτήν δεν γίνεται καμία μέτρηση.',
+            short:  'Cookies για ανώνυμη στατιστική (Google Analytics)',
             accept: 'Αποδοχή',
             reject: 'Απόρριψη',
         },
         en: {
             title:  'We use cookies',
             body:   'With your consent, Google Analytics measures anonymously how the site is used. Without it, nothing is measured.',
+            short:  'Cookies for anonymous statistics (Google Analytics)',
             accept: 'Accept',
             reject: 'Decline',
         },
@@ -58,12 +60,12 @@
         '  #cc-banner{padding:14px 16px;gap:12px;font-size:14px}',
         '  #cc-text strong{font-size:14px}',
         '}',
-        '@media(max-width:480px){',
-        /* συμπαγής στο κινητό (ΜΗ-23): τίτλος στην ίδια γραμμή με το κείμενο, κουμπιά δίπλα-δίπλα */
-        '  #cc-banner{flex-direction:column;align-items:stretch;padding:10px 14px;gap:8px;font-size:14px;line-height:1.4}',
-        '  #cc-text strong{display:inline;font-size:14px;margin:0 6px 0 0}',
-        '  #cc-btns{width:100%}',
-        '  #cc-accept,#cc-reject{flex:1;text-align:center;padding:10px 12px}',
+        '.cc-short{display:none}',
+        '@media(max-width:600px){',
+        /* μία χαμηλή σειρά στο κινητό: δεν σκεπάζει τα κουμπιά της πρώτης οθόνης (ΜΗ-23, ΜΗ-145) */
+        '  #cc-banner{flex-direction:row;flex-wrap:nowrap;align-items:center;padding:8px 12px;gap:10px;line-height:1.3}',
+        '  #cc-text{min-width:0;font-size:12px}#cc-text strong,.cc-full{display:none}.cc-short{display:inline}',
+        '  #cc-btns{gap:6px}#cc-accept,#cc-reject{padding:0 10px;min-height:44px;font-size:12.5px}',
         '}',
     ].join('');
 
@@ -81,7 +83,7 @@
     banner.innerHTML =
         '<div id="cc-text">' +
             '<strong>' + t.title + '</strong>' +
-            t.body +
+            '<span class="cc-full">' + t.body + '</span><span class="cc-short">' + t.short + '</span>' +
         '</div>' +
         '<div id="cc-btns">' +
             '<button id="cc-reject">' + t.reject + '</button>' +
@@ -215,7 +217,7 @@
         var n = copy[lang()] || copy.en;
         banner.setAttribute('aria-label', n.title);
         var txt = document.getElementById('cc-text');
-        if (txt) txt.innerHTML = '<strong>' + n.title + '</strong>' + n.body;
+        if (txt) txt.innerHTML = '<strong>' + n.title + '</strong><span class="cc-full">' + n.body + '</span><span class="cc-short">' + n.short + '</span>';
         var ac = document.getElementById('cc-accept'), rj = document.getElementById('cc-reject');
         if (ac) ac.textContent = n.accept;
         if (rj) rj.textContent = n.reject;

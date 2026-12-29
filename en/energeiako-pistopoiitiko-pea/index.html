@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <script>/* ΜΗ-01: κρυφή αρχική κατάσταση μόνο με JS· αν δεν τρέξει το eng-animations.js σε 3″, όλα φαίνονται */document.documentElement.classList.add('anim-ready');setTimeout(function(){if(!window.__engAnim)document.documentElement.classList.remove('anim-ready')},3000);</script>
+    <script>/* ΜΗ-01: κρυφή αρχική κατάσταση μόνο με JS· αν δεν τρέξει το eng-animations.js σε 3″, όλα φαίνονται */if(matchMedia('(min-width: 901px)').matches)document.documentElement.classList.add('anim-ready');setTimeout(function(){if(!window.__engAnim)document.documentElement.classList.remove('anim-ready')},3000);</script>
     <!-- Προεπιλογές συγκατάθεσης — ΠΡΙΝ φορτώσει οτιδήποτε gtag -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -35,7 +35,7 @@
     <meta name="theme-color" content="#1a1410">
     <link rel="preload" as="font" type="font/woff2" href="../../fonts/inter-latin-wght-normal.woff2" crossorigin>
     <link rel="stylesheet" href="../../fa-subset.css?v=9ce2afd1">
-    <link rel="stylesheet" href="../../styles.css?v=8adad544">
+    <link rel="stylesheet" href="../../styles.css?v=6df090ac">
     <link rel="stylesheet" href="../../selidio-credit.css?v=4fccdd73">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "@id": "https://vaiosliapis.gr/energeiako-pistopoiitiko-pea/#service", "name": "Energy Performance Certificate (EPC)", "serviceType": "Energy Performance Certificate", "url": "https://vaiosliapis.gr/energeiako-pistopoiitiko-pea/", "areaServed": [{"@type": "City", "name": "Αθήνα"}, {"@type": "AdministrativeArea", "name": "Αττική"}], "provider": {"@id": "https://vaiosliapis.gr/#business"}, "inLanguage": "el"}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long is an EPC valid?", "acceptedAnswer": {"@type": "Answer", "text": "The expiry date is printed on the certificate itself, in the “Valid until” field. If key features change, such as windows or the heating system, it is worth issuing a new one."}}, {"@type": "Question", "name": "Do I need an EPC for a studio under 50 m²?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Since 1/1/2016 an EPC is mandatory for building units under 50 m² as well (Article 12 §7, Law 4122/2013). Only standalone buildings under 50 m² are exempt."}}, {"@type": "Question", "name": "Is a listed building exempt?", "acceptedAnswer": {"@type": "Answer", "text": "Not from the certificate. Listed buildings are exempt from the minimum energy requirements, but a sale or rental still needs an EPC."}}, {"@type": "Question", "name": "What are the first and second EPC in the “Exoikonomo” programme?", "acceptedAnswer": {"@type": "Answer", "text": "The first EPC records the state before the works and the second confirms the improvement afterwards. Deadlines and subsidy rates change with every round, so we check them in the current programme guide."}}, {"@type": "Question", "name": "What happens if I sell or rent without an EPC?", "acceptedAnswer": {"@type": "Answer", "text": "The law provides for a fine of €1,000 to €10,000 on whoever was required to obtain the EPC (Article 20, Law 4122/2013). The EPC number must also appear in the contract and the rental declaration."}}]}</script>
@@ -261,8 +261,8 @@
 
     </script>
 
-    <script src="../../eng-animations.js?v=49c53356"></script>
+    <script src="../../eng-animations.js?v=fe6b56f2"></script>
     <script fetchpriority="low" src="../../i18n.js?v=a9cb9ac1"></script>
-    <script src="../../consent.js?v=ab35c21a"></script>
+    <script src="../../consent.js?v=2d07f189"></script>
 </body>
 </html>

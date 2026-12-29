@@ -2,7 +2,7 @@
 <html lang="el">
 <head>
     <meta charset="UTF-8">
-    <script>/* ΜΗ-01: κρυφή αρχική κατάσταση μόνο με JS· αν δεν τρέξει το eng-animations.js σε 3″, όλα φαίνονται */document.documentElement.classList.add('anim-ready');setTimeout(function(){if(!window.__engAnim)document.documentElement.classList.remove('anim-ready')},3000);</script>
+    <script>/* ΜΗ-01: κρυφή αρχική κατάσταση μόνο με JS· αν δεν τρέξει το eng-animations.js σε 3″, όλα φαίνονται */if(matchMedia('(min-width: 901px)').matches)document.documentElement.classList.add('anim-ready');setTimeout(function(){if(!window.__engAnim)document.documentElement.classList.remove('anim-ready')},3000);</script>
     <!-- Προεπιλογές συγκατάθεσης — ΠΡΙΝ φορτώσει οτιδήποτε gtag -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -43,7 +43,7 @@
     <link rel="preload" as="image" href="founder.webp" imagesrcset="founder-800.webp 800w, founder.webp 1254w" imagesizes="(max-width: 768px) 100vw, (max-width: 900px) 62vw, 56vw">
     <link rel="preload" as="font" type="font/woff2" href="fonts/inter-greek-wght-normal.woff2" crossorigin>
     <link rel="stylesheet" href="fa-subset.css?v=9ce2afd1">
-    <link rel="stylesheet" href="styles.css?v=8adad544">
+    <link rel="stylesheet" href="styles.css?v=6df090ac">
     <link rel="stylesheet" href="selidio-credit.css?v=4fccdd73">
 </head>
 <body>
@@ -600,7 +600,7 @@
                 box.querySelectorAll('[data-count]').forEach(function (el) {
                     var to = parseInt(el.getAttribute('data-count') || el.textContent, 10);
                     if (el.classList.contains('years-exp')) to = new Date().getFullYear() - 2016;
-                    if (!to || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = to; return; }
+                    if (!to || window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 900px)').matches) { el.textContent = to; return; }
                     var t0 = null, dur = 1400;
                     var step = function (ts) {
                         if (!t0) t0 = ts;
@@ -663,7 +663,7 @@
 
     <script>
         (function () {
-            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            if (window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 900px)').matches) return;
             document.querySelectorAll('.project-card[data-gallery]').forEach(function (card, idx) {
                 var list;
                 try { list = JSON.parse(card.getAttribute('data-gallery')); } catch (e) { return; }
@@ -693,7 +693,7 @@
           function go() {
             var hero = document.querySelector('.hero');
             if (!hero || hero.classList.contains('hero-anim')) return;
-            var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            var reduce = window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 900px)').matches;
             if (reduce) { hero.classList.add('hero-still'); return; }
             /* το όνομα αποκαλύπτεται με clip-path, χωρίς να αλλάξει ποτέ το κείμενο: τίποτα δεν μετακινείται στο τέλος */
             hero.classList.remove('hero-wait'); hero.classList.add('hero-anim');
@@ -701,7 +701,7 @@
           /* πρώτα η γραμματοσειρά του ονόματος (το πολύ 1,2″ αναμονή), μετά η κίνηση */
           function arxi() {
             var hero = document.querySelector('.hero'), t0 = performance.now();
-            if (!hero || !document.fonts || !document.fonts.load || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return go();
+            if (!hero || !document.fonts || !document.fonts.load || window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 900px)').matches) return go();
             hero.classList.add('hero-wait');
             (function des() {
                 document.fonts.load("600 40px 'Inter'", hero.querySelector('.hero-name').textContent).then(function (f) {
@@ -732,11 +732,11 @@
         document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
 
     </script>
-    <script src="eng-animations.js?v=49c53356"></script>
+    <script src="eng-animations.js?v=fe6b56f2"></script>
     <script fetchpriority="low" src="i18n.js?v=a9cb9ac1"></script>
-    <script src="karouzel.js?v=42e6937d"></script>
+    <script src="karouzel.js?v=2766ff3b"></script>
     <script src="reviews-carousel.js?v=735ebb01" defer></script>
-    <script src="consent.js?v=ab35c21a"></script>
+    <script src="consent.js?v=2d07f189"></script>
     <script src="news-carousel.js?v=cb80b0db" defer></script>
     <script src="map-click.js?v=8762078f" defer></script>
     <script>
@@ -751,7 +751,7 @@
             var fig = document.getElementById('aboutDraw');
             if (!fig) return;
             function go() { fig.classList.add('in'); setTimeout(function () { fig.classList.add('done'); }, 4200); }
-            if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) { go(); return; }
+            if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce), (max-width: 900px)').matches) { go(); return; }
             var io = new IntersectionObserver(function (es) {
                 if (es[0].isIntersecting) { go(); io.disconnect(); }
             }, { threshold: 0.35 });

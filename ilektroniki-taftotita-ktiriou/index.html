@@ -2,7 +2,7 @@
 <html lang="el">
 <head>
     <meta charset="UTF-8">
-    <script>/* ΜΗ-01: κρυφή αρχική κατάσταση μόνο με JS· αν δεν τρέξει το eng-animations.js σε 3″, όλα φαίνονται */document.documentElement.classList.add('anim-ready');setTimeout(function(){if(!window.__engAnim)document.documentElement.classList.remove('anim-ready')},3000);</script>
+    <script>/* ΜΗ-01: κρυφή αρχική κατάσταση μόνο με JS· αν δεν τρέξει το eng-animations.js σε 3″, όλα φαίνονται */if(matchMedia('(min-width: 901px)').matches)document.documentElement.classList.add('anim-ready');setTimeout(function(){if(!window.__engAnim)document.documentElement.classList.remove('anim-ready')},3000);</script>
     <!-- Προεπιλογές συγκατάθεσης — ΠΡΙΝ φορτώσει οτιδήποτε gtag -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -35,7 +35,7 @@
     <meta name="theme-color" content="#1a1410">
     <link rel="preload" as="font" type="font/woff2" href="../fonts/inter-greek-wght-normal.woff2" crossorigin>
     <link rel="stylesheet" href="../fa-subset.css?v=9ce2afd1">
-    <link rel="stylesheet" href="../styles.css?v=8adad544">
+    <link rel="stylesheet" href="../styles.css?v=6df090ac">
     <link rel="stylesheet" href="../selidio-credit.css?v=4fccdd73">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "@id": "https://vaiosliapis.gr/ilektroniki-taftotita-ktiriou/#service", "name": "Ηλεκτρονική Ταυτότητα Κτιρίου και βεβαίωση μηχανικού", "serviceType": "Ηλεκτρονική Ταυτότητα Κτιρίου και βεβαίωση μηχανικού", "url": "https://vaiosliapis.gr/ilektroniki-taftotita-ktiriou/", "areaServed": [{"@type": "City", "name": "Αθήνα"}, {"@type": "AdministrativeArea", "name": "Αττική"}], "provider": {"@id": "https://vaiosliapis.gr/#business"}, "inLanguage": "el"}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ο συμβολαιογράφος ζητά βεβαίωση μηχανικού. Είναι το ίδιο με την ταυτότητα κτιρίου;", "acceptedAnswer": {"@type": "Answer", "text": "Στην πράξη ναι. Από το 2021 η μεταβίβαση γίνεται με την Ηλεκτρονική Ταυτότητα και το πιστοποιητικό πληρότητας, που αντικατέστησε την παλιά βεβαίωση του άρθρου 83. Το πιστοποιητικό ισχύει δύο μήνες από την αυτοψία."}}, {"@type": "Question", "name": "Τι γίνεται αν βρεθεί αυθαιρεσία;", "acceptedAnswer": {"@type": "Answer", "text": "Αν η διαφορά τακτοποιείται, γίνεται πρώτα η τακτοποίηση και μετά εκδίδεται το πιστοποιητικό πληρότητας. Γι’ αυτό ο έλεγχος καλό είναι να γίνεται πριν κλειστεί ημερομηνία συμβολαίου."}}, {"@type": "Question", "name": "Γίνεται ταυτότητα και για διαμέρισμα;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι. Για αυτοτελή διηρημένη ιδιοκτησία συντάσσεται ξεχωριστή ταυτότητα, με τα στοιχεία του διαμερίσματος και της άδειας της πολυκατοικίας."}}, {"@type": "Question", "name": "Πόσο κοστίζει η Ηλεκτρονική Ταυτότητα για ένα διαμέρισμα;", "acceptedAnswer": {"@type": "Answer", "text": "Εξαρτάται από το αν υπάρχουν άδεια και σχέδια και αν το διαμέρισμα είναι όπως τα σχέδια. Μας στέλνετε ΚΑΕΚ, εμβαδόν και ό,τι έγγραφα έχετε, και ξέρετε το κόστος πριν από οποιαδήποτε δέσμευση. Αν χρειαστεί τακτοποίηση ή ΠΕΑ, φαίνονται χωριστά από την αρχή."}}]}</script>
@@ -277,8 +277,8 @@
 
     </script>
 
-    <script src="../eng-animations.js?v=49c53356"></script>
+    <script src="../eng-animations.js?v=fe6b56f2"></script>
     <script fetchpriority="low" src="../i18n.js?v=a9cb9ac1"></script>
-    <script src="../consent.js?v=ab35c21a"></script>
+    <script src="../consent.js?v=2d07f189"></script>
 </body>
 </html>

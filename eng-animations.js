@@ -308,7 +308,7 @@
     /* «Φερμουάρ» στις υπηρεσίες: οι κάρτες έρχονται από αριστερά και δεξιά και κλείνουν όσο κατεβαίνει η σελίδα,
        ανοίγουν όσο ανεβαίνει. Υπολογιστής: δεμένο στην κύλιση με αδράνεια. Κινητό: ήπια μετάβαση ανά κάρτα. */
     var grid = document.querySelector('.services-grid');
-    if (!grid || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!grid || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce), (max-width: 900px)').matches) return;
     var cards = [].slice.call(grid.children), desk = matchMedia('(min-width: 1101px)');
     var rows = [], pos = [], raf = 0, near = false, last = 0;
     function cols() { var t = cards[0].offsetTop; return cards.filter(function (c) { return c.offsetTop === t; }).length || 1; }
