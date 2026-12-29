@@ -2383,8 +2383,8 @@ footer .xsig .xsig-copy { border: 0; margin: 0; padding: 0; } footer .xsig .xsig
   html .hero-inner .hero-value { font-size: var(--fs-m); line-height: 1.5; margin-bottom: 14px; max-width: 330px; }
   html .hero-inner .hero-actions, html .hero-inner .hero-svc { width: 100%; max-width: 340px; }
   html .hero-inner { padding-bottom: 22px; }
-  html .btn-gold, html .btn-outline, html .btn-submit, html .hero-inner .hero-actions a { height: 42px; min-height: 42px; font-size: var(--fs-s); }
-  html .hero-inner .hero-svc a { height: 36px; min-height: 36px; padding: 2px; font-size: var(--fs-xs); line-height: 1.15; }
+  html .btn-gold, html .btn-outline, html .btn-submit, html .hero-inner .hero-actions a { height: 44px; min-height: 44px; font-size: var(--fs-s); }
+  html .hero-inner .hero-svc a { height: 40px; min-height: 40px; padding: 2px; font-size: var(--fs-xs); line-height: 1.15; }
   html .marquee-item { padding-top: 9px; padding-bottom: 9px; letter-spacing: .1em; }
   /* ενότητες */
   html .about-section, html .services-section, html .onestop, html .section-pad, html .news-section, html .projects-section, html .contact-section { padding-top: 36px; padding-bottom: 36px; }
@@ -2420,11 +2420,11 @@ footer .xsig .xsig-copy { border: 0; margin: 0; padding: 0; } footer .xsig .xsig
   html .contact-grid { gap: 18px; } html .person-card { margin: 14px 0 6px; gap: 12px; } html .person-photo { width: 48px; height: 48px; }
   html .contact-detail { padding: 10px 0; min-height: 42px; }
   html .contact-form-wrap { padding: 16px; } html .contact-form-wrap h3 { margin-bottom: 10px; font-size: var(--fs-h2); }
-  html .form-fields { gap: 12px; } html .form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } html .field input, html .field select { height: 42px; min-height: 42px; font-size: 16px; padding-top: 6px; padding-bottom: 6px; } html .field textarea { min-height: 74px; height: 74px; font-size: 16px; padding-top: 6px; }
+  html .form-fields { gap: 12px; } html .form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } html .field input, html .field select { height: 44px; min-height: 44px; font-size: 16px; padding-top: 6px; padding-bottom: 6px; } html .field textarea { min-height: 74px; height: 74px; font-size: 16px; padding-top: 6px; }
   html .contact-map-band.map-click { height: 190px; } main:has(> .contact-map-band) { padding-bottom: 32px; }
   /* υποσελίδες */
   html .page-hero.ph-v2 { padding-top: 84px; padding-bottom: 24px; gap: 16px; min-height: 0; } html .page-hero.ph-v2 h1 { margin: 10px 0 8px; } html .page-hero.ph-v2 .page-lead { margin-bottom: 4px; } html .page-hero.ph-v2 .page-crumbs { margin-bottom: 4px; } html .page-hero.ph-v2 .hero-actions { margin-top: 14px; }
-  html .ph-v2 .hero-actions .btn-gold, html .ph-v2 .hero-actions .btn-outline, html .page-cta .btn-gold, html .page-cta .btn-outline { height: 42px; min-height: 42px; }
+  html .ph-v2 .hero-actions .btn-gold, html .ph-v2 .hero-actions .btn-outline, html .page-cta .btn-gold, html .page-cta .btn-outline { height: 44px; min-height: 44px; }
   html .page-hero.ph-v2 svg { max-height: 150px; }
   html footer { padding-top: 24px; } html .footer-links { gap: 6px 16px; }
 }
