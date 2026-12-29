@@ -2450,8 +2450,8 @@ footer .xsig .xsig-copy { border: 0; margin: 0; padding: 0; } footer .xsig .xsig
   html .about-feat, html .about-draw, html .onestop-lead, html .projects-lead, html .contact-lead, html .svc-area > p:not(.svc-area-name), html .news-card-sum { display: none; }
   html .svc-areas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   html .svc-areas-grid .svc-area .svc-area-name { margin: 0; }
-  /* κριτικές και νέα: μόνο με το δάχτυλο, από το ίδιο αριστερό άκρο */
-  html .news-band { -webkit-mask-image: none; mask-image: none; }
+  /* κριτικές και νέα: κινούνται μόνα τους αργά και σύρονται με το δάχτυλο (karouzel.js) */
+  html .news-band { -webkit-mask-image: none; mask-image: none; overflow: hidden; }
   html .news-track.kar { padding: 0 20px; scroll-padding: 0 20px; box-sizing: border-box; }
   html .news-card-src { margin-top: 10px; }
 }

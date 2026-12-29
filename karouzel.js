@@ -3,7 +3,7 @@
    roi = συνεχής κύλιση σε px/s, ατέλειωτη λούπα (οι κάρτες αντιγράφονται πριν και μετά) · dir = 1 προς τα αριστερά, -1 προς τα δεξιά · μόνο vima = μία κάρτα κάθε τόσα ms */
 window.Karouzel = (function () {
     'use strict';
-    var reduced = window.matchMedia('(prefers-reduced-motion: reduce), (max-width: 900px)').matches, still = window.matchMedia('(max-width: 900px)').matches;   /* κινητό: καμία αυτόματη κίνηση, μόνο με το δάχτυλο */
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;   /* μόνο η ρύθμιση του επισκέπτη· στο κινητό το καρουζέλ κινείται κανονικά (ΜΗ-147) */
     var kar = function (t, how, label) {
         if (!t || t.children.length < 2) return;
         t.tabIndex = 0; t.setAttribute('aria-label', label); if (t.tagName !== 'UL') t.setAttribute('role', 'group');
@@ -58,7 +58,7 @@ window.Karouzel = (function () {
             })(t0);
         };
         var run = function (ms) {
-            halt(); if (still || !free()) return;
+            halt(); if (!free()) return;
             timer = setTimeout(function () {
                 if (!free()) return;
                 if (roi) { pos = t.scrollLeft; last = performance.now(); raf = requestAnimationFrame(drift); } else next();
@@ -68,7 +68,7 @@ window.Karouzel = (function () {
         t.addEventListener('touchstart', function () { held = true; halt(); }, { passive: true });
         ['touchend', 'touchcancel'].forEach(function (e) { t.addEventListener(e, function () { held = false; run(2500); }, { passive: true }); });
         ['wheel', 'keydown'].forEach(function (e) { t.addEventListener(e, function () { run(2500); }, { passive: true }); });
-        t.addEventListener('scroll', function () { if (roi && !raf) wrap(); if (!raf && !held) run(Math.max(2500, roi ? 0 : vima)); }, { passive: true });
+        t.addEventListener('scroll', function () { if (roi && !raf && (t.scrollLeft < 60 || t.scrollLeft > max - 60)) wrap(); /* όχι στη μέση της φόρας: στο Android την έκοβε */ if (!raf && !held) run(Math.max(2500, roi ? 0 : vima)); }, { passive: true });
         t.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { over = true; halt(); } });
         t.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') { over = false; run(600); } });
         t.addEventListener('focusin', function () { if (t.querySelector(':focus-visible') || t.matches(':focus-visible')) { over = true; halt(); } });
