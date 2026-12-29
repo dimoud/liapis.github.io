@@ -305,29 +305,43 @@
             el.classList.add('anim-off'); off.observe(el);
         });
     }
-    /* «Φερμουάρ» στις υπηρεσίες: ο δρομέας περνά ανάμεσα στις δύο σειρές και κλείνει τις κάρτες ανά ζεύγος.
-       Κινητό: δύο στήλες, κάθε σειρά κλείνει από δεξιά και αριστερά μόλις φανεί. Μία φορά. */
+    /* «Φερμουάρ» στις υπηρεσίες: οι κάρτες έρχονται από αριστερά και δεξιά και κλείνουν όσο κατεβαίνει η σελίδα,
+       ανοίγουν όσο ανεβαίνει. Υπολογιστής: δεμένο στην κύλιση με αδράνεια. Κινητό: ήπια μετάβαση ανά κάρτα. */
     var grid = document.querySelector('.services-grid');
     if (!grid || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var cards = [].slice.call(grid.children);
-    grid.classList.add('zip');
-    if (matchMedia('(min-width: 1101px)').matches) {
-        var pull = document.createElement('span');
-        pull.className = 'zip-pull'; pull.setAttribute('aria-hidden', 'true');
-        cards.forEach(function (c, i) { c.style.setProperty('--z', i % 5); });
-        grid.appendChild(pull);
-        var place = function () { pull.style.top = (cards[5].offsetTop - 8) + 'px'; };
-        place(); window.addEventListener('resize', place);
-        var zo = new IntersectionObserver(function (es) {
-            if (!es[0].isIntersecting) return;
-            zo.disconnect(); grid.classList.add('zip-go');
-            setTimeout(function () { grid.classList.remove('zip', 'zip-go'); pull.remove(); }, 3600);
-        }, { rootMargin: '0px 0px -22% 0px' });
-        zo.observe(pull);
-    } else {
-        var co = new IntersectionObserver(function (es) {
-            es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('zip-in'); co.unobserve(e.target); } });
-        }, { rootMargin: '0px 0px -12% 0px' });
-        cards.forEach(function (c) { co.observe(c); });
+    var cards = [].slice.call(grid.children), desk = matchMedia('(min-width: 1101px)');
+    var rows = [], pos = [], raf = 0, near = false, last = 0;
+    function cols() { var t = cards[0].offsetTop; return cards.filter(function (c) { return c.offsetTop === t; }).length || 1; }
+    function layout() {
+        var n = cols(), mid = (n - 1) / 2, y = grid.getBoundingClientRect().top + window.scrollY - cards[0].offsetTop, step = desk.matches ? 150 : 64;
+        rows = [];
+        cards.forEach(function (c, i) {
+            c.style.setProperty('--dx', Math.round(((i % n) - mid) * step * (n > 2 ? 1 : 2)) + 'px');
+            var r = Math.floor(i / n); (rows[r] = rows[r] || { y: y + c.offsetTop, k: [] }).k.push(c);
+        });
     }
+    function frame(t) {
+        raf = 0; var vh = window.innerHeight, dt = Math.min(50, t - (last || t - 16)), go = false; last = t;
+        rows.forEach(function (r, i) {
+            var p = Math.max(0, Math.min(1, (vh * .98 - (r.y - window.scrollY)) / (vh * .42))), goal = p * p * (3 - 2 * p);
+            if (pos[i] === undefined) pos[i] = goal;
+            pos[i] += (goal - pos[i]) * (1 - Math.exp(-dt / 130));
+            if (Math.abs(goal - pos[i]) < .002) pos[i] = goal; else go = true;
+            r.k.forEach(function (c) { c.style.setProperty('--c', pos[i].toFixed(4)); });
+        });
+        if (go) raf = requestAnimationFrame(frame); else last = 0;
+    }
+    function kick() { if (near && !raf && desk.matches) raf = requestAnimationFrame(frame); }
+    var co = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { e.target.classList.toggle('zip-in', e.isIntersecting || e.boundingClientRect.top < 0); });
+    }, { rootMargin: '0px 0px -14% 0px' });
+    function mode() {
+        layout(); co.disconnect(); grid.classList.toggle('zip-t', !desk.matches);
+        cards.forEach(function (c) { c.style.removeProperty('--c'); if (!desk.matches) co.observe(c); });
+        pos = []; kick();
+    }
+    grid.classList.add('zip'); mode();
+    new IntersectionObserver(function (es) { near = es[0].isIntersecting; if (near) { layout(); kick(); } }, { rootMargin: '60% 0px 60% 0px' }).observe(grid);
+    window.addEventListener('scroll', kick, { passive: true });
+    window.addEventListener('resize', mode);
 })();
